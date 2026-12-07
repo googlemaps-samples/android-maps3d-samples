@@ -18,10 +18,28 @@ import org.gradle.api.tasks.testing.Test
 import java.util.Properties
 
 plugins {
+    // Kotlin 2.5 fails the build when the Kotlin Gradle plugin is loaded in more than one
+    // classloader, so every plugin that brings it in is declared once here.
+    alias(libs.plugins.android.application) apply false
+    alias(libs.plugins.android.library) apply false
+    alias(libs.plugins.kotlin.android) apply false
+    alias(libs.plugins.kotlin.compose) apply false
+    alias(libs.plugins.jetbrains.kotlin.parcelize) apply false
+    alias(libs.plugins.kotlinx.serialization) apply false
+    alias(libs.plugins.ksp) apply false
+    alias(libs.plugins.hilt.android) apply false
+    alias(libs.plugins.secrets.gradle.plugin) apply false
     alias(libs.plugins.spotless) apply false
 }
 
+val kotlinVersion = libs.versions.kotlin.get()
+
 subprojects {
+    // Hilt's annotation processor reads Kotlin metadata with kotlin-metadata-jvm. Keep it on the
+    // Kotlin version so it can read classes compiled by the current compiler.
+    configurations.configureEach {
+        resolutionStrategy.force("org.jetbrains.kotlin:kotlin-metadata-jvm:$kotlinVersion")
+    }
     tasks.withType<Test>().configureEach {
         jvmArgs("--add-opens=java.base/jdk.internal.access=ALL-UNNAMED")
     }
