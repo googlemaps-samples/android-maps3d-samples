@@ -15,7 +15,7 @@ constraintlayout = "2.2.2"
 activityCompose = "1.13.0"
 composeBom = "2026.09.00"
 kotlin = "2.5.0"
-lifecycleRuntimeKtx = "2.11.0"
+lifecycleRuntimeKtx = "2.11.1"
 
 # TODO: Prerequisites - Add the Maps 3D SDK version
 # playServicesMaps3d = "16.0.1"
