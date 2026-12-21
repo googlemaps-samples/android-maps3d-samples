@@ -20,11 +20,12 @@ import android.app.Instrumentation
 import android.content.Context
 import android.graphics.Bitmap
 import android.graphics.BitmapFactory
+import android.util.Log
 import androidx.test.platform.app.InstrumentationRegistry
 import androidx.test.uiautomator.By
 import androidx.test.uiautomator.UiDevice
 import androidx.test.uiautomator.Until
-import com.google.maps.android.visualtesting.GeminiVisualTestHelper
+import com.google.maps.android.testing.visual.GeminiVisualTestHelper
 import org.junit.Assert.assertTrue
 import java.io.File
 
@@ -38,11 +39,12 @@ abstract class BaseVisualTest {
     protected val uiDevice: UiDevice = UiDevice.getInstance(instrumentation)
     protected val context: Context = instrumentation.targetContext
     protected val geminiModel: String =
-        GeminiVisualTestHelper.resolveModel(
+        listOf(
             InstrumentationRegistry.getArguments().getString("GEMINI_MODEL"),
             BuildConfig.GEMINI_MODEL,
-        )
-    protected val helper = GeminiVisualTestHelper(geminiModel)
+        ).firstOrNull { !it.isNullOrBlank() }?.trim()
+            ?: GeminiVisualTestHelper.DEFAULT_FALLBACK_MODEL
+    protected val helper = GeminiVisualTestHelper(preferredModel = geminiModel)
 
     protected val geminiApiKey: String by lazy {
         val key = BuildConfig.GEMINI_API_KEY
@@ -79,10 +81,10 @@ abstract class BaseVisualTest {
      * @param timeoutSeconds The maximum time to wait in seconds.
      */
     protected fun waitForMapRendering(timeoutSeconds: Long = 30) {
-        android.util.Log.i("BaseVisualTest", "Waiting up to ${timeoutSeconds}s for map to become steady...")
+        Log.i("BaseVisualTest", "Waiting up to ${timeoutSeconds}s for map to become steady...")
         val steady = uiDevice.wait(Until.hasObject(By.desc("MapSteady")), timeoutSeconds * 1000)
         if (!steady) {
-            android.util.Log.w("BaseVisualTest", "Map did not report MapSteady within ${timeoutSeconds}s; proceeding with capture.")
+            Log.w("BaseVisualTest", "Map did not report MapSteady within ${timeoutSeconds}s; proceeding with capture.")
         }
     }
 }

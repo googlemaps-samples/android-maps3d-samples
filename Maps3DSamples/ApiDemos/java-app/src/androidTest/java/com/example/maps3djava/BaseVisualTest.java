@@ -20,13 +20,14 @@ import android.app.Instrumentation;
 import android.content.Context;
 import android.graphics.Bitmap;
 import android.graphics.BitmapFactory;
+import android.util.Log;
 
 import androidx.test.platform.app.InstrumentationRegistry;
 import androidx.test.uiautomator.By;
 import androidx.test.uiautomator.UiDevice;
 import androidx.test.uiautomator.Until;
 
-import com.google.maps.android.visualtesting.GeminiVisualTestHelper;
+import com.google.maps.android.testing.visual.GeminiVisualTestHelper;
 
 import org.junit.Before;
 
@@ -52,12 +53,16 @@ public abstract class BaseVisualTest {
         instrumentation = InstrumentationRegistry.getInstrumentation();
         uiDevice = UiDevice.getInstance(instrumentation);
         context = instrumentation.getTargetContext();
-        geminiModel =
-            GeminiVisualTestHelper.resolveModel(
-                InstrumentationRegistry.getArguments().getString("GEMINI_MODEL"),
-                BuildConfig.GEMINI_MODEL
-            );
-        helper = new GeminiVisualTestHelper(geminiModel);
+        String argModel = InstrumentationRegistry.getArguments().getString("GEMINI_MODEL");
+        if (argModel != null && !argModel.trim().isEmpty()) {
+            geminiModel = argModel.trim();
+        } else if (BuildConfig.GEMINI_MODEL != null && !BuildConfig.GEMINI_MODEL.trim().isEmpty()) {
+            geminiModel = BuildConfig.GEMINI_MODEL.trim();
+        } else {
+            geminiModel = GeminiVisualTestHelper.DEFAULT_FALLBACK_MODEL;
+        }
+        System.setProperty("gemini.model", geminiModel);
+        helper = new GeminiVisualTestHelper();
         
         geminiApiKey = BuildConfig.GEMINI_API_KEY;
         assertTrue(
@@ -73,15 +78,15 @@ public abstract class BaseVisualTest {
      * @return The captured screenshot as a Bitmap.
      */
     protected Bitmap captureScreenshot(String filename) {
-        android.util.Log.i("BaseVisualTest", "context.getPackageName() = " + context.getPackageName());
-        android.util.Log.i("BaseVisualTest", "context.getFilesDir() = " + context.getFilesDir().getAbsolutePath());
+        Log.i("BaseVisualTest", "context.getPackageName() = " + context.getPackageName());
+        Log.i("BaseVisualTest", "context.getFilesDir() = " + context.getFilesDir().getAbsolutePath());
         File screenshotFile = new File(context.getFilesDir(), filename);
         boolean screenshotTaken = uiDevice.takeScreenshot(screenshotFile);
         assertTrue("Failed to take screenshot: " + filename, screenshotTaken);
         assertTrue("File does not exist after screenshot: " + screenshotFile.getAbsolutePath(), screenshotFile.exists());
 
         Bitmap bitmap = BitmapFactory.decodeFile(screenshotFile.getAbsolutePath());
-        android.util.Log.i("BaseVisualTest", "Screenshot saved to device: " + screenshotFile.getAbsolutePath());
+        Log.i("BaseVisualTest", "Screenshot saved to device: " + screenshotFile.getAbsolutePath());
 
         return bitmap;
     }
@@ -99,10 +104,10 @@ public abstract class BaseVisualTest {
      * @param timeoutSeconds The maximum time to wait in seconds.
      */
     protected void waitForMapRendering(long timeoutSeconds) {
-        android.util.Log.i("BaseVisualTest", "Waiting up to " + timeoutSeconds + "s for map to become steady...");
+        Log.i("BaseVisualTest", "Waiting up to " + timeoutSeconds + "s for map to become steady...");
         boolean steady = uiDevice.wait(Until.hasObject(By.desc("MapSteady")), timeoutSeconds * 1000);
         if (!steady) {
-            android.util.Log.w("BaseVisualTest", "Map did not report MapSteady within " + timeoutSeconds + "s; proceeding with capture.");
+            Log.w("BaseVisualTest", "Map did not report MapSteady within " + timeoutSeconds + "s; proceeding with capture.");
         }
     }
 

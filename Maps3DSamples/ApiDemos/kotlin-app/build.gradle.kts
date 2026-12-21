@@ -28,7 +28,11 @@ android {
         sarifOutput = layout.buildDirectory.file("reports/lint-results.sarif").get().asFile
     }
     namespace = "com.example.maps3dkotlin"
-    compileSdk = libs.versions.compileSdk.get().toInt()
+    compileSdk {
+        version = release(libs.versions.compileSdk.get().toInt()) {
+            minorApiLevel = libs.versions.compileSdkMinor.get().toInt()
+        }
+    }
 
     defaultConfig {
         applicationId = "com.example.maps3dkotlin"
@@ -75,6 +79,12 @@ android {
     }
 }
 
+configurations.configureEach {
+    resolutionStrategy {
+        force(libs.kotlinx.serialization.json)
+    }
+}
+
 dependencies {
     coreLibraryDesugaring(libs.desugar.jdk.libs)
 
@@ -96,7 +106,9 @@ dependencies {
     testImplementation(libs.google.truth) // "com.google.truth:truth:1.4.5"
     androidTestImplementation(libs.androidx.junit)
     androidTestImplementation(libs.androidx.uiautomator)
-    androidTestImplementation(project(":visual-testing"))
+    androidTestImplementation(libs.maps.testing.visual) {
+        exclude(group = "com.google.maps.android", module = "maps-testing-golden")
+    }
     androidTestImplementation(libs.androidx.espresso.core)
     androidTestImplementation(platform(libs.androidx.compose.bom))
     androidTestImplementation(libs.androidx.ui.test.junit4)
