@@ -39,7 +39,11 @@ configure<com.diffplug.gradle.spotless.SpotlessExtension> {
 
 android {
     namespace = "com.example.composedemos"
-    compileSdk = libs.versions.compileSdk.get().toInt()
+    compileSdk {
+        version = release(libs.versions.compileSdk.get().toInt()) {
+            minorApiLevel = libs.versions.compileSdkMinor.get().toInt()
+        }
+    }
 
     defaultConfig {
         applicationId = "com.example.composedemos"
@@ -89,6 +93,13 @@ composeCompiler {
     stabilityConfigurationFiles.add(rootProject.layout.projectDirectory.file("compose_stability.conf"))
 }
 
+// Align kotlinx-serialization-json between debugRuntimeClasspath and maps-testing-visual.
+configurations.configureEach {
+    resolutionStrategy {
+        force(libs.kotlinx.serialization.json)
+    }
+}
+
 dependencies {
     coreLibraryDesugaring(libs.desugar.jdk.libs)
 
@@ -127,7 +138,10 @@ dependencies {
     androidTestImplementation(libs.androidx.ui.test.junit4)
     androidTestImplementation(libs.androidx.uiautomator)
     androidTestImplementation(libs.kotlinx.serialization.json)
-    androidTestImplementation(project(":visual-testing"))
+    androidTestImplementation(libs.maps.testing.visual) {
+        // Exclude maps-testing-golden to avoid pulling 2D play-services-maps and newer Compose UI.
+        exclude(group = "com.google.maps.android", module = "maps-testing-golden")
+    }
     debugImplementation(libs.androidx.ui.tooling)
     debugImplementation(libs.androidx.ui.test.manifest)
 }
