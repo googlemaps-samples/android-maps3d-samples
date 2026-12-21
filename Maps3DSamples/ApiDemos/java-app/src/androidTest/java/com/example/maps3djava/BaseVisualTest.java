@@ -61,6 +61,7 @@ public abstract class BaseVisualTest {
         } else {
             geminiModel = GeminiVisualTestHelper.DEFAULT_FALLBACK_MODEL;
         }
+        // maps-testing-visual's Java no-arg constructor reads the "gemini.model" system property.
         System.setProperty("gemini.model", geminiModel);
         helper = new GeminiVisualTestHelper();
         
