@@ -28,9 +28,11 @@ import androidx.compose.ui.viewinterop.AndroidView
 import com.example.snippets.kotlin.annotations.SnippetGroup
 import com.example.snippets.kotlin.annotations.SnippetItem
 import com.google.android.gms.maps3d.GoogleMap3D
+import com.google.android.gms.maps3d.Map3DInitConfig
 import com.google.android.gms.maps3d.Map3DView
 import com.google.android.gms.maps3d.OnMap3DViewReadyCallback
 import com.google.android.gms.maps3d.model.Map3DMode
+import com.google.android.gms.maps3d.model.MapColorScheme
 import com.google.android.gms.maps3d.model.camera
 import com.google.android.gms.maps3d.model.latLngAltitude
 
@@ -44,6 +46,7 @@ class MapInitSnippets {
     /**
      * Initializes a standard 3D Map View using AndroidView in Compose.
      */
+    // [END_EXCLUDE]
     @Composable
     // [START_EXCLUDE]
     @Suppress("unused")
@@ -52,7 +55,6 @@ class MapInitSnippets {
         description = "Shows how to add a Map3DView to an AndroidView which bridges to " +
             "Jetpack Compose.",
     )
-    // [END_EXCLUDE]
     fun BasicMap3D() {
         AndroidView(
             modifier = Modifier.fillMaxSize(),
@@ -114,5 +116,29 @@ class MapInitSnippets {
             }
         }
         // [END maps_android_3d_init_listeners_kt]
+    }
+
+    /**
+     * Configures the map color scheme at initialization and at runtime.
+     */
+    @Suppress("unused")
+    @SnippetItem(
+        title = "3. Set Map Color Scheme",
+        description = "Configures MapColorScheme via Map3DInitConfig.create and updates it at runtime.",
+    )
+    fun setMapColorScheme(context: Context, map: GoogleMap3D) {
+        // [START maps_android_3d_init_color_scheme_kt]
+        // 1. Set initial color scheme via Map3DInitConfig (mapMode defaults to ROADMAP in 16.1.0)
+        val initConfig = Map3DInitConfig.create(
+            mapMode = Map3DMode.ROADMAP,
+            mapColorScheme = MapColorScheme.DARK,
+        )
+        val map3DView = Map3DView(context, initConfig)
+
+        // 2. Or update and inspect the color scheme dynamically at runtime
+        map.setMapColorScheme(MapColorScheme.DARK)
+        val currentScheme = map.getMapColorScheme()
+        Log.d("MapInitSnippets", "Color scheme: $currentScheme, view ready: ${map3DView.id}")
+        // [END maps_android_3d_init_color_scheme_kt]
     }
 }

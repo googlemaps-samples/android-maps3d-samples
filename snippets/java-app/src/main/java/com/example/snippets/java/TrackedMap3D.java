@@ -129,6 +129,22 @@ public class TrackedMap3D {
         delegate.setLocale(options);
     }
 
+    public int getMapMode() {
+        return delegate.getMapMode();
+    }
+
+    public void setMapMode(int mapMode) {
+        delegate.setMapMode(mapMode);
+    }
+
+    public int getMapColorScheme() {
+        return delegate.getMapColorScheme();
+    }
+
+    public void setMapColorScheme(int mapColorScheme) {
+        delegate.setMapColorScheme(mapColorScheme);
+    }
+
     public UiControlSettings getUiControlSettings() {
         UiControlSettings settings = delegate.getUiControlSettings();
         if (settings != null && !items.contains(settings)) {

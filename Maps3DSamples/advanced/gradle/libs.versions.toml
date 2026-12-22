@@ -18,7 +18,7 @@ composeBom = "2026.09.00"
 
 hilt = "2.61"
 ksp = "2.3.12"
-playServicesMaps3d = "16.0.1"
+playServicesMaps3d = "16.1.0"
 playServicesBase = "18.11.1"
 secretsGradlePlugin = "2.0.1"
 truth = "1.4.5"

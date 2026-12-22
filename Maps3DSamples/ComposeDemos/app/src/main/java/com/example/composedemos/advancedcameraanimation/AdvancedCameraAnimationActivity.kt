@@ -276,7 +276,7 @@ fun AdvancedCameraAnimationScreen(
                         is CameraKeyframe.FlyAround -> {
                             val options = flyAroundOptions {
                                 center = step.centerCamera
-                                rounds = step.rounds
+                                repeatCount = step.rounds
                                 durationInMillis = step.durationMs
                             }
                             awaitCameraUpdate(map, options.toCameraUpdate())

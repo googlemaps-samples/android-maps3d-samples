@@ -438,7 +438,7 @@ class CameraControlsActivity : SampleBaseActivity() {
                     flyAroundOptions {
                         center = targetCam
                         durationInMillis = MT_RAINIER_ORBIT_DURATION_MS
-                        rounds = MT_RAINIER_ORBIT_ROUNDS
+                        repeatCount = MT_RAINIER_ORBIT_ROUNDS
                     }
                 )
             }
@@ -463,7 +463,7 @@ class CameraControlsActivity : SampleBaseActivity() {
             flyAroundOptions {
                 center = camera
                 durationInMillis = 5_000
-                rounds = 1.0
+                repeatCount = 1.0
             }
         )
     }

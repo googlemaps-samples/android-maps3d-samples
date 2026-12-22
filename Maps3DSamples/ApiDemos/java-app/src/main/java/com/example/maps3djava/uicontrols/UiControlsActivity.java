@@ -84,6 +84,7 @@ public class UiControlsActivity extends SampleBaseActivity {
   private Chip chipCompass;
   private Chip chipPanVertical;
   private Chip chipPanHorizontal;
+  private Chip chipMapMode;
   private RadioGroup rgPlacement;
 
   // --- State Variables ---
@@ -164,6 +165,7 @@ public class UiControlsActivity extends SampleBaseActivity {
     chipCompass = findViewById(R.id.chip_compass);
     chipPanVertical = findViewById(R.id.chip_pan_vertical);
     chipPanHorizontal = findViewById(R.id.chip_pan_horizontal);
+    chipMapMode = findViewById(R.id.chip_map_mode);
     rgPlacement = findViewById(R.id.rg_controls_placement);
 
     if (btnCollapse != null) {
@@ -212,6 +214,7 @@ public class UiControlsActivity extends SampleBaseActivity {
     if (chipCompass != null) chipCompass.setOnCheckedChangeListener(chipListener);
     if (chipPanVertical != null) chipPanVertical.setOnCheckedChangeListener(chipListener);
     if (chipPanHorizontal != null) chipPanHorizontal.setOnCheckedChangeListener(chipListener);
+    if (chipMapMode != null) chipMapMode.setOnCheckedChangeListener(chipListener);
 
     if (rgPlacement != null) {
       rgPlacement.setOnCheckedChangeListener((group, checkedId) -> {
@@ -232,6 +235,7 @@ public class UiControlsActivity extends SampleBaseActivity {
     if (chipCompass != null) chipCompass.setChecked(checked);
     if (chipPanVertical != null) chipPanVertical.setChecked(checked);
     if (chipPanHorizontal != null) chipPanHorizontal.setChecked(checked);
+    if (chipMapMode != null) chipMapMode.setChecked(checked);
     isSyncingUi = false;
   }
 
@@ -275,6 +279,7 @@ public class UiControlsActivity extends SampleBaseActivity {
 
     uiSettings.setUiControlsPlacement(primaryControls, primaryPlacement);
     uiSettings.setUiControlsPlacement(secondaryControls, secondaryPlacement);
+    uiSettings.setMapModeControlEnabled(chipMapMode != null && chipMapMode.isChecked());
     Map3DUiControls localUiControls = new Map3DUiControls(
         chipZoom != null && chipZoom.isChecked(),
         chipTilt != null && chipTilt.isChecked(),

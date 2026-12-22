@@ -93,6 +93,7 @@ class UiControlsActivity : SampleBaseActivity() {
     private var chipCompass: Chip? = null
     private var chipPanVertical: Chip? = null
     private var chipPanHorizontal: Chip? = null
+    private var chipMapMode: Chip? = null
     private var rgPlacement: RadioGroup? = null
 
     // --- State Variables ---
@@ -146,6 +147,7 @@ class UiControlsActivity : SampleBaseActivity() {
         chipCompass = findViewById(R.id.chip_compass)
         chipPanVertical = findViewById(R.id.chip_pan_vertical)
         chipPanHorizontal = findViewById(R.id.chip_pan_horizontal)
+        chipMapMode = findViewById(R.id.chip_map_mode)
         rgPlacement = findViewById(R.id.rg_controls_placement)
 
         btnCollapse?.setOnClickListener {
@@ -178,6 +180,7 @@ class UiControlsActivity : SampleBaseActivity() {
         chipCompass?.setOnCheckedChangeListener { _, _ -> chipListener() }
         chipPanVertical?.setOnCheckedChangeListener { _, _ -> chipListener() }
         chipPanHorizontal?.setOnCheckedChangeListener { _, _ -> chipListener() }
+        chipMapMode?.setOnCheckedChangeListener { _, _ -> chipListener() }
 
         rgPlacement?.setOnCheckedChangeListener { _, _ ->
             if (!isSyncingUi) {
@@ -196,6 +199,7 @@ class UiControlsActivity : SampleBaseActivity() {
         chipCompass?.isChecked = checked
         chipPanVertical?.isChecked = checked
         chipPanHorizontal?.isChecked = checked
+        chipMapMode?.isChecked = checked
         isSyncingUi = false
     }
 
@@ -222,6 +226,7 @@ class UiControlsActivity : SampleBaseActivity() {
 
         uiSettings.setUiControlsPlacement(primaryControls, primaryPlacement)
         uiSettings.setUiControlsPlacement(secondaryControls, secondaryPlacement)
+        uiSettings.setMapModeControlEnabled(chipMapMode?.isChecked == true)
         val localUiControls = Map3DUiControls(
             zoom = chipZoom?.isChecked == true,
             tilt = chipTilt?.isChecked == true,

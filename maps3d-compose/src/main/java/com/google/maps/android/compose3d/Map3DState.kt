@@ -46,19 +46,24 @@ class Map3DState {
     private var lastSyncedCamera: Camera? = null
     private var lastSyncedCameraRestriction: CameraRestriction? = null
     private var lastSyncedMapMode: Int? = null
+    private var lastSyncedMapColorScheme: Int? = null
     var hasCalledOnMapReady: Boolean = false
 
     /**
-     * Records the initial [camera] and [mapMode] configured at [com.google.android.gms.maps3d.Map3DView]
-     * creation so that subsequent recompositions (e.g. toggling mapMode) do not redundantly re-apply
-     * the initial static camera over an active camera flight.
+     * Records the initial [camera], [mapMode], and [mapColorScheme] configured at
+     * [com.google.android.gms.maps3d.Map3DView] creation so that subsequent recompositions
+     * (e.g. toggling mapMode) do not redundantly re-apply the initial static camera over an
+     * active camera flight.
      */
-    fun initFromOptions(camera: Camera, mapMode: Int) {
+    fun initFromOptions(camera: Camera, mapMode: Int, mapColorScheme: Int? = null) {
         if (lastSyncedCamera == null) {
             lastSyncedCamera = camera
         }
         if (lastSyncedMapMode == null) {
             lastSyncedMapMode = mapMode
+        }
+        if (lastSyncedMapColorScheme == null && mapColorScheme != null) {
+            lastSyncedMapColorScheme = mapColorScheme
         }
     }
 
@@ -89,6 +94,16 @@ class Map3DState {
         if (lastSyncedMapMode != mapMode) {
             map.setMapMode(mapMode)
             lastSyncedMapMode = mapMode
+        }
+    }
+
+    /**
+     * Synchronizes the map color scheme only when [mapColorScheme] has changed.
+     */
+    fun syncMapColorScheme(map: GoogleMap3D, mapColorScheme: Int) {
+        if (lastSyncedMapColorScheme != mapColorScheme) {
+            map.setMapColorScheme(mapColorScheme)
+            lastSyncedMapColorScheme = mapColorScheme
         }
     }
 

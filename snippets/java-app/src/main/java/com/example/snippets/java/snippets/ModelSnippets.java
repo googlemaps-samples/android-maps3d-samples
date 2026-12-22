@@ -66,18 +66,12 @@ public class ModelSnippets {
 
         Model model = map.addModel(options);
         // [START_EXCLUDE]
-        model.setClickListener(
-                () -> {
-                    new Handler(Looper.getMainLooper())
-                            .post(
-                                    () -> {
-                                        Toast.makeText(
-                                                        context,
-                                                        "Model Clicked!",
-                                                        Toast.LENGTH_SHORT)
-                                                .show();
-                                    });
-                });
+        model.setClickListener(() -> {
+            new Handler(Looper.getMainLooper())
+                    .post(() -> {
+                        Toast.makeText(context, "Model Clicked!", Toast.LENGTH_SHORT).show();
+                    });
+        });
         // [END_EXCLUDE]
         // [END maps_android_3d_model_add_java]
 

@@ -18,7 +18,7 @@ kotlin = "2.5.0"
 lifecycleRuntimeKtx = "2.11.1"
 
 # TODO: Prerequisites - Add the Maps 3D SDK version
-# playServicesMaps3d = "16.0.1"
+# playServicesMaps3d = "16.1.0"
 secretsGradlePlugin = "2.0.1"
 
 [libraries]

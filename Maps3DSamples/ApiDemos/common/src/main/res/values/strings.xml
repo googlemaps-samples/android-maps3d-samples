@@ -330,6 +330,7 @@
     <string name="ui_control_chip_compass">Compass</string>
     <string name="ui_control_chip_pan_vertical">Pan Vertical</string>
     <string name="ui_control_chip_pan_horizontal">Pan Horizontal</string>
+    <string name="ui_control_chip_map_mode">Map Mode</string>
 
     <!-- Store Locator (2D Roadmap / 3D Hybrid) Sample strings -->
     <string name="store_locator_panel_title">Store Locator (2D Roadmap)</string>

@@ -71,18 +71,12 @@ public class PolygonSnippets {
 
         Polygon polygon = map.addPolygon(options);
         // [START_EXCLUDE]
-        polygon.setClickListener(
-                () -> {
-                    new Handler(Looper.getMainLooper())
-                            .post(
-                                    () -> {
-                                        Toast.makeText(
-                                                        context,
-                                                        "Polygon Clicked!",
-                                                        Toast.LENGTH_SHORT)
-                                                .show();
-                                    });
-                });
+        polygon.setClickListener(() -> {
+            new Handler(Looper.getMainLooper())
+                    .post(() -> {
+                        Toast.makeText(context, "Polygon Clicked!", Toast.LENGTH_SHORT).show();
+                    });
+        });
         // [END_EXCLUDE]
         // [END maps_android_3d_polygon_add_java]
 
@@ -118,18 +112,12 @@ public class PolygonSnippets {
 
         Polygon polygon = map.addPolygon(options);
         // [START_EXCLUDE]
-        polygon.setClickListener(
-                () -> {
-                    new Handler(Looper.getMainLooper())
-                            .post(
-                                    () -> {
-                                        Toast.makeText(
-                                                        context,
-                                                        "Polygon Clicked!",
-                                                        Toast.LENGTH_SHORT)
-                                                .show();
-                                    });
-                });
+        polygon.setClickListener(() -> {
+            new Handler(Looper.getMainLooper())
+                    .post(() -> {
+                        Toast.makeText(context, "Polygon Clicked!", Toast.LENGTH_SHORT).show();
+                    });
+        });
         // [END_EXCLUDE]
         // [END maps_android_3d_polygon_extruded_java]
 
@@ -174,18 +162,12 @@ public class PolygonSnippets {
 
         Polygon polygon = map.addPolygon(options);
         // [START_EXCLUDE]
-        polygon.setClickListener(
-                () -> {
-                    new Handler(Looper.getMainLooper())
-                            .post(
-                                    () -> {
-                                        Toast.makeText(
-                                                        context,
-                                                        "Polygon Clicked!",
-                                                        Toast.LENGTH_SHORT)
-                                                .show();
-                                    });
-                });
+        polygon.setClickListener(() -> {
+            new Handler(Looper.getMainLooper())
+                    .post(() -> {
+                        Toast.makeText(context, "Polygon Clicked!", Toast.LENGTH_SHORT).show();
+                    });
+        });
         // [END_EXCLUDE]
         // [END maps_android_3d_polygon_hole_java]
 

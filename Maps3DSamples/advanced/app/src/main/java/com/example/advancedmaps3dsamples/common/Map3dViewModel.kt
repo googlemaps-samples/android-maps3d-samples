@@ -370,7 +370,7 @@ abstract class Map3dViewModel : ViewModel() {
         flyAroundOptions {
           center = camera
           durationInMillis = duration.inWholeMilliseconds
-          this.rounds = rounds
+          repeatCount = rounds
         }
       )
     }

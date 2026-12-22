@@ -59,14 +59,13 @@ public class PlaceSnippets {
                         if (placeId != null) {
                             // Handle place click - Show a Toast on the UI thread
                             new Handler(Looper.getMainLooper())
-                                    .post(
-                                            () -> {
-                                                Toast.makeText(
-                                                                context,
-                                                                "Clicked Place ID: " + placeId,
-                                                                Toast.LENGTH_SHORT)
-                                                        .show();
-                                            });
+                                    .post(() -> {
+                                        Toast.makeText(
+                                                        context,
+                                                        "Clicked Place ID: " + placeId,
+                                                        Toast.LENGTH_SHORT)
+                                                .show();
+                                    });
                             return true;
                         }
                         return false;

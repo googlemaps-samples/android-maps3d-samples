@@ -136,6 +136,7 @@ fun RoadmapModeScreen() {
         GoogleMap3D(
             camera = currentCameraState,
             mapMode = selectedMapMode,
+            mapColorScheme = settings.colorScheme.value,
             modifier = Modifier.fillMaxSize(),
             onMapReady = { map ->
                 googleMap3D = map

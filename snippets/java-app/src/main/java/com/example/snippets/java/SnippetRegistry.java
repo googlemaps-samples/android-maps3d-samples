@@ -67,6 +67,7 @@ public class SnippetRegistry {
                             Collections.emptyList(), ControlPlacement.TOP);
                     uiSettings.setUiControlsPlacement(
                             Collections.emptyList(), ControlPlacement.BOTTOM);
+                    uiSettings.setMapModeControlEnabled(true);
                 }
             } catch (Exception e) {
                 /* ignore */

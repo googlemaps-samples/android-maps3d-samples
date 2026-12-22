@@ -444,7 +444,7 @@ fun MarkersScreen() {
                 flyAroundOptions {
                     center = targetCamera
                     durationInMillis = 5.seconds.inWholeMilliseconds
-                    rounds = 1.0
+                    repeatCount = 1.0
                 },
             )
             if (!isActive || !isTouring) break

@@ -27,7 +27,7 @@ import kotlin.math.floor
 
 val headingRange = 0.0..360.0
 val tiltRange = 0.0..90.0
-val rangeRange = 0.0..63170000.0
+val rangeRange = 0.0..LatLngAltitude.MAX_ALTITUDE_METERS
 val rollRange = -360.0..360.0
 
 val latitudeRange = -90.0..90.0
@@ -242,14 +242,14 @@ fun Camera.copy(
 fun FlyAroundOptions.copy(
     center: Camera? = null,
     durationInMillis: Long? = null,
-    rounds: Double? = null,
+    repeatCount: Double? = null,
 ): FlyAroundOptions {
     val objectToCopy = this
 
     return flyAroundOptions {
         this.center = (center ?: objectToCopy.center)
         this.durationInMillis = durationInMillis ?: objectToCopy.durationInMillis
-        this.rounds = rounds ?: objectToCopy.rounds
+        this.repeatCount = repeatCount ?: objectToCopy.repeatCount
     }
 }
 

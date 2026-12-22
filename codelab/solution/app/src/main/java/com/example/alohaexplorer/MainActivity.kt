@@ -214,7 +214,7 @@ class MainActivity : AppCompatActivity(), OnMap3DViewReadyCallback {
             map.awaitCameraAnimation(
                 flyAroundOptions {
                     center = camera
-                    rounds = 1.0
+                    repeatCount = 1.0
                     durationInMillis = 3.seconds.inWholeMilliseconds
                 }
             )
@@ -270,7 +270,7 @@ class MainActivity : AppCompatActivity(), OnMap3DViewReadyCallback {
                     range = 20_000.0
                     heading = 0.0
                 }
-                rounds = 1.0 // One full circle
+                repeatCount = 1.0 // One full circle
                 durationInMillis = orbitDuration.inWholeMilliseconds
             }
         )

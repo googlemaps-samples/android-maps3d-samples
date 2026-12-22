@@ -57,35 +57,33 @@ public class MapActivity extends AppCompatActivity {
         map3DView.onCreate(savedInstanceState);
 
         findViewById(R.id.snapshot_button)
-                .setOnClickListener(
-                        v -> {
-                            if (map != null) {
-                                Camera cam = map.getCamera();
-                                if (cam != null) {
-                                    LatLngAltitude center = cam.getCenter();
-                                    double rawHeading =
-                                            cam.getHeading() != null ? cam.getHeading() : 0.0;
-                                    double heading = (rawHeading % 360.0 + 360.0) % 360.0;
+                .setOnClickListener(v -> {
+                    if (map != null) {
+                        Camera cam = map.getCamera();
+                        if (cam != null) {
+                            LatLngAltitude center = cam.getCenter();
+                            double rawHeading = cam.getHeading() != null ? cam.getHeading() : 0.0;
+                            double heading = (rawHeading % 360.0 + 360.0) % 360.0;
 
-                                    double rawRoll = cam.getRoll() != null ? cam.getRoll() : 0.0;
-                                    double roll = rawRoll == -0.0 ? 0.0 : rawRoll;
+                            double rawRoll = cam.getRoll() != null ? cam.getRoll() : 0.0;
+                            double roll = rawRoll == -0.0 ? 0.0 : rawRoll;
 
-                                    Log.d(
-                                            "MapActivity",
-                                            String.format(
-                                                    "Camera Pose:\ncenter = latLngAltitude {\n    latitude = %.6f\n    longitude = %.6f\n    altitude = %.2f\n}\ntilt = %.2f\nheading = %.2f\nrange = %.2f\nroll = %.2f",
-                                                    center.getLatitude(),
-                                                    center.getLongitude(),
-                                                    center.getAltitude(),
-                                                    cam.getTilt() != null ? cam.getTilt() : 0.0,
-                                                    heading,
-                                                    cam.getRange() != null ? cam.getRange() : 0.0,
-                                                    roll));
-                                }
-                            } else {
-                                Log.d("MapActivity", "Map NOT initialized yet");
-                            }
-                        });
+                            Log.d(
+                                    "MapActivity",
+                                    String.format(
+                                            "Camera Pose:\ncenter = latLngAltitude {\n    latitude = %.6f\n    longitude = %.6f\n    altitude = %.2f\n}\ntilt = %.2f\nheading = %.2f\nrange = %.2f\nroll = %.2f",
+                                            center.getLatitude(),
+                                            center.getLongitude(),
+                                            center.getAltitude(),
+                                            cam.getTilt() != null ? cam.getTilt() : 0.0,
+                                            heading,
+                                            cam.getRange() != null ? cam.getRange() : 0.0,
+                                            roll));
+                        }
+                    } else {
+                        Log.d("MapActivity", "Map NOT initialized yet");
+                    }
+                });
 
         findViewById(R.id.reset_view_button).setOnClickListener(v -> runSnippet());
 
@@ -105,34 +103,32 @@ public class MapActivity extends AppCompatActivity {
         }
 
         findViewById(R.id.previous_button)
-                .setOnClickListener(
-                        v -> {
-                            if (snippetList.isEmpty()) return;
-                            if (currentIndex > 0) {
-                                currentIndex--;
-                            } else {
-                                currentIndex = snippetList.size() - 1;
-                            }
-                            SnippetItemInfo item = snippetList.get(currentIndex);
-                            groupTitle = item.getGroupTitle();
-                            snippetTitle = item.getTitle();
-                            runSnippet();
-                        });
+                .setOnClickListener(v -> {
+                    if (snippetList.isEmpty()) return;
+                    if (currentIndex > 0) {
+                        currentIndex--;
+                    } else {
+                        currentIndex = snippetList.size() - 1;
+                    }
+                    SnippetItemInfo item = snippetList.get(currentIndex);
+                    groupTitle = item.getGroupTitle();
+                    snippetTitle = item.getTitle();
+                    runSnippet();
+                });
 
         findViewById(R.id.next_button)
-                .setOnClickListener(
-                        v -> {
-                            if (snippetList.isEmpty()) return;
-                            if (currentIndex < snippetList.size() - 1) {
-                                currentIndex++;
-                            } else {
-                                currentIndex = 0;
-                            }
-                            SnippetItemInfo item = snippetList.get(currentIndex);
-                            groupTitle = item.getGroupTitle();
-                            snippetTitle = item.getTitle();
-                            runSnippet();
-                        });
+                .setOnClickListener(v -> {
+                    if (snippetList.isEmpty()) return;
+                    if (currentIndex < snippetList.size() - 1) {
+                        currentIndex++;
+                    } else {
+                        currentIndex = 0;
+                    }
+                    SnippetItemInfo item = snippetList.get(currentIndex);
+                    groupTitle = item.getGroupTitle();
+                    snippetTitle = item.getTitle();
+                    runSnippet();
+                });
 
         map3DView.getMap3DViewAsync(
                 new OnMap3DViewReadyCallback() {
@@ -147,13 +143,12 @@ public class MapActivity extends AppCompatActivity {
 
                     @Override
                     public void onError(@NonNull Exception error) {
-                        runOnUiThread(
-                                () ->
-                                        Toast.makeText(
-                                                        MapActivity.this,
-                                                        "Map Error: " + error.getMessage(),
-                                                        Toast.LENGTH_LONG)
-                                                .show());
+                        runOnUiThread(() ->
+                                Toast.makeText(
+                                                MapActivity.this,
+                                                "Map Error: " + error.getMessage(),
+                                                Toast.LENGTH_LONG)
+                                        .show());
                     }
                 });
     }
@@ -182,39 +177,35 @@ public class MapActivity extends AppCompatActivity {
                                 () -> {
                                     try {
                                         finalSnippet.getAction().execute(MapActivity.this, map);
-                                        runOnUiThread(
-                                                () ->
-                                                        Toast.makeText(
-                                                                        MapActivity.this,
-                                                                        finalSnippet.getGroupTitle()
-                                                                                + ": "
-                                                                                + finalSnippet
-                                                                                        .getTitle()
-                                                                                + ".\n"
-                                                                                + finalSnippet
-                                                                                        .getDescription(),
-                                                                        Toast.LENGTH_LONG)
-                                                                .show());
+                                        runOnUiThread(() ->
+                                                Toast.makeText(
+                                                                MapActivity.this,
+                                                                finalSnippet.getGroupTitle()
+                                                                        + ": "
+                                                                        + finalSnippet.getTitle()
+                                                                        + ".\n"
+                                                                        + finalSnippet
+                                                                                .getDescription(),
+                                                                Toast.LENGTH_LONG)
+                                                        .show());
                                     } catch (Exception e) {
-                                        runOnUiThread(
-                                                () ->
-                                                        Toast.makeText(
-                                                                        MapActivity.this,
-                                                                        "Error: " + e.getMessage(),
-                                                                        Toast.LENGTH_LONG)
-                                                                .show());
+                                        runOnUiThread(() ->
+                                                Toast.makeText(
+                                                                MapActivity.this,
+                                                                "Error: " + e.getMessage(),
+                                                                Toast.LENGTH_LONG)
+                                                        .show());
                                         e.printStackTrace();
                                     }
                                 },
                                 3000);
             } else {
-                runOnUiThread(
-                        () ->
-                                Toast.makeText(
-                                                MapActivity.this,
-                                                "Snippet not found: " + snippetTitle,
-                                                Toast.LENGTH_LONG)
-                                        .show());
+                runOnUiThread(() ->
+                        Toast.makeText(
+                                        MapActivity.this,
+                                        "Snippet not found: " + snippetTitle,
+                                        Toast.LENGTH_LONG)
+                                .show());
             }
         }
     }

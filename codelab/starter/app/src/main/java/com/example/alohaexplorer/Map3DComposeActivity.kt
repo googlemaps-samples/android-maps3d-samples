@@ -129,7 +129,7 @@ fun Map3DContainer(
                                 tilt = 45.0
                                 range = 20_000.0
                             }
-                            rounds = 1.0
+                            repeatCount = 1.0
                             durationInMillis = 5000L
                         }
                     )

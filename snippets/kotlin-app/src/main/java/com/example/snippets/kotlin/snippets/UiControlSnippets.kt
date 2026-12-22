@@ -22,6 +22,7 @@ import com.example.snippets.kotlin.annotations.SnippetItem
 import com.google.android.gms.maps3d.UiControlSettings.ControlOrientation
 import com.google.android.gms.maps3d.UiControlSettings.ControlPlacement
 import com.google.android.gms.maps3d.model.CompassControl
+import com.google.android.gms.maps3d.model.MapModeControl
 import com.google.android.gms.maps3d.model.PanHorizontalControl
 import com.google.android.gms.maps3d.model.PanVerticalControl
 import com.google.android.gms.maps3d.model.RotateControl
@@ -170,9 +171,32 @@ class UiControlSnippets(
                 uiSettings.setUiControlsPlacement(emptyList(), ControlPlacement.LEADING)
                 uiSettings.setUiControlsPlacement(emptyList(), ControlPlacement.TOP)
                 uiSettings.setUiControlsPlacement(emptyList(), ControlPlacement.BOTTOM)
+                uiSettings.setMapModeControlEnabled(false)
             }
             // [END maps_android_3d_ui_controls_hide_kt]
         }
+    }
+
+    /**
+     * Toggles the built-in map mode control and places it explicitly on the leading edge.
+     */
+    @Suppress("unused")
+    @SnippetItem(
+        title = "5. Toggle Map Mode Control",
+        description = "Checks, enables, and places the built-in MapModeControl via UiControlSettings.",
+    )
+    fun toggleMapModeControl() {
+        focusSampleScene()
+        // [START maps_android_3d_ui_controls_map_mode_kt]
+        map.getUiControlSettings()?.let { uiSettings ->
+            val wasEnabled = uiSettings.isMapModeControlEnabled()
+            uiSettings.setMapModeControlEnabled(!wasEnabled)
+            uiSettings.setUiControlsPlacement(
+                listOf(MapModeControl()),
+                ControlPlacement.LEADING,
+            )
+        }
+        // [END maps_android_3d_ui_controls_map_mode_kt]
     }
 
     private fun focusSampleScene() {

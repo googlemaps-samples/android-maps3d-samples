@@ -67,18 +67,12 @@ public class PolylineSnippets {
 
         Polyline polyline = map.addPolyline(options);
         // [START_EXCLUDE]
-        polyline.setClickListener(
-                () -> {
-                    new Handler(Looper.getMainLooper())
-                            .post(
-                                    () -> {
-                                        Toast.makeText(
-                                                        context,
-                                                        "Polyline Clicked!",
-                                                        Toast.LENGTH_SHORT)
-                                                .show();
-                                    });
-                });
+        polyline.setClickListener(() -> {
+            new Handler(Looper.getMainLooper())
+                    .post(() -> {
+                        Toast.makeText(context, "Polyline Clicked!", Toast.LENGTH_SHORT).show();
+                    });
+        });
         // [END_EXCLUDE]
         // [END maps_android_3d_polyline_add_java]
 
@@ -114,18 +108,12 @@ public class PolylineSnippets {
 
         Polyline polyline = map.addPolyline(options);
         // [START_EXCLUDE]
-        polyline.setClickListener(
-                () -> {
-                    new Handler(Looper.getMainLooper())
-                            .post(
-                                    () -> {
-                                        Toast.makeText(
-                                                        context,
-                                                        "Polyline Clicked!",
-                                                        Toast.LENGTH_SHORT)
-                                                .show();
-                                    });
-                });
+        polyline.setClickListener(() -> {
+            new Handler(Looper.getMainLooper())
+                    .post(() -> {
+                        Toast.makeText(context, "Polyline Clicked!", Toast.LENGTH_SHORT).show();
+                    });
+        });
         // [END_EXCLUDE]
         // [END maps_android_3d_polyline_options_java]
 
