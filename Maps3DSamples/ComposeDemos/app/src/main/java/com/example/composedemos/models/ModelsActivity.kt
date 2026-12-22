@@ -257,7 +257,7 @@ private suspend fun runAnimationSequence(googleMap3D: com.google.android.gms.map
         flyAroundOptions {
             center = camera
             durationInMillis = 3500
-            rounds = 0.5
+            repeatCount = 0.5
         },
     )
     googleMap3D.awaitCameraAnimation()

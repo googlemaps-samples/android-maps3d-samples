@@ -13,6 +13,59 @@ This guide assists developers in migrating their codebases to newer versions of 
 
 ---
 
+## Migrating from 16.0.1 to 16.1.0
+
+This release adds map color-scheme support (`MapColorScheme`), the built-in map mode toggle (`MapModeControl`), defaults `Map3DInitConfig.create()` to `Map3DMode.ROADMAP`, replaces `FlyAroundOptions.rounds` with `repeatCount`, and corrects `LatLngAltitude.MAX_ALTITUDE_METERS`.
+
+### 1. Dependency Update
+Update the SDK dependency version in your `build.gradle` or `gradle/libs.versions.toml`:
+
+*   **Action**: Update `playServicesMaps3d` version from `16.0.1` to `16.1.0`.
+
+### 2. Replace Deprecated `FlyAroundOptions.rounds` with `repeatCount`
+
+`FlyAroundOptions.getRounds()` and `FlyAroundOptions.setRounds(double)` are deprecated in `16.1.0`. Use `getRepeatCount()` / `setRepeatCount(double)` (or `repeatCount = ...` in the Kotlin `flyAroundOptions { ... }` DSL).
+
+**Kotlin**:
+```diff
+ val options = flyAroundOptions {
+     center = targetCamera
+-    rounds = 2.0
++    repeatCount = 2.0
+     durationInMillis = 6_000
+ }
+```
+
+**Java**:
+```diff
+-options.setRounds(2.0);
+-double count = options.getRounds();
++options.setRepeatCount(2.0);
++double count = options.getRepeatCount();
+```
+
+### 3. `Map3DInitConfig.create()` Defaults to `Map3DMode.ROADMAP`
+
+`Map3DInitConfig.create()` and XML attribute parsing (`Map3DInitConfig.fromAttributeSet`) now default `mapMode` to `Map3DMode.ROADMAP` when omitted. If your app expects `HYBRID` or `SATELLITE`, continue passing `mapMode` explicitly.
+
+### 4. Configure `MapColorScheme` Programmatically
+
+`MapColorScheme` (`LIGHT`, `DARK`, `FOLLOW_SYSTEM`) is exposed via `Map3DInitConfig.create(..., mapColorScheme = ...)` and `GoogleMap3D.setMapColorScheme(...)` / `getMapColorScheme()`.
+
+> [!NOTE]
+> Configure `MapColorScheme` programmatically in Kotlin/Java (or via `GoogleMap3D(mapColorScheme = ...)` in `maps3d-compose`) rather than via layout XML in `16.1.0`.
+
+### 5. Control Built-in `MapModeControl` Visibility
+
+`UiControlSettings` now exposes `isMapModeControlEnabled()` and `setMapModeControlEnabled(boolean)` (plus XML `map3d:mapModeControlEnabled`) to show or hide the built-in `MapModeControl` independently of `setUiControlsPlacement(...)`.
+
+### 6. `LatLngAltitude.MAX_ALTITUDE_METERS` & `OnMap3DViewReadyCallback.onError`
+
+*   `LatLngAltitude.MAX_ALTITUDE_METERS` is corrected from `6.317E7` to `6.371E7` (`63,710,000.0`).
+*   `OnMap3DViewReadyCallback.onError(Exception)` now defaults to logging the error instead of throwing when not overridden.
+
+---
+
 ## Migrating from 0.2.2 to 16.0.1
 
 This release graduates the SDK version to `16.0.1` (superseding `16.0.0` to resolve a JDK 21+ `javac` bytecode parameter annotation issue on `Map3DControl` subclasses and to restore Jetpack Compose `$stable` fields on `GoogleMap3D`, `Map3DView`, and `Popover`) and updates the click listener API, XML attribute naming, and theme attributes.

@@ -112,7 +112,7 @@ class CameraControlSnippets(
             // Orbit around the target using DSL
             val options = flyAroundOptions {
                 center = targetCamera
-                rounds = 2.0 // 2 full rotations
+                repeatCount = 2.0 // 2 full rotations
                 durationInMillis = 6_000
             }
 
@@ -165,7 +165,7 @@ class CameraControlSnippets(
             map.flyCameraAround(
                 flyAroundOptions {
                     center = targetCamera
-                    rounds = 10.0
+                    repeatCount = 10.0
                     durationInMillis = 30_000
                 },
             )

@@ -46,14 +46,13 @@ public class SnippetRunTest {
 
             try (ActivityScenario<MapActivity> scenario = ActivityScenario.launch(intent)) {
                 CountDownLatch latch = new CountDownLatch(1);
-                scenario.onActivity(
-                        activity -> {
-                            // Verify map view exists
-                            Map3DView map = activity.findViewById(R.id.map);
-                            if (map != null) {
-                                latch.countDown();
-                            }
-                        });
+                scenario.onActivity(activity -> {
+                    // Verify map view exists
+                    Map3DView map = activity.findViewById(R.id.map);
+                    if (map != null) {
+                        latch.countDown();
+                    }
+                });
                 if (!latch.await(5, TimeUnit.SECONDS)) {
                     fail("Map3DView not found or activity timeout for snippet: " + snippetTitle);
                 }

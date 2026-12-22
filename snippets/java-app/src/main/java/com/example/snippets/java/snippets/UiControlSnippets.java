@@ -29,6 +29,7 @@ import com.google.android.gms.maps3d.model.CompassControl;
 import com.google.android.gms.maps3d.model.FlyToOptions;
 import com.google.android.gms.maps3d.model.LatLngAltitude;
 import com.google.android.gms.maps3d.model.Map3DControl;
+import com.google.android.gms.maps3d.model.MapModeControl;
 import com.google.android.gms.maps3d.model.PanHorizontalControl;
 import com.google.android.gms.maps3d.model.PanVerticalControl;
 import com.google.android.gms.maps3d.model.RotateControl;
@@ -180,10 +181,30 @@ public class UiControlSnippets {
                                         Collections.emptyList(), ControlPlacement.TOP);
                                 uiSettings.setUiControlsPlacement(
                                         Collections.emptyList(), ControlPlacement.BOTTOM);
+                                uiSettings.setMapModeControlEnabled(false);
                             }
                             // [END maps_android_3d_ui_controls_hide_java]
                         },
                         2000);
+    }
+
+    /** Toggles the built-in map mode control and places it explicitly on the leading edge. */
+    @SuppressWarnings("unused")
+    @SnippetItem(
+            title = "5. Toggle Map Mode Control",
+            description =
+                    "Checks, enables, and places the built-in MapModeControl via UiControlSettings.")
+    public void toggleMapModeControl() {
+        focusSampleScene();
+        // [START maps_android_3d_ui_controls_map_mode_java]
+        UiControlSettings uiSettings = map.getUiControlSettings();
+        if (uiSettings != null) {
+            boolean wasEnabled = uiSettings.isMapModeControlEnabled();
+            uiSettings.setMapModeControlEnabled(!wasEnabled);
+            uiSettings.setUiControlsPlacement(
+                    Collections.singletonList(new MapModeControl()), ControlPlacement.LEADING);
+        }
+        // [END maps_android_3d_ui_controls_map_mode_java]
     }
 
     private void focusSampleScene() {

@@ -35,16 +35,25 @@
     "flyCameraTo",
     "getCamera",
     "getCameraRestriction",
+    "getMapColorScheme",
     "getMapMode",
+    "getUiControlSettings",
     "setCamera",
     "setCameraAnimationEndListener",
     "setCameraChangedListener",
     "setCameraRestriction",
+    "setLocale",
     "setMap3DClickListener",
+    "setMapColorScheme",
     "setMapMode",
     "setOnMapReadyListener",
     "setOnMapSteadyListener",
     "stopCameraAnimation"
+  ],
+  "UiControlSettings": [
+    "isMapModeControlEnabled",
+    "setMapModeControlEnabled",
+    "setUiControlsPlacement"
   ],
   "Map3DView": [
     "getMap3DViewAsync",
@@ -344,10 +353,10 @@
   "FlyAroundOptions": [
     "getCenter",
     "getDurationInMillis",
-    "getRounds",
+    "getRepeatCount",
     "setCenter",
     "setDurationInMillis",
-    "setRounds",
+    "setRepeatCount",
     "writeToParcel"
   ],
   "Marker": [

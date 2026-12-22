@@ -128,16 +128,11 @@ public class MarkerSnippets {
         // [END_EXCLUDE]
 
         if (marker != null) {
-            marker.setClickListener(
-                    () ->
-                            new Handler(Looper.getMainLooper())
-                                    .post(
-                                            () ->
-                                                    Toast.makeText(
-                                                                    context,
-                                                                    "Marker Clicked!",
-                                                                    Toast.LENGTH_SHORT)
-                                                            .show()));
+            marker.setClickListener(() ->
+                    new Handler(Looper.getMainLooper())
+                            .post(() ->
+                                    Toast.makeText(context, "Marker Clicked!", Toast.LENGTH_SHORT)
+                                            .show()));
         }
         // [END maps_android_3d_marker_click_java]
     }

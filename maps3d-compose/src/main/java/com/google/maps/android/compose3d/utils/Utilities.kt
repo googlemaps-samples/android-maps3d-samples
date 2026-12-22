@@ -39,7 +39,7 @@ import kotlin.math.sqrt
 
 val headingRange = 0.0..360.0
 val tiltRange = 0.0..90.0
-val rangeRange = 0.0..63170000.0
+val rangeRange = 0.0..LatLngAltitude.MAX_ALTITUDE_METERS
 val rollRange = -360.0..360.0
 
 val latitudeRange = -90.0..90.0
@@ -198,7 +198,7 @@ fun Number?.toTilt(): Double = this?.toDouble()?.coerceIn(tiltRange) ?: DEFAULT_
 fun Number?.toRoll(): Double = this?.toDouble()?.wrapIn(rollRange) ?: DEFAULT_ROLL
 
 /**
- * Converts a Number? to a valid range value (0.0 to ~63,170,000.0).
+ * Converts a Number? to a valid range value (0.0 to ~63,710,000.0).
  * Returns 0.0 if the input is null.
  * Clamps the value to the rangeRange, as range/distance doesn't wrap.
  *
@@ -331,14 +331,14 @@ fun Camera.copy(
 fun FlyAroundOptions.copy(
     center: Camera? = null,
     durationInMillis: Long? = null,
-    rounds: Double? = null,
+    repeatCount: Double? = null,
 ): FlyAroundOptions {
     val objectToCopy = this
 
     return flyAroundOptions {
         this.center = (center ?: objectToCopy.center)
         this.durationInMillis = durationInMillis ?: objectToCopy.durationInMillis
-        this.rounds = rounds ?: objectToCopy.rounds
+        this.repeatCount = repeatCount ?: objectToCopy.repeatCount
     }
 }
 

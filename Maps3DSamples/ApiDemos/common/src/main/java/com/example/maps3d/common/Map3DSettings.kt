@@ -35,6 +35,7 @@ import com.google.android.gms.maps3d.UiControlSettings.ControlPlacement
 import com.google.android.gms.maps3d.model.CompassControl
 import com.google.android.gms.maps3d.model.Map3DControl
 import com.google.android.gms.maps3d.model.Map3DMode
+import com.google.android.gms.maps3d.model.MapColorScheme
 import com.google.android.gms.maps3d.model.PanHorizontalControl
 import com.google.android.gms.maps3d.model.PanVerticalControl
 import com.google.android.gms.maps3d.model.RotateControl
@@ -45,10 +46,10 @@ import com.google.android.gms.maps3d.model.ZoomControl
 /**
  * Supported color schemes for 3D map and sample UI styling.
  */
-enum class Map3DColorScheme(val value: Int) {
-    FOLLOW_SYSTEM(2),
-    LIGHT(0),
-    DARK(1);
+enum class Map3DColorScheme(@param:MapColorScheme @get:MapColorScheme val value: Int) {
+    FOLLOW_SYSTEM(MapColorScheme.FOLLOW_SYSTEM),
+    LIGHT(MapColorScheme.LIGHT),
+    DARK(MapColorScheme.DARK);
 
     companion object {
         fun fromValue(value: Int): Map3DColorScheme {
@@ -154,16 +155,10 @@ data class Map3DSettings(
             AppCompatDelegate.setDefaultNightMode(nightMode)
         }
 
-        // Forward to SDK delegate if available at runtime
         try {
-            val method = googleMap3D.javaClass.getMethod(
-                "setMapColorScheme",
-                Int::class.javaPrimitiveType,
-            )
-            method.invoke(googleMap3D, colorScheme.value)
-        } catch (_: NoSuchMethodException) {
-            // Unexported in current SDK RC client stub; handled by AppCompatDelegate
-        } catch (e: Exception) {
+            googleMap3D.setMapColorScheme(colorScheme.value)
+        } catch (e: Throwable) {
+            // Unshadowed delegate in maps-testing-robolectric-maps3d:1.0.0 throws NPE in JVM tests.
             Log.w("Map3DSettings", "Could not apply colorScheme directly to GoogleMap3D", e)
         }
 

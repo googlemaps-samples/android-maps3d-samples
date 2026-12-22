@@ -25,6 +25,7 @@ import androidx.annotation.NonNull;
 import com.example.snippets.java.annotations.SnippetGroup;
 import com.example.snippets.java.annotations.SnippetItem;
 import com.google.android.gms.maps3d.GoogleMap3D;
+import com.google.android.gms.maps3d.Map3DInitConfig;
 import com.google.android.gms.maps3d.Map3DView;
 import com.google.android.gms.maps3d.OnMap3DViewReadyCallback;
 import com.google.android.gms.maps3d.OnMapReadyListener;
@@ -32,6 +33,7 @@ import com.google.android.gms.maps3d.OnMapSteadyListener;
 import com.google.android.gms.maps3d.model.Camera;
 import com.google.android.gms.maps3d.model.LatLngAltitude;
 import com.google.android.gms.maps3d.model.Map3DMode;
+import com.google.android.gms.maps3d.model.MapColorScheme;
 
 @SnippetGroup(
         title = "Map Initialization",
@@ -84,13 +86,12 @@ public class MapInitSnippets {
                     public void onMapReady(double sceneReadiness) {
                         if (sceneReadiness == 1.0) {
                             // Scene is fully loaded
-                            mainHandler.post(
-                                    () ->
-                                            Toast.makeText(
-                                                            context,
-                                                            "Map Scene Ready (100%)",
-                                                            Toast.LENGTH_SHORT)
-                                                    .show());
+                            mainHandler.post(() ->
+                                    Toast.makeText(
+                                                    context,
+                                                    "Map Scene Ready (100%)",
+                                                    Toast.LENGTH_SHORT)
+                                            .show());
                         }
                     }
                 });
@@ -101,16 +102,51 @@ public class MapInitSnippets {
                     public void onMapSteadyChange(boolean isSceneSteady) {
                         if (isSceneSteady) {
                             // Camera is not moving and data is loaded
-                            mainHandler.post(
-                                    () ->
-                                            Toast.makeText(
-                                                            context,
-                                                            "Map Scene Steady",
-                                                            Toast.LENGTH_SHORT)
-                                                    .show());
+                            mainHandler.post(() ->
+                                    Toast.makeText(context, "Map Scene Steady", Toast.LENGTH_SHORT)
+                                            .show());
                         }
                     }
                 });
         // [END maps_android_3d_init_listeners_java]
+    }
+
+    /** Configures the map color scheme at initialization and at runtime. */
+    @SuppressWarnings("unused")
+    @SnippetItem(
+            title = "3. Set Map Color Scheme",
+            description =
+                    "Configures MapColorScheme via Map3DInitConfig.create and updates it at runtime.")
+    public void setMapColorScheme(Context context, GoogleMap3D map) {
+        // [START maps_android_3d_init_color_scheme_java]
+        // 1. Set initial color scheme via Map3DInitConfig
+        Map3DInitConfig initConfig =
+                Map3DInitConfig.create(
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        LatLngAltitude.MAX_ALTITUDE_METERS,
+                        0.0,
+                        360.0,
+                        0.0,
+                        90.0,
+                        null,
+                        Map3DMode.ROADMAP,
+                        null,
+                        "system",
+                        "system",
+                        MapColorScheme.DARK);
+        Map3DView map3DView = new Map3DView(context, initConfig);
+
+        // 2. Or update and inspect the color scheme dynamically at runtime
+        map.setMapColorScheme(MapColorScheme.DARK);
+        int currentScheme = map.getMapColorScheme();
+        Log.d("MapInitSnippets", "Color scheme: " + currentScheme + ", view: " + map3DView.getId());
+        // [END maps_android_3d_init_color_scheme_java]
     }
 }

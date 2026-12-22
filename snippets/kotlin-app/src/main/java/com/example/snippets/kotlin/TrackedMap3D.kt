@@ -71,6 +71,10 @@ class TrackedMap3D(val delegate: GoogleMap3D, private val items: MutableList<Any
     fun setCameraRestriction(restriction: CameraRestriction?) = delegate.setCameraRestriction(restriction)
     fun getCameraRestriction() = delegate.getCameraRestriction()
     fun setLocale(options: LocaleOptions) = delegate.setLocale(options)
+    fun getMapMode() = delegate.getMapMode()
+    fun setMapMode(mapMode: Int) = delegate.setMapMode(mapMode)
+    fun getMapColorScheme() = delegate.getMapColorScheme()
+    fun setMapColorScheme(mapColorScheme: Int) = delegate.setMapColorScheme(mapColorScheme)
 
     fun getUiControlSettings(): UiControlSettings? {
         val settings = delegate.getUiControlSettings()

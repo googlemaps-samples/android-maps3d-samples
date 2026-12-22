@@ -190,6 +190,16 @@
                     android:checked="true"
                     android:text="@string/ui_control_chip_compass"
                     />
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chip_map_mode"
+                    style="@style/Widget.Material3.Chip.Filter"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:checkable="true"
+                    android:checked="true"
+                    android:text="@string/ui_control_chip_map_mode"
+                    />
             </com.google.android.material.chip.ChipGroup>
 
             <!-- Placement Toggle Section: Trailing (Right) vs Leading (Left) -->

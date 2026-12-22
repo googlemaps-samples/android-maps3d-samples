@@ -233,7 +233,7 @@ class MarkersActivity : SampleBaseActivity() {
                 map.awaitCameraAnimation(com.google.android.gms.maps3d.model.flyAroundOptions {
                     center = camera
                     durationInMillis = 5.seconds.inWholeMilliseconds
-                    rounds = 1.0
+                    repeatCount = 1.0
                 })
                 if (!isActive) break
 

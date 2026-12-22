@@ -36,6 +36,7 @@ import com.google.android.gms.maps3d.model.Camera
 import com.google.android.gms.maps3d.model.CameraRestriction
 import com.google.android.gms.maps3d.model.LatLngAltitude
 import com.google.android.gms.maps3d.model.Map3DMode
+import com.google.android.gms.maps3d.model.MapColorScheme
 import com.google.maps.android.compose3d.utils.toValidCamera
 import com.google.maps.android.compose3d.utils.toValidCameraRestriction
 
@@ -59,6 +60,8 @@ import com.google.maps.android.compose3d.utils.toValidCameraRestriction
  * @param models The list of 3D models to display on the map.
  * @param cameraRestriction The camera restriction to apply to the map.
  * @param mapMode The map mode (e.g., SATELLITE, HYBRID).
+ * @param mapColorScheme The map color scheme ([MapColorScheme.LIGHT], [MapColorScheme.DARK], or
+ *   [MapColorScheme.FOLLOW_SYSTEM]).
  * @param modifier The modifier to apply to the layout.
  * @param options The options to initialize the [Map3DView] with.
  * @param onMapReady Optional callback invoked when the [GoogleMap3D] instance is ready.
@@ -77,6 +80,7 @@ fun GoogleMap3D(
     popovers: List<PopoverConfig> = emptyList(),
     cameraRestriction: CameraRestriction? = null,
     @Map3DMode mapMode: Int = Map3DMode.SATELLITE,
+    @MapColorScheme mapColorScheme: Int = MapColorScheme.FOLLOW_SYSTEM,
     options: Map3DInitConfig = Map3DInitConfig.create(
         centerLat = camera.center.latitude,
         centerLng = camera.center.longitude,
@@ -96,6 +100,7 @@ fun GoogleMap3D(
         maxAltitude = 1000000.0,
         language = java.util.Locale.getDefault().language,
         region = java.util.Locale.getDefault().country,
+        mapColorScheme = mapColorScheme,
     ),
     onMapReady: (GoogleMap3D) -> Unit = {},
     onMapSteady: () -> Unit = {},
@@ -155,7 +160,7 @@ fun GoogleMap3D(
         modifier = modifier,
         factory = { context ->
             val initialValidCamera = camera.toValidCamera()
-            state.initFromOptions(initialValidCamera, mapMode)
+            state.initFromOptions(initialValidCamera, mapMode, mapColorScheme)
             val map3dView = Map3DView(context, options)
             map3dView.onCreate(null)
 
@@ -164,6 +169,7 @@ fun GoogleMap3D(
                     override fun onMap3DViewReady(googleMap3D: GoogleMap3D) {
                         googleMap3DState.value = googleMap3D
                         googleMap3D.setMapMode(mapMode)
+                        googleMap3D.setMapColorScheme(mapColorScheme)
                         googleMap3D.setCamera(initialValidCamera)
                         Map3DRegistry.setInstance(googleMap3D)
 
@@ -226,6 +232,7 @@ fun GoogleMap3D(
                     cameraRestriction.toValidCameraRestriction(),
                 )
                 state.syncMapMode(googleMap3D, mapMode)
+                state.syncMapColorScheme(googleMap3D, mapColorScheme)
 
                 state.syncMarkers(googleMap3D, markers)
                 state.syncPolylines(googleMap3D, polylines)

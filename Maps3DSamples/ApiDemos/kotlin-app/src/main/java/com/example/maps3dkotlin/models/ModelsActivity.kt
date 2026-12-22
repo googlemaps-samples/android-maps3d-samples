@@ -224,7 +224,7 @@ class ModelsActivity : SampleBaseActivity() {
             cameraUpdate = flyAroundOptions {
                 center = camera
                 durationInMillis = 3500.milliseconds.inWholeMilliseconds
-                rounds = 0.5
+                repeatCount = 0.5
             }.toCameraUpdate()
         )
     }

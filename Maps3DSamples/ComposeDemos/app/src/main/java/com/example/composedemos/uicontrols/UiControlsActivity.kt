@@ -136,6 +136,7 @@ fun UiControlsScreen() {
     var panVerticalEnabled by remember { mutableStateOf(true) }
     var panHorizontalEnabled by remember { mutableStateOf(true) }
     var compassEnabled by remember { mutableStateOf(true) }
+    var mapModeEnabled by remember { mutableStateOf(true) }
     var controlsPosition by remember { mutableIntStateOf(ControlPlacement.TRAILING) }
 
     val initialLocation = UiControlsActivity.SF_LOCATION
@@ -165,6 +166,7 @@ fun UiControlsScreen() {
         panVerticalEnabled,
         panHorizontalEnabled,
         compassEnabled,
+        mapModeEnabled,
         controlsPosition,
     ) {
         val map = googleMap3D ?: return@LaunchedEffect
@@ -186,6 +188,7 @@ fun UiControlsScreen() {
 
         uiSettings.setUiControlsPlacement(primaryControls, primaryPlacement)
         uiSettings.setUiControlsPlacement(secondaryControls, secondaryPlacement)
+        uiSettings.setMapModeControlEnabled(mapModeEnabled)
         Map3DSettings.findMap3DView(view.rootView)?.let { mapView ->
             Map3DSettings.applyStatusBarInsetsToMapView(mapView)
             mapView.post {
@@ -198,6 +201,7 @@ fun UiControlsScreen() {
         GoogleMap3D(
             camera = currentCameraState,
             mapMode = settings.mapMode,
+            mapColorScheme = settings.colorScheme.value,
             modifier = Modifier.fillMaxSize(),
             onMapReady = { map ->
                 googleMap3D = map
@@ -276,6 +280,7 @@ fun UiControlsScreen() {
                                         panVerticalEnabled = true
                                         panHorizontalEnabled = true
                                         compassEnabled = true
+                                        mapModeEnabled = true
                                     },
                                 ) {
                                     Text(text = stringResource(R.string.ui_controls_show_all))
@@ -289,6 +294,7 @@ fun UiControlsScreen() {
                                         panVerticalEnabled = false
                                         panHorizontalEnabled = false
                                         compassEnabled = false
+                                        mapModeEnabled = false
                                     },
                                 ) {
                                     Text(text = stringResource(R.string.ui_controls_hide_all))
@@ -330,6 +336,11 @@ fun UiControlsScreen() {
                                 selected = compassEnabled,
                                 onClick = { compassEnabled = !compassEnabled },
                                 label = { Text(stringResource(R.string.ui_control_chip_compass)) },
+                            )
+                            FilterChip(
+                                selected = mapModeEnabled,
+                                onClick = { mapModeEnabled = !mapModeEnabled },
+                                label = { Text(stringResource(R.string.ui_control_chip_map_mode)) },
                             )
                         }
 

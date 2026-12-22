@@ -79,13 +79,12 @@ public class CameraControlSnippets {
         // waiting for the camera to steady before starting the flyCameraAround
         map.setCamera(targetCamera);
 
-        map.setOnMapSteadyListener(
-                isSteady -> {
-                    if (isSteady) {
-                        map.setOnMapSteadyListener(null); // Cleanup
-                        map.flyCameraAround(options);
-                    }
-                });
+        map.setOnMapSteadyListener(isSteady -> {
+            if (isSteady) {
+                map.setOnMapSteadyListener(null); // Cleanup
+                map.flyCameraAround(options);
+            }
+        });
         // [END maps_android_3d_camera_fly_around_java]
     }
 
@@ -116,26 +115,25 @@ public class CameraControlSnippets {
     public void listenToCameraEvents() {
         // [START maps_android_3d_camera_events_java]
         final long[] lastLogTime = {0L};
-        map.setCameraChangedListener(
-                camera -> {
-                    long currentTime = System.currentTimeMillis();
-                    if (currentTime - lastLogTime[0] > 500) { // Limit to 1 log per 500ms
-                        lastLogTime[0] = currentTime;
-                        Log.d(
-                                "Maps3D",
-                                "Camera State: "
-                                        + "Center: "
-                                        + camera.getCenter()
-                                        + ", Heading: "
-                                        + camera.getHeading()
-                                        + ", Tilt: "
-                                        + camera.getTilt()
-                                        + ", Roll: "
-                                        + camera.getRoll()
-                                        + ", Range: "
-                                        + camera.getRange());
-                    }
-                });
+        map.setCameraChangedListener(camera -> {
+            long currentTime = System.currentTimeMillis();
+            if (currentTime - lastLogTime[0] > 500) { // Limit to 1 log per 500ms
+                lastLogTime[0] = currentTime;
+                Log.d(
+                        "Maps3D",
+                        "Camera State: "
+                                + "Center: "
+                                + camera.getCenter()
+                                + ", Heading: "
+                                + camera.getHeading()
+                                + ", Tilt: "
+                                + camera.getTilt()
+                                + ", Roll: "
+                                + camera.getRoll()
+                                + ", Range: "
+                                + camera.getRange());
+            }
+        });
 
         // Detach after 5 seconds to prevent log spam
         new Handler(Looper.getMainLooper())
@@ -155,10 +153,9 @@ public class CameraControlSnippets {
                     "Logs to the console when the map finishes rendering or enters a steady state.")
     public void listenToMapSteadyState() {
         // [START maps_android_3d_camera_steady_java]
-        map.setOnMapSteadyListener(
-                isSceneSteady -> {
-                    Log.d("Maps3D", "Map Is Steady: " + isSceneSteady);
-                });
+        map.setOnMapSteadyListener(isSceneSteady -> {
+            Log.d("Maps3D", "Map Is Steady: " + isSceneSteady);
+        });
         // [END maps_android_3d_camera_steady_java]
     }
 

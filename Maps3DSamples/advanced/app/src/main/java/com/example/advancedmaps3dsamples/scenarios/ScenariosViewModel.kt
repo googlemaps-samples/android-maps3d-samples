@@ -286,16 +286,16 @@ class ScenariosViewModel @Inject constructor() : Map3dViewModel() {
       flyAroundOptions {
         center = currentCamera.value
         durationInMillis = duration
-        rounds = 1.0
+        repeatCount = 1.0
       }
     )
 
-    // Note that the sign of the rounds dictates the direction of the sweep
+    // Note that the sign of repeatCount dictates the direction of the sweep
     awaitFlyAround(
       flyAroundOptions {
         center = currentCamera.value
         durationInMillis = duration
-        rounds = -1.0
+        repeatCount = -1.0
       }
     )
   }

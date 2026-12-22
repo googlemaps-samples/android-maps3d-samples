@@ -23,7 +23,7 @@ This section maps high-level concepts (groups) to specific demonstration files a
     - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L94-L126)
     - Tag: `maps_android_3d_camera_fly_around_kt`
   - **Java**
-    - [java-app/src/main/java/com/example/snippets/java/snippets/CameraControlSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/CameraControlSnippets.java#L69-L89)
+    - [java-app/src/main/java/com/example/snippets/java/snippets/CameraControlSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/CameraControlSnippets.java#L69-L88)
     - Tag: `maps_android_3d_camera_fly_around_java`
 - **3. Stop Animation**:
   - *Description*: Stops any currently running camera animation immediately.
@@ -31,7 +31,7 @@ This section maps high-level concepts (groups) to specific demonstration files a
     - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L138-L179)
     - Tag: `maps_android_3d_camera_stop_kt`
   - **Java**
-    - [java-app/src/main/java/com/example/snippets/java/snippets/CameraControlSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/CameraControlSnippets.java#L98-L107)
+    - [java-app/src/main/java/com/example/snippets/java/snippets/CameraControlSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/CameraControlSnippets.java#L97-L106)
     - Tag: `maps_android_3d_camera_stop_java`
 - **4. Listen Camera Events**:
   - *Description*: Demonstrates camera change listening
@@ -39,7 +39,7 @@ This section maps high-level concepts (groups) to specific demonstration files a
     - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L191-L208)
     - Tag: `maps_android_3d_camera_events_kt`
   - **Java**
-    - [java-app/src/main/java/com/example/snippets/java/snippets/CameraControlSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/CameraControlSnippets.java#L117-L147)
+    - [java-app/src/main/java/com/example/snippets/java/snippets/CameraControlSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/CameraControlSnippets.java#L116-L145)
     - Tag: `maps_android_3d_camera_events_java`
 - **5. Listen Steady State**:
   - *Description*: Logs to the console when the map finishes rendering or enters a steady state.
@@ -47,7 +47,7 @@ This section maps high-level concepts (groups) to specific demonstration files a
     - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L225-L229)
     - Tag: `maps_android_3d_camera_steady_kt`
   - **Java**
-    - [java-app/src/main/java/com/example/snippets/java/snippets/CameraControlSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/CameraControlSnippets.java#L157-L162)
+    - [java-app/src/main/java/com/example/snippets/java/snippets/CameraControlSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/CameraControlSnippets.java#L155-L159)
     - Tag: `maps_android_3d_camera_steady_java`
 - **6. Camera Restriction**:
   - *Description*: Restricts the camera to a specific altitude range and bounding box.
@@ -55,7 +55,7 @@ This section maps high-level concepts (groups) to specific demonstration files a
     - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L241-L267)
     - Tag: `maps_android_3d_camera_restriction_kt`
   - **Java**
-    - [java-app/src/main/java/com/example/snippets/java/snippets/CameraControlSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/CameraControlSnippets.java#L181-L188)
+    - [java-app/src/main/java/com/example/snippets/java/snippets/CameraControlSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/CameraControlSnippets.java#L178-L185)
     - Tag: `maps_android_3d_camera_restriction_java`
 
 ### Map Initialization
@@ -64,23 +64,31 @@ This section maps high-level concepts (groups) to specific demonstration files a
 - **1. Basic Map3D Initialization**:
   - *Description*: Initializes a standard 3D Map View and sets an initial camera angle.
   - **Java**
-    - [java-app/src/main/java/com/example/snippets/java/snippets/MapInitSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MapInitSnippets.java#L46-L69)
+    - [java-app/src/main/java/com/example/snippets/java/snippets/MapInitSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MapInitSnippets.java#L48-L71)
     - Tag: `maps_android_3d_init_basic_java`
 - **1. Listen Events**:
   - *Description*: Initializes a 3D map and logs events when the scene is ready (100% loaded) and steady (camera stopped moving).
   - **Kotlin**
-    - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MapInitSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MapInitSnippets.kt#L96-L116)
+    - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MapInitSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MapInitSnippets.kt#L98-L118)
     - Tag: `maps_android_3d_init_listeners_kt`
 - **2. Listen Map Events**:
   - *Description*: Logs map events to the console, such as clicks or idle status.
   - **Java**
-    - [java-app/src/main/java/com/example/snippets/java/snippets/MapInitSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MapInitSnippets.java#L78-L114)
+    - [java-app/src/main/java/com/example/snippets/java/snippets/MapInitSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MapInitSnippets.java#L80-L111)
     - Tag: `maps_android_3d_init_listeners_java`
 - **2. Add Map to AndroidView**:
   - *Description*: Shows how to add a Map3DView to an AndroidView which bridges to Jetpack Compose.
   - **Kotlin**
-    - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MapInitSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MapInitSnippets.kt#L43-L85)
+    - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MapInitSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MapInitSnippets.kt#L45-L87)
     - Tag: `maps_android_3d_init_basic_kt`
+- **3. Set Map Color Scheme**:
+  - *Description*: Configures MapColorScheme via Map3DInitConfig.create and updates it at runtime.
+  - **Kotlin**
+    - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MapInitSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MapInitSnippets.kt#L130-L142)
+    - Tag: `maps_android_3d_init_color_scheme_kt`
+  - **Java**
+    - [java-app/src/main/java/com/example/snippets/java/snippets/MapInitSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MapInitSnippets.java#L121-L150)
+    - Tag: `maps_android_3d_init_color_scheme_java`
 
 ### Map Localization
 > Snippets demonstrating 3D map language and region localization using LocaleOptions and GoogleMap3D.setLocale.
@@ -143,7 +151,7 @@ This section maps high-level concepts (groups) to specific demonstration files a
     - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L140-L173)
     - Tag: `maps_android_3d_marker_click_kt`
   - **Java**
-    - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L114-L142)
+    - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L114-L137)
     - Tag: `maps_android_3d_marker_click_java`
 - **4. Custom Icon**:
   - *Description*: Adds a marker with a custom icon using PinConfiguration and Glyph styling.
@@ -151,7 +159,7 @@ This section maps high-level concepts (groups) to specific demonstration files a
     - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L185-L227)
     - Tag: `maps_android_3d_marker_custom_icon_kt`
   - **Java**
-    - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L152-L184)
+    - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L147-L179)
     - Tag: `maps_android_3d_marker_custom_icon_java`
 - **5. Color Glyph**:
   - *Description*: Adds a marker with a customized glyph color.
@@ -159,7 +167,7 @@ This section maps high-level concepts (groups) to specific demonstration files a
     - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L239-L271)
     - Tag: `maps_android_3d_marker_glyph_color_kt`
   - **Java**
-    - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L193-L211)
+    - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L188-L206)
     - Tag: `maps_android_3d_marker_glyph_color_java`
 - **6. Text Glyph**:
   - *Description*: Adds a marker with text inside the glyph.
@@ -167,7 +175,7 @@ This section maps high-level concepts (groups) to specific demonstration files a
     - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L283-L315)
     - Tag: `maps_android_3d_marker_glyph_text_kt`
   - **Java**
-    - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L218-L236)
+    - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L213-L231)
     - Tag: `maps_android_3d_marker_glyph_text_java`
 - **7. Circle Glyph**:
   - *Description*: Adds a marker with a default circle glyph.
@@ -175,7 +183,7 @@ This section maps high-level concepts (groups) to specific demonstration files a
     - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L327-L362)
     - Tag: `maps_android_3d_marker_glyph_circle_kt`
   - **Java**
-    - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L245-L266)
+    - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L240-L261)
     - Tag: `maps_android_3d_marker_glyph_circle_java`
 
 ### Models
@@ -187,7 +195,7 @@ This section maps high-level concepts (groups) to specific demonstration files a
     - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt#L53-L84)
     - Tag: `maps_android_3d_model_add_kt`
   - **Java**
-    - [java-app/src/main/java/com/example/snippets/java/snippets/ModelSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/ModelSnippets.java#L57-L82)
+    - [java-app/src/main/java/com/example/snippets/java/snippets/ModelSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/ModelSnippets.java#L57-L76)
     - Tag: `maps_android_3d_model_add_java`
 
 ### Places
@@ -199,7 +207,7 @@ This section maps high-level concepts (groups) to specific demonstration files a
     - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PlaceSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PlaceSnippets.kt#L45-L57)
     - Tag: `maps_android_3d_place_click_kt`
   - **Java**
-    - [java-app/src/main/java/com/example/snippets/java/snippets/PlaceSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PlaceSnippets.java#L53-L75)
+    - [java-app/src/main/java/com/example/snippets/java/snippets/PlaceSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PlaceSnippets.java#L53-L74)
     - Tag: `maps_android_3d_place_click_java`
 
 ### Polygons
@@ -211,7 +219,7 @@ This section maps high-level concepts (groups) to specific demonstration files a
     - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L49-L94)
     - Tag: `maps_android_3d_polygon_add_kt`
   - **Java**
-    - [java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java#L56-L87)
+    - [java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java#L56-L81)
     - Tag: `maps_android_3d_polygon_add_java`
 - **2. Extruded**:
   - *Description*: Draws a semi-transparent red extruded polygon (height 50m) around a small area
@@ -219,7 +227,7 @@ This section maps high-level concepts (groups) to specific demonstration files a
     - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L123-L168)
     - Tag: `maps_android_3d_polygon_extruded_kt`
   - **Java**
-    - [java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java#L103-L134)
+    - [java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java#L97-L122)
     - Tag: `maps_android_3d_polygon_extruded_java`
 - **3. Polygon with Hole**:
   - *Description*: Draws a polygon with an interior hole cutout.
@@ -227,7 +235,7 @@ This section maps high-level concepts (groups) to specific demonstration files a
     - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L196-L269)
     - Tag: `maps_android_3d_polygon_hole_kt`
   - **Java**
-    - [java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java#L149-L190)
+    - [java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java#L137-L172)
     - Tag: `maps_android_3d_polygon_hole_java`
 
 ### Polylines
@@ -239,7 +247,7 @@ This section maps high-level concepts (groups) to specific demonstration files a
     - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L48-L82)
     - Tag: `maps_android_3d_polyline_add_kt`
   - **Java**
-    - [java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java#L55-L83)
+    - [java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java#L55-L77)
     - Tag: `maps_android_3d_polyline_add_java`
 - **2. Styled**:
   - *Description*: Draws a magenta polyline with a green outline, extruded and following the ground curvature (geodesic), connecting two points.
@@ -247,7 +255,7 @@ This section maps high-level concepts (groups) to specific demonstration files a
     - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L111-L145)
     - Tag: `maps_android_3d_polyline_options_kt`
   - **Java**
-    - [java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java#L98-L130)
+    - [java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java#L92-L118)
     - Tag: `maps_android_3d_polyline_options_java`
 
 ### Popovers
@@ -276,33 +284,41 @@ This section maps high-level concepts (groups) to specific demonstration files a
 - **1. Configure UI Controls Placement**:
   - *Description*: Configures Zoom, Tilt, and Rotate controls on the trailing edge and Pan and Compass controls on the leading edge.
   - **Kotlin**
-    - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/UiControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/UiControlSnippets.kt#L61-L77)
+    - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/UiControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/UiControlSnippets.kt#L62-L78)
     - Tag: `maps_android_3d_ui_controls_placement_kt`
   - **Java**
-    - [java-app/src/main/java/com/example/snippets/java/snippets/UiControlSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/UiControlSnippets.java#L64-L81)
+    - [java-app/src/main/java/com/example/snippets/java/snippets/UiControlSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/UiControlSnippets.java#L65-L82)
     - Tag: `maps_android_3d_ui_controls_placement_java`
 - **2. Swap Leading & Trailing Edges**:
   - *Description*: Moves main camera controls (Zoom, Tilt, Rotate) to the leading edge and Pan/Compass controls to the trailing edge.
   - **Kotlin**
-    - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/UiControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/UiControlSnippets.kt#L90-L106)
+    - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/UiControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/UiControlSnippets.kt#L91-L107)
     - Tag: `maps_android_3d_ui_controls_swap_edges_kt`
   - **Java**
-    - [java-app/src/main/java/com/example/snippets/java/snippets/UiControlSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/UiControlSnippets.java#L95-L112)
+    - [java-app/src/main/java/com/example/snippets/java/snippets/UiControlSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/UiControlSnippets.java#L96-L113)
     - Tag: `maps_android_3d_ui_controls_swap_edges_java`
 - **3. Horizontal & Top/Bottom Controls**:
   - *Description*: Configures horizontal control orientation with Spacers along the top and bottom edges of the map.
   - **Kotlin**
-    - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/UiControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/UiControlSnippets.kt#L119-L137)
+    - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/UiControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/UiControlSnippets.kt#L120-L138)
     - Tag: `maps_android_3d_ui_controls_orientation_kt`
   - **Java**
-    - [java-app/src/main/java/com/example/snippets/java/snippets/UiControlSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/UiControlSnippets.java#L123-L142)
+    - [java-app/src/main/java/com/example/snippets/java/snippets/UiControlSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/UiControlSnippets.java#L124-L143)
     - Tag: `maps_android_3d_ui_controls_orientation_java`
 - **4. Hide UI Controls**:
   - *Description*: Displays UI controls briefly and then hides all controls across every screen edge using an empty list.
   - **Kotlin**
-    - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/UiControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/UiControlSnippets.kt#L167-L174)
+    - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/UiControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/UiControlSnippets.kt#L168-L176)
     - Tag: `maps_android_3d_ui_controls_hide_kt`
   - **Java**
-    - [java-app/src/main/java/com/example/snippets/java/snippets/UiControlSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/UiControlSnippets.java#L172-L184)
+    - [java-app/src/main/java/com/example/snippets/java/snippets/UiControlSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/UiControlSnippets.java#L173-L186)
     - Tag: `maps_android_3d_ui_controls_hide_java`
+- **5. Toggle Map Mode Control**:
+  - *Description*: Checks, enables, and places the built-in MapModeControl via UiControlSettings.
+  - **Kotlin**
+    - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/UiControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/UiControlSnippets.kt#L190-L199)
+    - Tag: `maps_android_3d_ui_controls_map_mode_kt`
+  - **Java**
+    - [java-app/src/main/java/com/example/snippets/java/snippets/UiControlSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/UiControlSnippets.java#L199-L207)
+    - Tag: `maps_android_3d_ui_controls_map_mode_java`
 

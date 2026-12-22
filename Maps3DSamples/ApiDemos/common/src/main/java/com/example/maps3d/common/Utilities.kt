@@ -44,7 +44,7 @@ const val DEFAULT_ROLL = 0.0
 
 val headingRange = 0.0..360.0
 val tiltRange = 0.0..90.0
-val rangeRange = 0.0..63170000.0
+val rangeRange = 0.0..LatLngAltitude.MAX_ALTITUDE_METERS
 val rollRange = -360.0..360.0
 
 val latitudeRange = -90.0..90.0

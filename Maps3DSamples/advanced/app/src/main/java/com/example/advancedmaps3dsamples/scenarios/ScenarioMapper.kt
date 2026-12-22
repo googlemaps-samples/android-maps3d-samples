@@ -132,8 +132,8 @@ fun String.toFlyAround(): FlyAroundOptions {
     return flyAroundOptions {
         center = attributes.toCamera() // Fly around the camera position defined in the string
         durationInMillis = attributes.toDuration()
-        // Use "count" as the key for rounds
-        rounds = attributes.getDouble("count", 1.0) // Default 1 round
+        // Use "count" as the key for repeatCount
+        repeatCount = attributes.getDouble("count", 1.0) // Default 1 rotation
     }
 }
 

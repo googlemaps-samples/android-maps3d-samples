@@ -74,6 +74,7 @@ object SnippetRegistry {
                         item.setUiControlsPlacement(emptyList(), ControlPlacement.LEADING)
                         item.setUiControlsPlacement(emptyList(), ControlPlacement.TOP)
                         item.setUiControlsPlacement(emptyList(), ControlPlacement.BOTTOM)
+                        item.setMapModeControlEnabled(true)
                     }
                 }
             } catch (e: Exception) {

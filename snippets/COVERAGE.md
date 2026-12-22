@@ -5,114 +5,118 @@ This matrix ensures that every critical feature in the 3D Maps SDK is actively d
 ## Kotlin Snippets
 ### `Camera`
 - `getCenter`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/MapActivity.kt:58](kotlin-app/src/main/java/com/example/snippets/kotlin/MapActivity.kt#L58) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L188-L202) (Tag: `maps_android_3d_camera_events_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/MapActivity.kt:69](kotlin-app/src/main/java/com/example/snippets/kotlin/MapActivity.kt#L69) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L191-L208) (Tag: `maps_android_3d_camera_events_kt`)
 - `setCenter`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/MapActivity.kt:191](kotlin-app/src/main/java/com/example/snippets/kotlin/MapActivity.kt#L191) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L137-L176) (Tag: `maps_android_3d_camera_stop_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L235-L259) (Tag: `maps_android_3d_camera_restriction_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L62-L81) (Tag: `maps_android_3d_camera_fly_to_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L93-L125) (Tag: `maps_android_3d_camera_fly_around_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MapInitSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MapInitSnippets.kt#L42-L83) (Tag: `maps_android_3d_init_basic_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt:204](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L204) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L136-L166) (Tag: `maps_android_3d_marker_click_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L227-L255) (Tag: `maps_android_3d_marker_glyph_color_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L267-L295) (Tag: `maps_android_3d_marker_glyph_text_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L307-L338) (Tag: `maps_android_3d_marker_glyph_circle_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L53-L82) (Tag: `maps_android_3d_marker_add_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L94-L124) (Tag: `maps_android_3d_marker_options_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt:84](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt#L84) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PlaceSnippets.kt:58](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PlaceSnippets.kt#L58) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt:129](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L129) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt:188](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L188) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt:78](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L78) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt:126](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L126) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt:74](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L74) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt:122](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L122) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt:77](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L77) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/MapActivity.kt:223](kotlin-app/src/main/java/com/example/snippets/kotlin/MapActivity.kt#L223) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L138-L179) (Tag: `maps_android_3d_camera_stop_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L241-L267) (Tag: `maps_android_3d_camera_restriction_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L63-L82) (Tag: `maps_android_3d_camera_fly_to_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L94-L126) (Tag: `maps_android_3d_camera_fly_around_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MapInitSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MapInitSnippets.kt#L45-L87) (Tag: `maps_android_3d_init_basic_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L140-L173) (Tag: `maps_android_3d_marker_click_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L185-L227) (Tag: `maps_android_3d_marker_custom_icon_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L239-L271) (Tag: `maps_android_3d_marker_glyph_color_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L283-L315) (Tag: `maps_android_3d_marker_glyph_text_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L327-L362) (Tag: `maps_android_3d_marker_glyph_circle_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L53-L84) (Tag: `maps_android_3d_marker_add_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L96-L128) (Tag: `maps_android_3d_marker_options_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt:90](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt#L90) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PlaceSnippets.kt:63](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PlaceSnippets.kt#L63) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt:173](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L173) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt:274](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L274) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt:99](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L99) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt:150](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L150) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt:87](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L87) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt:138](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L138) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt:82](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L82) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/UiControlSnippets.kt:206](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/UiControlSnippets.kt#L206) (Tag: `No Tag`)
 - `setHeading`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/MapActivity.kt:197](kotlin-app/src/main/java/com/example/snippets/kotlin/MapActivity.kt#L197) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L137-L176) (Tag: `maps_android_3d_camera_stop_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L62-L81) (Tag: `maps_android_3d_camera_fly_to_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L93-L125) (Tag: `maps_android_3d_camera_fly_around_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MapInitSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MapInitSnippets.kt#L42-L83) (Tag: `maps_android_3d_init_basic_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt:210](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L210) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L136-L166) (Tag: `maps_android_3d_marker_click_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L227-L255) (Tag: `maps_android_3d_marker_glyph_color_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L267-L295) (Tag: `maps_android_3d_marker_glyph_text_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L307-L338) (Tag: `maps_android_3d_marker_glyph_circle_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L53-L82) (Tag: `maps_android_3d_marker_add_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L94-L124) (Tag: `maps_android_3d_marker_options_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt:86](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt#L86) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PlaceSnippets.kt:60](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PlaceSnippets.kt#L60) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt:135](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L135) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt:189](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L189) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt:84](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L84) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt:132](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L132) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt:80](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L80) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt:124](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L124) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt:79](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L79) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/MapActivity.kt:229](kotlin-app/src/main/java/com/example/snippets/kotlin/MapActivity.kt#L229) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L138-L179) (Tag: `maps_android_3d_camera_stop_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L63-L82) (Tag: `maps_android_3d_camera_fly_to_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L94-L126) (Tag: `maps_android_3d_camera_fly_around_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MapInitSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MapInitSnippets.kt#L45-L87) (Tag: `maps_android_3d_init_basic_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L140-L173) (Tag: `maps_android_3d_marker_click_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L185-L227) (Tag: `maps_android_3d_marker_custom_icon_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L239-L271) (Tag: `maps_android_3d_marker_glyph_color_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L283-L315) (Tag: `maps_android_3d_marker_glyph_text_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L327-L362) (Tag: `maps_android_3d_marker_glyph_circle_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L53-L84) (Tag: `maps_android_3d_marker_add_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L96-L128) (Tag: `maps_android_3d_marker_options_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt:92](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt#L92) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PlaceSnippets.kt:69](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PlaceSnippets.kt#L69) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt:105](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L105) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt:179](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L179) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt:280](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L280) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt:156](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L156) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt:93](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L93) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt:144](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L144) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt:88](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L88) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/UiControlSnippets.kt:211](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/UiControlSnippets.kt#L211) (Tag: `No Tag`)
 - `setRange`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/MapActivity.kt:198](kotlin-app/src/main/java/com/example/snippets/kotlin/MapActivity.kt#L198) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L137-L176) (Tag: `maps_android_3d_camera_stop_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L62-L81) (Tag: `maps_android_3d_camera_fly_to_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L93-L125) (Tag: `maps_android_3d_camera_fly_around_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MapInitSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MapInitSnippets.kt#L42-L83) (Tag: `maps_android_3d_init_basic_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt:211](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L211) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L136-L166) (Tag: `maps_android_3d_marker_click_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L227-L255) (Tag: `maps_android_3d_marker_glyph_color_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L267-L295) (Tag: `maps_android_3d_marker_glyph_text_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L307-L338) (Tag: `maps_android_3d_marker_glyph_circle_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L53-L82) (Tag: `maps_android_3d_marker_add_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L94-L124) (Tag: `maps_android_3d_marker_options_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt:87](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt#L87) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PlaceSnippets.kt:61](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PlaceSnippets.kt#L61) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt:136](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L136) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt:189](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L189) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt:85](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L85) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt:133](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L133) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt:81](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L81) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt:125](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L125) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt:80](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L80) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/MapActivity.kt:230](kotlin-app/src/main/java/com/example/snippets/kotlin/MapActivity.kt#L230) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L138-L179) (Tag: `maps_android_3d_camera_stop_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L63-L82) (Tag: `maps_android_3d_camera_fly_to_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L94-L126) (Tag: `maps_android_3d_camera_fly_around_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MapInitSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MapInitSnippets.kt#L45-L87) (Tag: `maps_android_3d_init_basic_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L140-L173) (Tag: `maps_android_3d_marker_click_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L185-L227) (Tag: `maps_android_3d_marker_custom_icon_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L239-L271) (Tag: `maps_android_3d_marker_glyph_color_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L283-L315) (Tag: `maps_android_3d_marker_glyph_text_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L327-L362) (Tag: `maps_android_3d_marker_glyph_circle_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L53-L84) (Tag: `maps_android_3d_marker_add_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L96-L128) (Tag: `maps_android_3d_marker_options_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt:93](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt#L93) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PlaceSnippets.kt:70](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PlaceSnippets.kt#L70) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt:106](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L106) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt:180](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L180) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt:281](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L281) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt:157](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L157) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt:94](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L94) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt:145](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L145) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt:89](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L89) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/UiControlSnippets.kt:213](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/UiControlSnippets.kt#L213) (Tag: `No Tag`)
 - `setRoll`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L137-L176) (Tag: `maps_android_3d_camera_stop_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L62-L81) (Tag: `maps_android_3d_camera_fly_to_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L93-L125) (Tag: `maps_android_3d_camera_fly_around_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MapInitSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MapInitSnippets.kt#L42-L83) (Tag: `maps_android_3d_init_basic_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt:189](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L189) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L138-L179) (Tag: `maps_android_3d_camera_stop_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L63-L82) (Tag: `maps_android_3d_camera_fly_to_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L94-L126) (Tag: `maps_android_3d_camera_fly_around_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MapInitSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MapInitSnippets.kt#L45-L87) (Tag: `maps_android_3d_init_basic_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt:282](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L282) (Tag: `No Tag`)
 - `setTilt`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/MapActivity.kt:196](kotlin-app/src/main/java/com/example/snippets/kotlin/MapActivity.kt#L196) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L137-L176) (Tag: `maps_android_3d_camera_stop_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L62-L81) (Tag: `maps_android_3d_camera_fly_to_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L93-L125) (Tag: `maps_android_3d_camera_fly_around_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MapInitSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MapInitSnippets.kt#L42-L83) (Tag: `maps_android_3d_init_basic_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt:209](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L209) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L136-L166) (Tag: `maps_android_3d_marker_click_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L227-L255) (Tag: `maps_android_3d_marker_glyph_color_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L267-L295) (Tag: `maps_android_3d_marker_glyph_text_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L307-L338) (Tag: `maps_android_3d_marker_glyph_circle_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L53-L82) (Tag: `maps_android_3d_marker_add_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L94-L124) (Tag: `maps_android_3d_marker_options_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt:85](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt#L85) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PlaceSnippets.kt:59](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PlaceSnippets.kt#L59) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt:134](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L134) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt:189](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L189) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt:83](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L83) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt:131](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L131) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt:79](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L79) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt:123](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L123) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt:78](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L78) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/MapActivity.kt:228](kotlin-app/src/main/java/com/example/snippets/kotlin/MapActivity.kt#L228) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L138-L179) (Tag: `maps_android_3d_camera_stop_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L63-L82) (Tag: `maps_android_3d_camera_fly_to_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L94-L126) (Tag: `maps_android_3d_camera_fly_around_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MapInitSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MapInitSnippets.kt#L45-L87) (Tag: `maps_android_3d_init_basic_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L140-L173) (Tag: `maps_android_3d_marker_click_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L185-L227) (Tag: `maps_android_3d_marker_custom_icon_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L239-L271) (Tag: `maps_android_3d_marker_glyph_color_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L283-L315) (Tag: `maps_android_3d_marker_glyph_text_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L327-L362) (Tag: `maps_android_3d_marker_glyph_circle_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L53-L84) (Tag: `maps_android_3d_marker_add_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L96-L128) (Tag: `maps_android_3d_marker_options_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt:91](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt#L91) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PlaceSnippets.kt:68](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PlaceSnippets.kt#L68) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt:104](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L104) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt:178](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L178) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt:279](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L279) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt:155](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L155) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt:92](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L92) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt:143](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L143) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt:87](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L87) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/UiControlSnippets.kt:212](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/UiControlSnippets.kt#L212) (Tag: `No Tag`)
 - `writeToParcel`: ❌ No coverage
 
 ### `CameraRestriction`
 - `setBounds`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L235-L259) (Tag: `maps_android_3d_camera_restriction_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L241-L267) (Tag: `maps_android_3d_camera_restriction_kt`)
 - `setMaxAltitude`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L235-L259) (Tag: `maps_android_3d_camera_restriction_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L241-L267) (Tag: `maps_android_3d_camera_restriction_kt`)
 - `setMaxHeading`: ❌ No coverage
 - `setMaxTilt`: ❌ No coverage
 - `setMinAltitude`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L235-L259) (Tag: `maps_android_3d_camera_restriction_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L241-L267) (Tag: `maps_android_3d_camera_restriction_kt`)
 - `setMinHeading`: ❌ No coverage
 - `setMinTilt`: ❌ No coverage
 - `writeToParcel`: ❌ No coverage
@@ -120,177 +124,202 @@ This matrix ensures that every critical feature in the 3D Maps SDK is actively d
 ### `FlyAroundOptions`
 - `getCenter`: ❌ No coverage
 - `getDurationInMillis`: ❌ No coverage
-- `getRounds`: ❌ No coverage
+- `getRepeatCount`: ❌ No coverage
 - `setCenter`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L137-L176) (Tag: `maps_android_3d_camera_stop_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L93-L125) (Tag: `maps_android_3d_camera_fly_around_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L138-L179) (Tag: `maps_android_3d_camera_stop_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L94-L126) (Tag: `maps_android_3d_camera_fly_around_kt`)
 - `setDurationInMillis`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L137-L176) (Tag: `maps_android_3d_camera_stop_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L93-L125) (Tag: `maps_android_3d_camera_fly_around_kt`)
-- `setRounds`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L137-L176) (Tag: `maps_android_3d_camera_stop_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L93-L125) (Tag: `maps_android_3d_camera_fly_around_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L138-L179) (Tag: `maps_android_3d_camera_stop_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L94-L126) (Tag: `maps_android_3d_camera_fly_around_kt`)
+- `setRepeatCount`:
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L138-L179) (Tag: `maps_android_3d_camera_stop_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L94-L126) (Tag: `maps_android_3d_camera_fly_around_kt`)
 - `writeToParcel`: ❌ No coverage
 
 ### `FlyToOptions`
 - `getDurationInMillis`: ❌ No coverage
 - `getEndCamera`: ❌ No coverage
 - `setDurationInMillis`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/MapActivity.kt:202](kotlin-app/src/main/java/com/example/snippets/kotlin/MapActivity.kt#L202) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L137-L176) (Tag: `maps_android_3d_camera_stop_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L62-L81) (Tag: `maps_android_3d_camera_fly_to_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt:213](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L213) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L136-L166) (Tag: `maps_android_3d_marker_click_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L227-L255) (Tag: `maps_android_3d_marker_glyph_color_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L267-L295) (Tag: `maps_android_3d_marker_glyph_text_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L307-L338) (Tag: `maps_android_3d_marker_glyph_circle_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L53-L82) (Tag: `maps_android_3d_marker_add_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L94-L124) (Tag: `maps_android_3d_marker_options_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt:89](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt#L89) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PlaceSnippets.kt:63](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PlaceSnippets.kt#L63) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt:138](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L138) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt:191](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L191) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt:87](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L87) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt:135](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L135) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt:83](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L83) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt:127](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L127) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt:82](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L82) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/MapActivity.kt:235](kotlin-app/src/main/java/com/example/snippets/kotlin/MapActivity.kt#L235) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L138-L179) (Tag: `maps_android_3d_camera_stop_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L63-L82) (Tag: `maps_android_3d_camera_fly_to_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L140-L173) (Tag: `maps_android_3d_marker_click_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L185-L227) (Tag: `maps_android_3d_marker_custom_icon_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L239-L271) (Tag: `maps_android_3d_marker_glyph_color_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L283-L315) (Tag: `maps_android_3d_marker_glyph_text_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L327-L362) (Tag: `maps_android_3d_marker_glyph_circle_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L53-L84) (Tag: `maps_android_3d_marker_add_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L96-L128) (Tag: `maps_android_3d_marker_options_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt:95](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt#L95) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PlaceSnippets.kt:72](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PlaceSnippets.kt#L72) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt:108](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L108) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt:182](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L182) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt:284](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L284) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt:159](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L159) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt:96](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L96) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt:147](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L147) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt:91](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L91) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/UiControlSnippets.kt:215](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/UiControlSnippets.kt#L215) (Tag: `No Tag`)
 - `setEndCamera`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/MapActivity.kt:201](kotlin-app/src/main/java/com/example/snippets/kotlin/MapActivity.kt#L201) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L137-L176) (Tag: `maps_android_3d_camera_stop_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L62-L81) (Tag: `maps_android_3d_camera_fly_to_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt:203](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L203) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L136-L166) (Tag: `maps_android_3d_marker_click_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L227-L255) (Tag: `maps_android_3d_marker_glyph_color_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L267-L295) (Tag: `maps_android_3d_marker_glyph_text_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L307-L338) (Tag: `maps_android_3d_marker_glyph_circle_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L53-L82) (Tag: `maps_android_3d_marker_add_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L94-L124) (Tag: `maps_android_3d_marker_options_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt:83](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt#L83) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PlaceSnippets.kt:57](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PlaceSnippets.kt#L57) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt:128](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L128) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt:187](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L187) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt:77](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L77) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt:125](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L125) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt:73](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L73) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt:121](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L121) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt:76](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L76) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/MapActivity.kt:234](kotlin-app/src/main/java/com/example/snippets/kotlin/MapActivity.kt#L234) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L138-L179) (Tag: `maps_android_3d_camera_stop_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L63-L82) (Tag: `maps_android_3d_camera_fly_to_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L140-L173) (Tag: `maps_android_3d_marker_click_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L185-L227) (Tag: `maps_android_3d_marker_custom_icon_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L239-L271) (Tag: `maps_android_3d_marker_glyph_color_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L283-L315) (Tag: `maps_android_3d_marker_glyph_text_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L327-L362) (Tag: `maps_android_3d_marker_glyph_circle_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L53-L84) (Tag: `maps_android_3d_marker_add_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L96-L128) (Tag: `maps_android_3d_marker_options_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt:89](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt#L89) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PlaceSnippets.kt:62](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PlaceSnippets.kt#L62) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt:172](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L172) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt:273](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L273) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt:98](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L98) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt:149](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L149) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt:86](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L86) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt:137](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L137) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt:81](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L81) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/UiControlSnippets.kt:205](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/UiControlSnippets.kt#L205) (Tag: `No Tag`)
 - `writeToParcel`: ❌ No coverage
 
 ### `Glyph`
 - `equals`: ❌ No coverage
 - `fromCircle`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L307-L338) (Tag: `maps_android_3d_marker_glyph_circle_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L327-L362) (Tag: `maps_android_3d_marker_glyph_circle_kt`)
 - `fromColor`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt:180](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L180) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L227-L255) (Tag: `maps_android_3d_marker_glyph_color_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L185-L227) (Tag: `maps_android_3d_marker_custom_icon_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L239-L271) (Tag: `maps_android_3d_marker_glyph_color_kt`)
 - `fromText`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L267-L295) (Tag: `maps_android_3d_marker_glyph_text_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L283-L315) (Tag: `maps_android_3d_marker_glyph_text_kt`)
 - `getColor`: ❌ No coverage
 - `getImage`: ❌ No coverage
 - `getText`: ❌ No coverage
 - `hashCode`: ❌ No coverage
 - `setColor`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L307-L338) (Tag: `maps_android_3d_marker_glyph_circle_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L327-L362) (Tag: `maps_android_3d_marker_glyph_circle_kt`)
 - `setImage`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt:182](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L182) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L185-L227) (Tag: `maps_android_3d_marker_custom_icon_kt`)
 - `setText`: ❌ No coverage
 - `writeToParcel`: ❌ No coverage
 
 ### `GoogleMap3D`
 - `addMarker`:
   - [kotlin-app/src/main/java/com/example/snippets/kotlin/TrackedMap3D.kt:31](kotlin-app/src/main/java/com/example/snippets/kotlin/TrackedMap3D.kt#L31) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt:200](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L200) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L136-L166) (Tag: `maps_android_3d_marker_click_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L227-L255) (Tag: `maps_android_3d_marker_glyph_color_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L267-L295) (Tag: `maps_android_3d_marker_glyph_text_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L307-L338) (Tag: `maps_android_3d_marker_glyph_circle_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L53-L82) (Tag: `maps_android_3d_marker_add_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L94-L124) (Tag: `maps_android_3d_marker_options_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L48-L73) (Tag: `maps_android_3d_popover_add_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L95-L118) (Tag: `maps_android_3d_popover_options_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L140-L173) (Tag: `maps_android_3d_marker_click_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L185-L227) (Tag: `maps_android_3d_marker_custom_icon_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L239-L271) (Tag: `maps_android_3d_marker_glyph_color_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L283-L315) (Tag: `maps_android_3d_marker_glyph_text_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L327-L362) (Tag: `maps_android_3d_marker_glyph_circle_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L53-L84) (Tag: `maps_android_3d_marker_add_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L96-L128) (Tag: `maps_android_3d_marker_options_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L106-L133) (Tag: `maps_android_3d_popover_options_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L48-L77) (Tag: `maps_android_3d_popover_add_kt`)
 - `addModel`:
   - [kotlin-app/src/main/java/com/example/snippets/kotlin/TrackedMap3D.kt:49](kotlin-app/src/main/java/com/example/snippets/kotlin/TrackedMap3D.kt#L49) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt#L52-L79) (Tag: `maps_android_3d_model_add_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt#L53-L84) (Tag: `maps_android_3d_model_add_kt`)
 - `addPolygon`:
   - [kotlin-app/src/main/java/com/example/snippets/kotlin/TrackedMap3D.kt:43](kotlin-app/src/main/java/com/example/snippets/kotlin/TrackedMap3D.kt#L43) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L100-L125) (Tag: `maps_android_3d_polygon_extruded_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L151-L184) (Tag: `maps_android_3d_polygon_hole_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L49-L74) (Tag: `maps_android_3d_polygon_add_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L123-L168) (Tag: `maps_android_3d_polygon_extruded_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L196-L269) (Tag: `maps_android_3d_polygon_hole_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L49-L94) (Tag: `maps_android_3d_polygon_add_kt`)
 - `addPolyline`:
   - [kotlin-app/src/main/java/com/example/snippets/kotlin/TrackedMap3D.kt:37](kotlin-app/src/main/java/com/example/snippets/kotlin/TrackedMap3D.kt#L37) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L48-L70) (Tag: `maps_android_3d_polyline_add_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L96-L122) (Tag: `maps_android_3d_polyline_options_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L111-L145) (Tag: `maps_android_3d_polyline_options_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L48-L82) (Tag: `maps_android_3d_polyline_add_kt`)
 - `addPopover`:
   - [kotlin-app/src/main/java/com/example/snippets/kotlin/TrackedMap3D.kt:55](kotlin-app/src/main/java/com/example/snippets/kotlin/TrackedMap3D.kt#L55) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L48-L73) (Tag: `maps_android_3d_popover_add_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L95-L118) (Tag: `maps_android_3d_popover_options_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L106-L133) (Tag: `maps_android_3d_popover_options_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L48-L77) (Tag: `maps_android_3d_popover_add_kt`)
 - `flyCameraAround`:
   - [kotlin-app/src/main/java/com/example/snippets/kotlin/TrackedMap3D.kt:68](kotlin-app/src/main/java/com/example/snippets/kotlin/TrackedMap3D.kt#L68) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L137-L176) (Tag: `maps_android_3d_camera_stop_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L93-L125) (Tag: `maps_android_3d_camera_fly_around_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L138-L179) (Tag: `maps_android_3d_camera_stop_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L94-L126) (Tag: `maps_android_3d_camera_fly_around_kt`)
 - `flyCameraTo`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/MapActivity.kt:200](kotlin-app/src/main/java/com/example/snippets/kotlin/MapActivity.kt#L200) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/MapActivity.kt:232](kotlin-app/src/main/java/com/example/snippets/kotlin/MapActivity.kt#L232) (Tag: `No Tag`)
   - [kotlin-app/src/main/java/com/example/snippets/kotlin/TrackedMap3D.kt:67](kotlin-app/src/main/java/com/example/snippets/kotlin/TrackedMap3D.kt#L67) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L137-L176) (Tag: `maps_android_3d_camera_stop_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L62-L81) (Tag: `maps_android_3d_camera_fly_to_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt:202](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L202) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L136-L166) (Tag: `maps_android_3d_marker_click_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L227-L255) (Tag: `maps_android_3d_marker_glyph_color_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L267-L295) (Tag: `maps_android_3d_marker_glyph_text_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L307-L338) (Tag: `maps_android_3d_marker_glyph_circle_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L53-L82) (Tag: `maps_android_3d_marker_add_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L94-L124) (Tag: `maps_android_3d_marker_options_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt:82](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt#L82) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PlaceSnippets.kt:56](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PlaceSnippets.kt#L56) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt:127](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L127) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt:186](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L186) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt:76](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L76) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt:124](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L124) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt:72](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L72) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt:120](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L120) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt:75](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L75) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L138-L179) (Tag: `maps_android_3d_camera_stop_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L63-L82) (Tag: `maps_android_3d_camera_fly_to_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L140-L173) (Tag: `maps_android_3d_marker_click_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L185-L227) (Tag: `maps_android_3d_marker_custom_icon_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L239-L271) (Tag: `maps_android_3d_marker_glyph_color_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L283-L315) (Tag: `maps_android_3d_marker_glyph_text_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L327-L362) (Tag: `maps_android_3d_marker_glyph_circle_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L53-L84) (Tag: `maps_android_3d_marker_add_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L96-L128) (Tag: `maps_android_3d_marker_options_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt:87](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt#L87) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PlaceSnippets.kt:60](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PlaceSnippets.kt#L60) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt:170](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L170) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt:271](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L271) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt:96](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L96) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt:147](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L147) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt:84](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L84) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt:135](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L135) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt:79](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L79) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/UiControlSnippets.kt:203](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/UiControlSnippets.kt#L203) (Tag: `No Tag`)
 - `getCamera`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/MapActivity.kt:57](kotlin-app/src/main/java/com/example/snippets/kotlin/MapActivity.kt#L57) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/MapActivity.kt:68](kotlin-app/src/main/java/com/example/snippets/kotlin/MapActivity.kt#L68) (Tag: `No Tag`)
   - [kotlin-app/src/main/java/com/example/snippets/kotlin/TrackedMap3D.kt:65](kotlin-app/src/main/java/com/example/snippets/kotlin/TrackedMap3D.kt#L65) (Tag: `No Tag`)
 - `getCameraRestriction`:
   - [kotlin-app/src/main/java/com/example/snippets/kotlin/TrackedMap3D.kt:72](kotlin-app/src/main/java/com/example/snippets/kotlin/TrackedMap3D.kt#L72) (Tag: `No Tag`)
-- `getMapMode`: ❌ No coverage
+- `getMapColorScheme`:
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/TrackedMap3D.kt:76](kotlin-app/src/main/java/com/example/snippets/kotlin/TrackedMap3D.kt#L76) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MapInitSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MapInitSnippets.kt#L130-L142) (Tag: `maps_android_3d_init_color_scheme_kt`)
+- `getMapMode`:
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/TrackedMap3D.kt:74](kotlin-app/src/main/java/com/example/snippets/kotlin/TrackedMap3D.kt#L74) (Tag: `No Tag`)
+- `getUiControlSettings`:
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/TrackedMap3D.kt:80](kotlin-app/src/main/java/com/example/snippets/kotlin/TrackedMap3D.kt#L80) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/UiControlSnippets.kt:152](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/UiControlSnippets.kt#L152) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/UiControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/UiControlSnippets.kt#L120-L138) (Tag: `maps_android_3d_ui_controls_orientation_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/UiControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/UiControlSnippets.kt#L168-L176) (Tag: `maps_android_3d_ui_controls_hide_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/UiControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/UiControlSnippets.kt#L190-L199) (Tag: `maps_android_3d_ui_controls_map_mode_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/UiControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/UiControlSnippets.kt#L62-L78) (Tag: `maps_android_3d_ui_controls_placement_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/UiControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/UiControlSnippets.kt#L91-L107) (Tag: `maps_android_3d_ui_controls_swap_edges_kt`)
 - `setCamera`:
   - [kotlin-app/src/main/java/com/example/snippets/kotlin/TrackedMap3D.kt:60](kotlin-app/src/main/java/com/example/snippets/kotlin/TrackedMap3D.kt#L60) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L235-L259) (Tag: `maps_android_3d_camera_restriction_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L93-L125) (Tag: `maps_android_3d_camera_fly_around_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MapInitSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MapInitSnippets.kt#L42-L83) (Tag: `maps_android_3d_init_basic_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L241-L267) (Tag: `maps_android_3d_camera_restriction_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L94-L126) (Tag: `maps_android_3d_camera_fly_around_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MapInitSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MapInitSnippets.kt#L45-L87) (Tag: `maps_android_3d_init_basic_kt`)
 - `setCameraAnimationEndListener`:
   - [kotlin-app/src/main/java/com/example/snippets/kotlin/utils/MapExtensions.kt:19](kotlin-app/src/main/java/com/example/snippets/kotlin/utils/MapExtensions.kt#L19) (Tag: `No Tag`)
   - [kotlin-app/src/main/java/com/example/snippets/kotlin/utils/MapExtensions.kt:20](kotlin-app/src/main/java/com/example/snippets/kotlin/utils/MapExtensions.kt#L20) (Tag: `No Tag`)
   - [kotlin-app/src/main/java/com/example/snippets/kotlin/utils/MapExtensions.kt:27](kotlin-app/src/main/java/com/example/snippets/kotlin/utils/MapExtensions.kt#L27) (Tag: `No Tag`)
 - `setCameraChangedListener`:
   - [kotlin-app/src/main/java/com/example/snippets/kotlin/TrackedMap3D.kt:61](kotlin-app/src/main/java/com/example/snippets/kotlin/TrackedMap3D.kt#L61) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt:206](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L206) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L188-L202) (Tag: `maps_android_3d_camera_events_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt:212](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L212) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L191-L208) (Tag: `maps_android_3d_camera_events_kt`)
 - `setCameraRestriction`:
   - [kotlin-app/src/main/java/com/example/snippets/kotlin/TrackedMap3D.kt:71](kotlin-app/src/main/java/com/example/snippets/kotlin/TrackedMap3D.kt#L71) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L235-L259) (Tag: `maps_android_3d_camera_restriction_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L241-L267) (Tag: `maps_android_3d_camera_restriction_kt`)
+- `setLocale`:
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/TrackedMap3D.kt:73](kotlin-app/src/main/java/com/example/snippets/kotlin/TrackedMap3D.kt#L73) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MapLocalizationSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MapLocalizationSnippets.kt#L40-L46) (Tag: `maps_android_3d_localization_chinese_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MapLocalizationSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MapLocalizationSnippets.kt#L58-L64) (Tag: `maps_android_3d_localization_french_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MapLocalizationSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MapLocalizationSnippets.kt#L76-L82) (Tag: `maps_android_3d_localization_japanese_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MapLocalizationSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MapLocalizationSnippets.kt#L94-L101) (Tag: `maps_android_3d_localization_default_kt`)
 - `setMap3DClickListener`:
   - [kotlin-app/src/main/java/com/example/snippets/kotlin/TrackedMap3D.kt:62](kotlin-app/src/main/java/com/example/snippets/kotlin/TrackedMap3D.kt#L62) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PlaceSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PlaceSnippets.kt#L44-L53) (Tag: `maps_android_3d_place_click_kt`)
-- `setMapMode`: ❌ No coverage
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PlaceSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PlaceSnippets.kt#L45-L57) (Tag: `maps_android_3d_place_click_kt`)
+- `setMapColorScheme`:
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/TrackedMap3D.kt:77](kotlin-app/src/main/java/com/example/snippets/kotlin/TrackedMap3D.kt#L77) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MapInitSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MapInitSnippets.kt#L130-L142) (Tag: `maps_android_3d_init_color_scheme_kt`)
+- `setMapMode`:
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/TrackedMap3D.kt:75](kotlin-app/src/main/java/com/example/snippets/kotlin/TrackedMap3D.kt#L75) (Tag: `No Tag`)
 - `setOnMapReadyListener`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/MapActivity.kt:127](kotlin-app/src/main/java/com/example/snippets/kotlin/MapActivity.kt#L127) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/MapActivity.kt:141](kotlin-app/src/main/java/com/example/snippets/kotlin/MapActivity.kt#L141) (Tag: `No Tag`)
   - [kotlin-app/src/main/java/com/example/snippets/kotlin/TrackedMap3D.kt:69](kotlin-app/src/main/java/com/example/snippets/kotlin/TrackedMap3D.kt#L69) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MapInitSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MapInitSnippets.kt#L94-L114) (Tag: `maps_android_3d_init_listeners_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MapInitSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MapInitSnippets.kt#L98-L118) (Tag: `maps_android_3d_init_listeners_kt`)
 - `setOnMapSteadyListener`:
   - [kotlin-app/src/main/java/com/example/snippets/kotlin/TrackedMap3D.kt:70](kotlin-app/src/main/java/com/example/snippets/kotlin/TrackedMap3D.kt#L70) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L219-L223) (Tag: `maps_android_3d_camera_steady_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L93-L125) (Tag: `maps_android_3d_camera_fly_around_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MapInitSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MapInitSnippets.kt#L94-L114) (Tag: `maps_android_3d_init_listeners_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L225-L229) (Tag: `maps_android_3d_camera_steady_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L94-L126) (Tag: `maps_android_3d_camera_fly_around_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MapInitSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MapInitSnippets.kt#L98-L118) (Tag: `maps_android_3d_init_listeners_kt`)
   - [kotlin-app/src/main/java/com/example/snippets/kotlin/utils/MapExtensions.kt:40](kotlin-app/src/main/java/com/example/snippets/kotlin/utils/MapExtensions.kt#L40) (Tag: `No Tag`)
   - [kotlin-app/src/main/java/com/example/snippets/kotlin/utils/MapExtensions.kt:42](kotlin-app/src/main/java/com/example/snippets/kotlin/utils/MapExtensions.kt#L42) (Tag: `No Tag`)
   - [kotlin-app/src/main/java/com/example/snippets/kotlin/utils/MapExtensions.kt:51](kotlin-app/src/main/java/com/example/snippets/kotlin/utils/MapExtensions.kt#L51) (Tag: `No Tag`)
 - `stopCameraAnimation`:
   - [kotlin-app/src/main/java/com/example/snippets/kotlin/TrackedMap3D.kt:66](kotlin-app/src/main/java/com/example/snippets/kotlin/TrackedMap3D.kt#L66) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L137-L176) (Tag: `maps_android_3d_camera_stop_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L138-L179) (Tag: `maps_android_3d_camera_stop_kt`)
 
 ### `Hole`
 - `getVertices`: ❌ No coverage
@@ -306,117 +335,117 @@ This matrix ensures that every critical feature in the 3D Maps SDK is actively d
 
 ### `LatLngAltitude`
 - `getAltitude`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/MapActivity.kt:73](kotlin-app/src/main/java/com/example/snippets/kotlin/MapActivity.kt#L73) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/MapActivity.kt:86](kotlin-app/src/main/java/com/example/snippets/kotlin/MapActivity.kt#L86) (Tag: `No Tag`)
 - `getLatitude`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/MapActivity.kt:71](kotlin-app/src/main/java/com/example/snippets/kotlin/MapActivity.kt#L71) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt:205](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L205) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L227-L255) (Tag: `maps_android_3d_marker_glyph_color_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L267-L295) (Tag: `maps_android_3d_marker_glyph_text_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L307-L338) (Tag: `maps_android_3d_marker_glyph_circle_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L53-L82) (Tag: `maps_android_3d_marker_add_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L94-L124) (Tag: `maps_android_3d_marker_options_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/MapActivity.kt:84](kotlin-app/src/main/java/com/example/snippets/kotlin/MapActivity.kt#L84) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L185-L227) (Tag: `maps_android_3d_marker_custom_icon_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L239-L271) (Tag: `maps_android_3d_marker_glyph_color_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L283-L315) (Tag: `maps_android_3d_marker_glyph_text_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L327-L362) (Tag: `maps_android_3d_marker_glyph_circle_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L53-L84) (Tag: `maps_android_3d_marker_add_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L96-L128) (Tag: `maps_android_3d_marker_options_kt`)
 - `getLongitude`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/MapActivity.kt:72](kotlin-app/src/main/java/com/example/snippets/kotlin/MapActivity.kt#L72) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt:206](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L206) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L227-L255) (Tag: `maps_android_3d_marker_glyph_color_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L267-L295) (Tag: `maps_android_3d_marker_glyph_text_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L307-L338) (Tag: `maps_android_3d_marker_glyph_circle_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L53-L82) (Tag: `maps_android_3d_marker_add_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L94-L124) (Tag: `maps_android_3d_marker_options_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/MapActivity.kt:85](kotlin-app/src/main/java/com/example/snippets/kotlin/MapActivity.kt#L85) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L185-L227) (Tag: `maps_android_3d_marker_custom_icon_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L239-L271) (Tag: `maps_android_3d_marker_glyph_color_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L283-L315) (Tag: `maps_android_3d_marker_glyph_text_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L327-L362) (Tag: `maps_android_3d_marker_glyph_circle_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L53-L84) (Tag: `maps_android_3d_marker_add_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L96-L128) (Tag: `maps_android_3d_marker_options_kt`)
 - `getPosition`: ❌ No coverage
 - `setAltitude`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/MapActivity.kt:194](kotlin-app/src/main/java/com/example/snippets/kotlin/MapActivity.kt#L194) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L137-L176) (Tag: `maps_android_3d_camera_stop_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L235-L259) (Tag: `maps_android_3d_camera_restriction_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L62-L81) (Tag: `maps_android_3d_camera_fly_to_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L93-L125) (Tag: `maps_android_3d_camera_fly_around_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MapInitSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MapInitSnippets.kt#L42-L83) (Tag: `maps_android_3d_init_basic_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt:188](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L188) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt:207](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L207) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L136-L166) (Tag: `maps_android_3d_marker_click_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L227-L255) (Tag: `maps_android_3d_marker_glyph_color_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L267-L295) (Tag: `maps_android_3d_marker_glyph_text_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L307-L338) (Tag: `maps_android_3d_marker_glyph_circle_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L53-L82) (Tag: `maps_android_3d_marker_add_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L94-L124) (Tag: `maps_android_3d_marker_options_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt#L52-L79) (Tag: `maps_android_3d_model_add_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PlaceSnippets.kt:58](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PlaceSnippets.kt#L58) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt:132](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L132) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt:188](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L188) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt:81](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L81) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L100-L125) (Tag: `maps_android_3d_polygon_extruded_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L151-L184) (Tag: `maps_android_3d_polygon_hole_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L49-L74) (Tag: `maps_android_3d_polygon_add_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt:129](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L129) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt:77](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L77) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L48-L70) (Tag: `maps_android_3d_polyline_add_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L96-L122) (Tag: `maps_android_3d_polyline_options_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt:122](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L122) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt:77](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L77) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L48-L73) (Tag: `maps_android_3d_popover_add_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L95-L118) (Tag: `maps_android_3d_popover_options_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/MapActivity.kt:226](kotlin-app/src/main/java/com/example/snippets/kotlin/MapActivity.kt#L226) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L138-L179) (Tag: `maps_android_3d_camera_stop_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L241-L267) (Tag: `maps_android_3d_camera_restriction_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L63-L82) (Tag: `maps_android_3d_camera_fly_to_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L94-L126) (Tag: `maps_android_3d_camera_fly_around_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MapInitSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MapInitSnippets.kt#L45-L87) (Tag: `maps_android_3d_init_basic_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L140-L173) (Tag: `maps_android_3d_marker_click_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L185-L227) (Tag: `maps_android_3d_marker_custom_icon_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L239-L271) (Tag: `maps_android_3d_marker_glyph_color_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L283-L315) (Tag: `maps_android_3d_marker_glyph_text_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L327-L362) (Tag: `maps_android_3d_marker_glyph_circle_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L53-L84) (Tag: `maps_android_3d_marker_add_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L96-L128) (Tag: `maps_android_3d_marker_options_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt#L53-L84) (Tag: `maps_android_3d_model_add_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PlaceSnippets.kt:66](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PlaceSnippets.kt#L66) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt:102](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L102) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt:176](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L176) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt:277](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L277) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L123-L168) (Tag: `maps_android_3d_polygon_extruded_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L196-L269) (Tag: `maps_android_3d_polygon_hole_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L49-L94) (Tag: `maps_android_3d_polygon_add_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt:153](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L153) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt:90](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L90) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L111-L145) (Tag: `maps_android_3d_polyline_options_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L48-L82) (Tag: `maps_android_3d_polyline_add_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt:141](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L141) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt:85](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L85) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L106-L133) (Tag: `maps_android_3d_popover_options_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L48-L77) (Tag: `maps_android_3d_popover_add_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/UiControlSnippets.kt:209](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/UiControlSnippets.kt#L209) (Tag: `No Tag`)
 - `setLatitude`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/MapActivity.kt:192](kotlin-app/src/main/java/com/example/snippets/kotlin/MapActivity.kt#L192) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L137-L176) (Tag: `maps_android_3d_camera_stop_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L235-L259) (Tag: `maps_android_3d_camera_restriction_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L62-L81) (Tag: `maps_android_3d_camera_fly_to_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L93-L125) (Tag: `maps_android_3d_camera_fly_around_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MapInitSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MapInitSnippets.kt#L42-L83) (Tag: `maps_android_3d_init_basic_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt:186](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L186) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt:205](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L205) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L136-L166) (Tag: `maps_android_3d_marker_click_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L227-L255) (Tag: `maps_android_3d_marker_glyph_color_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L267-L295) (Tag: `maps_android_3d_marker_glyph_text_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L307-L338) (Tag: `maps_android_3d_marker_glyph_circle_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L53-L82) (Tag: `maps_android_3d_marker_add_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L94-L124) (Tag: `maps_android_3d_marker_options_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt#L52-L79) (Tag: `maps_android_3d_model_add_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PlaceSnippets.kt:58](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PlaceSnippets.kt#L58) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt:130](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L130) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt:188](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L188) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt:79](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L79) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L100-L125) (Tag: `maps_android_3d_polygon_extruded_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L151-L184) (Tag: `maps_android_3d_polygon_hole_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L49-L74) (Tag: `maps_android_3d_polygon_add_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt:127](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L127) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt:75](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L75) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L48-L70) (Tag: `maps_android_3d_polyline_add_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L96-L122) (Tag: `maps_android_3d_polyline_options_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt:122](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L122) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt:77](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L77) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L48-L73) (Tag: `maps_android_3d_popover_add_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L95-L118) (Tag: `maps_android_3d_popover_options_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/MapActivity.kt:224](kotlin-app/src/main/java/com/example/snippets/kotlin/MapActivity.kt#L224) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L138-L179) (Tag: `maps_android_3d_camera_stop_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L241-L267) (Tag: `maps_android_3d_camera_restriction_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L63-L82) (Tag: `maps_android_3d_camera_fly_to_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L94-L126) (Tag: `maps_android_3d_camera_fly_around_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MapInitSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MapInitSnippets.kt#L45-L87) (Tag: `maps_android_3d_init_basic_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L140-L173) (Tag: `maps_android_3d_marker_click_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L185-L227) (Tag: `maps_android_3d_marker_custom_icon_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L239-L271) (Tag: `maps_android_3d_marker_glyph_color_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L283-L315) (Tag: `maps_android_3d_marker_glyph_text_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L327-L362) (Tag: `maps_android_3d_marker_glyph_circle_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L53-L84) (Tag: `maps_android_3d_marker_add_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L96-L128) (Tag: `maps_android_3d_marker_options_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt#L53-L84) (Tag: `maps_android_3d_model_add_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PlaceSnippets.kt:64](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PlaceSnippets.kt#L64) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt:100](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L100) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt:174](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L174) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt:275](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L275) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L123-L168) (Tag: `maps_android_3d_polygon_extruded_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L196-L269) (Tag: `maps_android_3d_polygon_hole_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L49-L94) (Tag: `maps_android_3d_polygon_add_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt:151](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L151) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt:88](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L88) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L111-L145) (Tag: `maps_android_3d_polyline_options_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L48-L82) (Tag: `maps_android_3d_polyline_add_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt:139](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L139) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt:83](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L83) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L106-L133) (Tag: `maps_android_3d_popover_options_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L48-L77) (Tag: `maps_android_3d_popover_add_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/UiControlSnippets.kt:207](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/UiControlSnippets.kt#L207) (Tag: `No Tag`)
 - `setLongitude`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/MapActivity.kt:193](kotlin-app/src/main/java/com/example/snippets/kotlin/MapActivity.kt#L193) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L137-L176) (Tag: `maps_android_3d_camera_stop_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L235-L259) (Tag: `maps_android_3d_camera_restriction_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L62-L81) (Tag: `maps_android_3d_camera_fly_to_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L93-L125) (Tag: `maps_android_3d_camera_fly_around_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MapInitSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MapInitSnippets.kt#L42-L83) (Tag: `maps_android_3d_init_basic_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt:187](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L187) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt:206](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L206) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L136-L166) (Tag: `maps_android_3d_marker_click_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L227-L255) (Tag: `maps_android_3d_marker_glyph_color_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L267-L295) (Tag: `maps_android_3d_marker_glyph_text_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L307-L338) (Tag: `maps_android_3d_marker_glyph_circle_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L53-L82) (Tag: `maps_android_3d_marker_add_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L94-L124) (Tag: `maps_android_3d_marker_options_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt#L52-L79) (Tag: `maps_android_3d_model_add_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PlaceSnippets.kt:58](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PlaceSnippets.kt#L58) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt:131](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L131) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt:188](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L188) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt:80](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L80) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L100-L125) (Tag: `maps_android_3d_polygon_extruded_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L151-L184) (Tag: `maps_android_3d_polygon_hole_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L49-L74) (Tag: `maps_android_3d_polygon_add_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt:128](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L128) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt:76](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L76) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L48-L70) (Tag: `maps_android_3d_polyline_add_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L96-L122) (Tag: `maps_android_3d_polyline_options_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt:122](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L122) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt:77](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L77) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L48-L73) (Tag: `maps_android_3d_popover_add_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L95-L118) (Tag: `maps_android_3d_popover_options_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/MapActivity.kt:225](kotlin-app/src/main/java/com/example/snippets/kotlin/MapActivity.kt#L225) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L138-L179) (Tag: `maps_android_3d_camera_stop_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L241-L267) (Tag: `maps_android_3d_camera_restriction_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L63-L82) (Tag: `maps_android_3d_camera_fly_to_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L94-L126) (Tag: `maps_android_3d_camera_fly_around_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MapInitSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MapInitSnippets.kt#L45-L87) (Tag: `maps_android_3d_init_basic_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L140-L173) (Tag: `maps_android_3d_marker_click_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L185-L227) (Tag: `maps_android_3d_marker_custom_icon_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L239-L271) (Tag: `maps_android_3d_marker_glyph_color_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L283-L315) (Tag: `maps_android_3d_marker_glyph_text_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L327-L362) (Tag: `maps_android_3d_marker_glyph_circle_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L53-L84) (Tag: `maps_android_3d_marker_add_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L96-L128) (Tag: `maps_android_3d_marker_options_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt#L53-L84) (Tag: `maps_android_3d_model_add_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PlaceSnippets.kt:65](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PlaceSnippets.kt#L65) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt:101](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L101) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt:175](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L175) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt:276](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L276) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L123-L168) (Tag: `maps_android_3d_polygon_extruded_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L196-L269) (Tag: `maps_android_3d_polygon_hole_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L49-L94) (Tag: `maps_android_3d_polygon_add_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt:152](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L152) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt:89](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L89) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L111-L145) (Tag: `maps_android_3d_polyline_options_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L48-L82) (Tag: `maps_android_3d_polyline_add_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt:140](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L140) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt:84](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L84) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L106-L133) (Tag: `maps_android_3d_popover_options_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L48-L77) (Tag: `maps_android_3d_popover_add_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/UiControlSnippets.kt:208](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/UiControlSnippets.kt#L208) (Tag: `No Tag`)
 - `writeToParcel`: ❌ No coverage
 
 ### `LatLngBounds`
@@ -425,13 +454,13 @@ This matrix ensures that every critical feature in the 3D Maps SDK is actively d
 - `getSouthWestLat`: ❌ No coverage
 - `getSouthWestLng`: ❌ No coverage
 - `setNorthEastLat`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L235-L259) (Tag: `maps_android_3d_camera_restriction_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L241-L267) (Tag: `maps_android_3d_camera_restriction_kt`)
 - `setNorthEastLng`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L235-L259) (Tag: `maps_android_3d_camera_restriction_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L241-L267) (Tag: `maps_android_3d_camera_restriction_kt`)
 - `setSouthWestLat`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L235-L259) (Tag: `maps_android_3d_camera_restriction_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L241-L267) (Tag: `maps_android_3d_camera_restriction_kt`)
 - `setSouthWestLng`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L235-L259) (Tag: `maps_android_3d_camera_restriction_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/CameraControlSnippets.kt#L241-L267) (Tag: `maps_android_3d_camera_restriction_kt`)
 - `writeToParcel`: ❌ No coverage
 
 ### `Map3DOptions`
@@ -477,8 +506,8 @@ This matrix ensures that every critical feature in the 3D Maps SDK is actively d
 
 ### `Map3DView`
 - `getMap3DViewAsync`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/MapActivity.kt:122](kotlin-app/src/main/java/com/example/snippets/kotlin/MapActivity.kt#L122) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MapInitSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MapInitSnippets.kt#L42-L83) (Tag: `maps_android_3d_init_basic_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/MapActivity.kt:136](kotlin-app/src/main/java/com/example/snippets/kotlin/MapActivity.kt#L136) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MapInitSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MapInitSnippets.kt#L45-L87) (Tag: `maps_android_3d_init_basic_kt`)
 - `getOverlayView`: ❌ No coverage
 - `getParams`: ❌ No coverage
 - `overlayView`: ❌ No coverage
@@ -498,10 +527,10 @@ This matrix ensures that every critical feature in the 3D Maps SDK is actively d
 - `isExtruded`: ❌ No coverage
 - `onMarkerClick`: ❌ No coverage
 - `remove`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/SnippetRegistry.kt:60](kotlin-app/src/main/java/com/example/snippets/kotlin/SnippetRegistry.kt#L60) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/SnippetRegistry.kt:62](kotlin-app/src/main/java/com/example/snippets/kotlin/SnippetRegistry.kt#L62) (Tag: `No Tag`)
 - `setAltitudeMode`: ❌ No coverage
 - `setClickListener`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L136-L166) (Tag: `maps_android_3d_marker_click_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L140-L173) (Tag: `maps_android_3d_marker_click_kt`)
 - `setCollisionBehavior`: ❌ No coverage
 - `setDrawsWhenOccluded`: ❌ No coverage
 - `setExtruded`: ❌ No coverage
@@ -517,43 +546,42 @@ This matrix ensures that every critical feature in the 3D Maps SDK is actively d
 - `getId`: ❌ No coverage
 - `getLabel`: ❌ No coverage
 - `getPosition`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt:205](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L205) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt:206](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L206) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L227-L255) (Tag: `maps_android_3d_marker_glyph_color_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L267-L295) (Tag: `maps_android_3d_marker_glyph_text_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L307-L338) (Tag: `maps_android_3d_marker_glyph_circle_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L94-L124) (Tag: `maps_android_3d_marker_options_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L185-L227) (Tag: `maps_android_3d_marker_custom_icon_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L239-L271) (Tag: `maps_android_3d_marker_glyph_color_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L283-L315) (Tag: `maps_android_3d_marker_glyph_text_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L327-L362) (Tag: `maps_android_3d_marker_glyph_circle_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L96-L128) (Tag: `maps_android_3d_marker_options_kt`)
 - `getZIndex`: ❌ No coverage
 - `isDrawnWhenOccluded`: ❌ No coverage
 - `isExtruded`: ❌ No coverage
 - `isSizePreserved`: ❌ No coverage
 - `setAltitudeMode`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L94-L124) (Tag: `maps_android_3d_marker_options_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L96-L128) (Tag: `maps_android_3d_marker_options_kt`)
 - `setCollisionBehavior`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L94-L124) (Tag: `maps_android_3d_marker_options_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L96-L128) (Tag: `maps_android_3d_marker_options_kt`)
 - `setDrawnWhenOccluded`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L94-L124) (Tag: `maps_android_3d_marker_options_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L96-L128) (Tag: `maps_android_3d_marker_options_kt`)
 - `setExtruded`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L94-L124) (Tag: `maps_android_3d_marker_options_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L96-L128) (Tag: `maps_android_3d_marker_options_kt`)
 - `setId`: ❌ No coverage
 - `setLabel`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt:190](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L190) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L227-L255) (Tag: `maps_android_3d_marker_glyph_color_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L267-L295) (Tag: `maps_android_3d_marker_glyph_text_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L307-L338) (Tag: `maps_android_3d_marker_glyph_circle_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L53-L82) (Tag: `maps_android_3d_marker_add_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L94-L124) (Tag: `maps_android_3d_marker_options_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L95-L118) (Tag: `maps_android_3d_popover_options_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L185-L227) (Tag: `maps_android_3d_marker_custom_icon_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L239-L271) (Tag: `maps_android_3d_marker_glyph_color_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L283-L315) (Tag: `maps_android_3d_marker_glyph_text_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L327-L362) (Tag: `maps_android_3d_marker_glyph_circle_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L53-L84) (Tag: `maps_android_3d_marker_add_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L96-L128) (Tag: `maps_android_3d_marker_options_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L106-L133) (Tag: `maps_android_3d_popover_options_kt`)
 - `setPosition`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt:185](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L185) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L136-L166) (Tag: `maps_android_3d_marker_click_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L227-L255) (Tag: `maps_android_3d_marker_glyph_color_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L267-L295) (Tag: `maps_android_3d_marker_glyph_text_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L307-L338) (Tag: `maps_android_3d_marker_glyph_circle_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L53-L82) (Tag: `maps_android_3d_marker_add_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L94-L124) (Tag: `maps_android_3d_marker_options_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L48-L73) (Tag: `maps_android_3d_popover_add_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L95-L118) (Tag: `maps_android_3d_popover_options_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L140-L173) (Tag: `maps_android_3d_marker_click_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L185-L227) (Tag: `maps_android_3d_marker_custom_icon_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L239-L271) (Tag: `maps_android_3d_marker_glyph_color_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L283-L315) (Tag: `maps_android_3d_marker_glyph_text_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L327-L362) (Tag: `maps_android_3d_marker_glyph_circle_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L53-L84) (Tag: `maps_android_3d_marker_add_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L96-L128) (Tag: `maps_android_3d_marker_options_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L106-L133) (Tag: `maps_android_3d_popover_options_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L48-L77) (Tag: `maps_android_3d_popover_add_kt`)
 - `setSizePreserved`: ❌ No coverage
 - `setZIndex`: ❌ No coverage
 
@@ -578,10 +606,10 @@ This matrix ensures that every critical feature in the 3D Maps SDK is actively d
 - `getUrl`: ❌ No coverage
 - `onModelClick`: ❌ No coverage
 - `remove`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/SnippetRegistry.kt:63](kotlin-app/src/main/java/com/example/snippets/kotlin/SnippetRegistry.kt#L63) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/SnippetRegistry.kt:68](kotlin-app/src/main/java/com/example/snippets/kotlin/SnippetRegistry.kt#L68) (Tag: `No Tag`)
 - `setAltitudeMode`: ❌ No coverage
 - `setClickListener`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt#L52-L79) (Tag: `maps_android_3d_model_add_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt#L53-L84) (Tag: `maps_android_3d_model_add_kt`)
 - `setOrientation`: ❌ No coverage
 - `setPosition`: ❌ No coverage
 - `setScale`: ❌ No coverage
@@ -595,16 +623,16 @@ This matrix ensures that every critical feature in the 3D Maps SDK is actively d
 - `getScale`: ❌ No coverage
 - `getUrl`: ❌ No coverage
 - `setAltitudeMode`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt#L52-L79) (Tag: `maps_android_3d_model_add_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt#L53-L84) (Tag: `maps_android_3d_model_add_kt`)
 - `setId`: ❌ No coverage
 - `setOrientation`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt#L52-L79) (Tag: `maps_android_3d_model_add_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt#L53-L84) (Tag: `maps_android_3d_model_add_kt`)
 - `setPosition`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt#L52-L79) (Tag: `maps_android_3d_model_add_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt#L53-L84) (Tag: `maps_android_3d_model_add_kt`)
 - `setScale`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt#L52-L79) (Tag: `maps_android_3d_model_add_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt#L53-L84) (Tag: `maps_android_3d_model_add_kt`)
 - `setUrl`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt#L52-L79) (Tag: `maps_android_3d_model_add_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt#L53-L84) (Tag: `maps_android_3d_model_add_kt`)
 - `writeToParcel`: ❌ No coverage
 
 ### `Orientation`
@@ -612,19 +640,19 @@ This matrix ensures that every critical feature in the 3D Maps SDK is actively d
 - `getRoll`: ❌ No coverage
 - `getTilt`: ❌ No coverage
 - `setHeading`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt#L52-L79) (Tag: `maps_android_3d_model_add_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt#L53-L84) (Tag: `maps_android_3d_model_add_kt`)
 - `setRoll`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt#L52-L79) (Tag: `maps_android_3d_model_add_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt#L53-L84) (Tag: `maps_android_3d_model_add_kt`)
 - `setTilt`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt#L52-L79) (Tag: `maps_android_3d_model_add_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt#L53-L84) (Tag: `maps_android_3d_model_add_kt`)
 - `writeToParcel`: ❌ No coverage
 
 ### `PinConfiguration`
 - `builder`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt:192](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L192) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L227-L255) (Tag: `maps_android_3d_marker_glyph_color_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L267-L295) (Tag: `maps_android_3d_marker_glyph_text_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L307-L338) (Tag: `maps_android_3d_marker_glyph_circle_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L185-L227) (Tag: `maps_android_3d_marker_custom_icon_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L239-L271) (Tag: `maps_android_3d_marker_glyph_color_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L283-L315) (Tag: `maps_android_3d_marker_glyph_text_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L327-L362) (Tag: `maps_android_3d_marker_glyph_circle_kt`)
 - `equals`: ❌ No coverage
 - `getBackgroundColor`: ❌ No coverage
 - `getBorderColor`: ❌ No coverage
@@ -639,21 +667,21 @@ This matrix ensures that every critical feature in the 3D Maps SDK is actively d
 
 ### `PinConfiguration.Builder`
 - `build`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt:197](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L197) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L227-L255) (Tag: `maps_android_3d_marker_glyph_color_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L267-L295) (Tag: `maps_android_3d_marker_glyph_text_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L307-L338) (Tag: `maps_android_3d_marker_glyph_circle_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L185-L227) (Tag: `maps_android_3d_marker_custom_icon_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L239-L271) (Tag: `maps_android_3d_marker_glyph_color_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L283-L315) (Tag: `maps_android_3d_marker_glyph_text_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L327-L362) (Tag: `maps_android_3d_marker_glyph_circle_kt`)
 - `setBackgroundColor`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt:195](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L195) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L185-L227) (Tag: `maps_android_3d_marker_custom_icon_kt`)
 - `setBorderColor`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt:196](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L196) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L185-L227) (Tag: `maps_android_3d_marker_custom_icon_kt`)
 - `setGlyph`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt:194](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L194) (Tag: `No Tag`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L227-L255) (Tag: `maps_android_3d_marker_glyph_color_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L267-L295) (Tag: `maps_android_3d_marker_glyph_text_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L307-L338) (Tag: `maps_android_3d_marker_glyph_circle_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L185-L227) (Tag: `maps_android_3d_marker_custom_icon_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L239-L271) (Tag: `maps_android_3d_marker_glyph_color_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L283-L315) (Tag: `maps_android_3d_marker_glyph_text_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L327-L362) (Tag: `maps_android_3d_marker_glyph_circle_kt`)
 - `setScale`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt:193](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L193) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/MarkerSnippets.kt#L185-L227) (Tag: `maps_android_3d_marker_custom_icon_kt`)
 
 ### `Polygon`
 - `getAltitudeMode`: ❌ No coverage
@@ -671,12 +699,12 @@ This matrix ensures that every critical feature in the 3D Maps SDK is actively d
 - `getZIndex`: ❌ No coverage
 - `onPolygonClick`: ❌ No coverage
 - `remove`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/SnippetRegistry.kt:62](kotlin-app/src/main/java/com/example/snippets/kotlin/SnippetRegistry.kt#L62) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/SnippetRegistry.kt:66](kotlin-app/src/main/java/com/example/snippets/kotlin/SnippetRegistry.kt#L66) (Tag: `No Tag`)
 - `setAltitudeMode`: ❌ No coverage
 - `setClickListener`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L100-L125) (Tag: `maps_android_3d_polygon_extruded_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L151-L184) (Tag: `maps_android_3d_polygon_hole_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L49-L74) (Tag: `maps_android_3d_polygon_add_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L123-L168) (Tag: `maps_android_3d_polygon_extruded_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L196-L269) (Tag: `maps_android_3d_polygon_hole_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L49-L94) (Tag: `maps_android_3d_polygon_add_kt`)
 - `setDrawsOccludedSegments`: ❌ No coverage
 - `setExtruded`: ❌ No coverage
 - `setFillColor`: ❌ No coverage
@@ -702,29 +730,29 @@ This matrix ensures that every critical feature in the 3D Maps SDK is actively d
 - `getStrokeWidth`: ❌ No coverage
 - `getZIndex`: ❌ No coverage
 - `setAltitudeMode`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L100-L125) (Tag: `maps_android_3d_polygon_extruded_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L151-L184) (Tag: `maps_android_3d_polygon_hole_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L49-L74) (Tag: `maps_android_3d_polygon_add_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L123-L168) (Tag: `maps_android_3d_polygon_extruded_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L196-L269) (Tag: `maps_android_3d_polygon_hole_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L49-L94) (Tag: `maps_android_3d_polygon_add_kt`)
 - `setDrawsOccludedSegments`: ❌ No coverage
 - `setExtruded`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L100-L125) (Tag: `maps_android_3d_polygon_extruded_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L123-L168) (Tag: `maps_android_3d_polygon_extruded_kt`)
 - `setFillColor`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L100-L125) (Tag: `maps_android_3d_polygon_extruded_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L151-L184) (Tag: `maps_android_3d_polygon_hole_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L49-L74) (Tag: `maps_android_3d_polygon_add_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L123-L168) (Tag: `maps_android_3d_polygon_extruded_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L196-L269) (Tag: `maps_android_3d_polygon_hole_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L49-L94) (Tag: `maps_android_3d_polygon_add_kt`)
 - `setGeodesic`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L100-L125) (Tag: `maps_android_3d_polygon_extruded_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L123-L168) (Tag: `maps_android_3d_polygon_extruded_kt`)
 - `setId`: ❌ No coverage
 - `setInnerPaths`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L151-L184) (Tag: `maps_android_3d_polygon_hole_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L196-L269) (Tag: `maps_android_3d_polygon_hole_kt`)
 - `setPath`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L100-L125) (Tag: `maps_android_3d_polygon_extruded_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L151-L184) (Tag: `maps_android_3d_polygon_hole_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L49-L74) (Tag: `maps_android_3d_polygon_add_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L123-L168) (Tag: `maps_android_3d_polygon_extruded_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L196-L269) (Tag: `maps_android_3d_polygon_hole_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L49-L94) (Tag: `maps_android_3d_polygon_add_kt`)
 - `setStrokeColor`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L49-L74) (Tag: `maps_android_3d_polygon_add_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L49-L94) (Tag: `maps_android_3d_polygon_add_kt`)
 - `setStrokeWidth`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L49-L74) (Tag: `maps_android_3d_polygon_add_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolygonSnippets.kt#L49-L94) (Tag: `maps_android_3d_polygon_add_kt`)
 - `setZIndex`: ❌ No coverage
 - `writeToParcel`: ❌ No coverage
 
@@ -742,11 +770,11 @@ This matrix ensures that every critical feature in the 3D Maps SDK is actively d
 - `getZIndex`: ❌ No coverage
 - `onPolylineClick`: ❌ No coverage
 - `remove`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/SnippetRegistry.kt:61](kotlin-app/src/main/java/com/example/snippets/kotlin/SnippetRegistry.kt#L61) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/SnippetRegistry.kt:64](kotlin-app/src/main/java/com/example/snippets/kotlin/SnippetRegistry.kt#L64) (Tag: `No Tag`)
 - `setAltitudeMode`: ❌ No coverage
 - `setClickListener`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L48-L70) (Tag: `maps_android_3d_polyline_add_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L96-L122) (Tag: `maps_android_3d_polyline_options_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L111-L145) (Tag: `maps_android_3d_polyline_options_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L48-L82) (Tag: `maps_android_3d_polyline_add_kt`)
 - `setCoordinates`: ❌ No coverage
 - `setDrawsOccludedSegments`: ❌ No coverage
 - `setGeodesic`: ❌ No coverage
@@ -770,28 +798,28 @@ This matrix ensures that every critical feature in the 3D Maps SDK is actively d
 - `getStrokeWidth`: ❌ No coverage
 - `getZIndex`: ❌ No coverage
 - `setAltitudeMode`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L48-L70) (Tag: `maps_android_3d_polyline_add_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L96-L122) (Tag: `maps_android_3d_polyline_options_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L111-L145) (Tag: `maps_android_3d_polyline_options_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L48-L82) (Tag: `maps_android_3d_polyline_add_kt`)
 - `setDrawsOccludedSegments`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L96-L122) (Tag: `maps_android_3d_polyline_options_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L111-L145) (Tag: `maps_android_3d_polyline_options_kt`)
 - `setExtruded`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L96-L122) (Tag: `maps_android_3d_polyline_options_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L111-L145) (Tag: `maps_android_3d_polyline_options_kt`)
 - `setGeodesic`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L96-L122) (Tag: `maps_android_3d_polyline_options_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L111-L145) (Tag: `maps_android_3d_polyline_options_kt`)
 - `setId`: ❌ No coverage
 - `setOuterColor`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L96-L122) (Tag: `maps_android_3d_polyline_options_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L111-L145) (Tag: `maps_android_3d_polyline_options_kt`)
 - `setOuterWidth`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L96-L122) (Tag: `maps_android_3d_polyline_options_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L111-L145) (Tag: `maps_android_3d_polyline_options_kt`)
 - `setPath`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L48-L70) (Tag: `maps_android_3d_polyline_add_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L96-L122) (Tag: `maps_android_3d_polyline_options_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L111-L145) (Tag: `maps_android_3d_polyline_options_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L48-L82) (Tag: `maps_android_3d_polyline_add_kt`)
 - `setStrokeColor`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L48-L70) (Tag: `maps_android_3d_polyline_add_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L96-L122) (Tag: `maps_android_3d_polyline_options_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L111-L145) (Tag: `maps_android_3d_polyline_options_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L48-L82) (Tag: `maps_android_3d_polyline_add_kt`)
 - `setStrokeWidth`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L48-L70) (Tag: `maps_android_3d_polyline_add_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L96-L122) (Tag: `maps_android_3d_polyline_options_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L111-L145) (Tag: `maps_android_3d_polyline_options_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PolylineSnippets.kt#L48-L82) (Tag: `maps_android_3d_polyline_add_kt`)
 - `setZIndex`: ❌ No coverage
 - `writeToParcel`: ❌ No coverage
 
@@ -817,11 +845,11 @@ This matrix ensures that every critical feature in the 3D Maps SDK is actively d
 - `isVisible`: ❌ No coverage
 - `positionAnchor`: ❌ No coverage
 - `remove`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/SnippetRegistry.kt:64](kotlin-app/src/main/java/com/example/snippets/kotlin/SnippetRegistry.kt#L64) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/SnippetRegistry.kt:70](kotlin-app/src/main/java/com/example/snippets/kotlin/SnippetRegistry.kt#L70) (Tag: `No Tag`)
 - `removeFn`: ❌ No coverage
 - `show`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L48-L73) (Tag: `maps_android_3d_popover_add_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L95-L118) (Tag: `maps_android_3d_popover_options_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L106-L133) (Tag: `maps_android_3d_popover_options_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L48-L77) (Tag: `maps_android_3d_popover_add_kt`)
 - `toggle`: ❌ No coverage
 
 ### `PopoverOptions`
@@ -833,19 +861,19 @@ This matrix ensures that every critical feature in the 3D Maps SDK is actively d
 - `getPopoverStyle`: ❌ No coverage
 - `getPositionAnchor`: ❌ No coverage
 - `setAltitudeMode`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L48-L73) (Tag: `maps_android_3d_popover_add_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L48-L77) (Tag: `maps_android_3d_popover_add_kt`)
 - `setAnchorOffset`: ❌ No coverage
 - `setAutoCloseEnabled`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L95-L118) (Tag: `maps_android_3d_popover_options_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L106-L133) (Tag: `maps_android_3d_popover_options_kt`)
 - `setAutoPanEnabled`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L95-L118) (Tag: `maps_android_3d_popover_options_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L106-L133) (Tag: `maps_android_3d_popover_options_kt`)
 - `setContent`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L48-L73) (Tag: `maps_android_3d_popover_add_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L95-L118) (Tag: `maps_android_3d_popover_options_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L106-L133) (Tag: `maps_android_3d_popover_options_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L48-L77) (Tag: `maps_android_3d_popover_add_kt`)
 - `setPopoverStyle`: ❌ No coverage
 - `setPositionAnchor`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L48-L73) (Tag: `maps_android_3d_popover_add_kt`)
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L95-L118) (Tag: `maps_android_3d_popover_options_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L106-L133) (Tag: `maps_android_3d_popover_options_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/PopoverSnippets.kt#L48-L77) (Tag: `maps_android_3d_popover_add_kt`)
 
 ### `PopoverShadow`
 - `getColor`: ❌ No coverage
@@ -866,6 +894,26 @@ This matrix ensures that every critical feature in the 3D Maps SDK is actively d
 - `setBorderRadius`: ❌ No coverage
 - `setPadding`: ❌ No coverage
 - `setShadow`: ❌ No coverage
+
+### `UiControlSettings`
+- `isMapModeControlEnabled`:
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/UiControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/UiControlSnippets.kt#L190-L199) (Tag: `maps_android_3d_ui_controls_map_mode_kt`)
+- `setMapModeControlEnabled`:
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/SnippetRegistry.kt:77](kotlin-app/src/main/java/com/example/snippets/kotlin/SnippetRegistry.kt#L77) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/UiControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/UiControlSnippets.kt#L168-L176) (Tag: `maps_android_3d_ui_controls_hide_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/UiControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/UiControlSnippets.kt#L190-L199) (Tag: `maps_android_3d_ui_controls_map_mode_kt`)
+- `setUiControlsPlacement`:
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/SnippetRegistry.kt:73](kotlin-app/src/main/java/com/example/snippets/kotlin/SnippetRegistry.kt#L73) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/SnippetRegistry.kt:74](kotlin-app/src/main/java/com/example/snippets/kotlin/SnippetRegistry.kt#L74) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/SnippetRegistry.kt:75](kotlin-app/src/main/java/com/example/snippets/kotlin/SnippetRegistry.kt#L75) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/SnippetRegistry.kt:76](kotlin-app/src/main/java/com/example/snippets/kotlin/SnippetRegistry.kt#L76) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/UiControlSnippets.kt:153](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/UiControlSnippets.kt#L153) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/UiControlSnippets.kt:157](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/UiControlSnippets.kt#L157) (Tag: `No Tag`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/UiControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/UiControlSnippets.kt#L120-L138) (Tag: `maps_android_3d_ui_controls_orientation_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/UiControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/UiControlSnippets.kt#L168-L176) (Tag: `maps_android_3d_ui_controls_hide_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/UiControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/UiControlSnippets.kt#L190-L199) (Tag: `maps_android_3d_ui_controls_map_mode_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/UiControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/UiControlSnippets.kt#L62-L78) (Tag: `maps_android_3d_ui_controls_placement_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/UiControlSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/UiControlSnippets.kt#L91-L107) (Tag: `maps_android_3d_ui_controls_swap_edges_kt`)
 
 ### `Validators.for`
 - `Anchorable`: ❌ No coverage
@@ -899,11 +947,11 @@ This matrix ensures that every critical feature in the 3D Maps SDK is actively d
 - `getY`: ❌ No coverage
 - `getZ`: ❌ No coverage
 - `setX`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt#L52-L79) (Tag: `maps_android_3d_model_add_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt#L53-L84) (Tag: `maps_android_3d_model_add_kt`)
 - `setY`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt#L52-L79) (Tag: `maps_android_3d_model_add_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt#L53-L84) (Tag: `maps_android_3d_model_add_kt`)
 - `setZ`:
-  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt#L52-L79) (Tag: `maps_android_3d_model_add_kt`)
+  - [kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt](kotlin-app/src/main/java/com/example/snippets/kotlin/snippets/ModelSnippets.kt#L53-L84) (Tag: `maps_android_3d_model_add_kt`)
 - `writeToParcel`: ❌ No coverage
 
 ### Missing Extracted API Coverage (Kotlin Snippets)
@@ -1005,8 +1053,8 @@ The following non-getter/setter APIs currently have `0` occurrences within this 
 ## Java Snippets
 ### `Camera`
 - `getCenter`:
-  - [java-app/src/main/java/com/example/snippets/java/MapActivity.java:55](java-app/src/main/java/com/example/snippets/java/MapActivity.java#L55) (Tag: `No Tag`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/CameraControlSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/CameraControlSnippets.java#L128-L147) (Tag: `maps_android_3d_camera_events_java`)
+  - [java-app/src/main/java/com/example/snippets/java/MapActivity.java:64](java-app/src/main/java/com/example/snippets/java/MapActivity.java#L64) (Tag: `No Tag`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/CameraControlSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/CameraControlSnippets.java#L116-L145) (Tag: `maps_android_3d_camera_events_java`)
 - `setCenter`: ❌ No coverage
 - `setHeading`: ❌ No coverage
 - `setRange`: ❌ No coverage
@@ -1027,10 +1075,10 @@ The following non-getter/setter APIs currently have `0` occurrences within this 
 ### `FlyAroundOptions`
 - `getCenter`: ❌ No coverage
 - `getDurationInMillis`: ❌ No coverage
-- `getRounds`: ❌ No coverage
+- `getRepeatCount`: ❌ No coverage
 - `setCenter`: ❌ No coverage
 - `setDurationInMillis`: ❌ No coverage
-- `setRounds`: ❌ No coverage
+- `setRepeatCount`: ❌ No coverage
 - `writeToParcel`: ❌ No coverage
 
 ### `FlyToOptions`
@@ -1043,105 +1091,128 @@ The following non-getter/setter APIs currently have `0` occurrences within this 
 ### `Glyph`
 - `equals`: ❌ No coverage
 - `fromCircle`:
-  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L263-L285) (Tag: `maps_android_3d_marker_glyph_circle_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L240-L261) (Tag: `maps_android_3d_marker_glyph_circle_java`)
 - `fromColor`:
-  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L159-L189) (Tag: `maps_android_3d_marker_custom_icon_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L201-L220) (Tag: `maps_android_3d_marker_glyph_color_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L147-L179) (Tag: `maps_android_3d_marker_custom_icon_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L188-L206) (Tag: `maps_android_3d_marker_glyph_color_java`)
 - `fromText`:
-  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L232-L251) (Tag: `maps_android_3d_marker_glyph_text_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L213-L231) (Tag: `maps_android_3d_marker_glyph_text_java`)
 - `getColor`: ❌ No coverage
 - `getImage`: ❌ No coverage
 - `getText`: ❌ No coverage
 - `hashCode`: ❌ No coverage
 - `setColor`:
-  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L263-L285) (Tag: `maps_android_3d_marker_glyph_circle_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L240-L261) (Tag: `maps_android_3d_marker_glyph_circle_java`)
 - `setImage`:
-  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L159-L189) (Tag: `maps_android_3d_marker_custom_icon_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L147-L179) (Tag: `maps_android_3d_marker_custom_icon_java`)
 - `setText`: ❌ No coverage
 - `writeToParcel`: ❌ No coverage
 
 ### `GoogleMap3D`
 - `addMarker`:
   - [java-app/src/main/java/com/example/snippets/java/TrackedMap3D.java:54](java-app/src/main/java/com/example/snippets/java/TrackedMap3D.java#L54) (Tag: `No Tag`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L125-L147) (Tag: `maps_android_3d_marker_click_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L159-L189) (Tag: `maps_android_3d_marker_custom_icon_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L201-L220) (Tag: `maps_android_3d_marker_glyph_color_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L232-L251) (Tag: `maps_android_3d_marker_glyph_text_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L263-L285) (Tag: `maps_android_3d_marker_glyph_circle_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L64-L81) (Tag: `maps_android_3d_marker_add_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L93-L113) (Tag: `maps_android_3d_marker_options_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/PopoverSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PopoverSnippets.java#L58-L82) (Tag: `maps_android_3d_popover_add_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/PopoverSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PopoverSnippets.java#L94-L118) (Tag: `maps_android_3d_popover_options_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L114-L137) (Tag: `maps_android_3d_marker_click_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L147-L179) (Tag: `maps_android_3d_marker_custom_icon_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L188-L206) (Tag: `maps_android_3d_marker_glyph_color_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L213-L231) (Tag: `maps_android_3d_marker_glyph_text_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L240-L261) (Tag: `maps_android_3d_marker_glyph_circle_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L56-L74) (Tag: `maps_android_3d_marker_add_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L84-L105) (Tag: `maps_android_3d_marker_options_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/PopoverSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PopoverSnippets.java#L54-L77) (Tag: `maps_android_3d_popover_add_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/PopoverSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PopoverSnippets.java#L87-L111) (Tag: `maps_android_3d_popover_options_java`)
 - `addModel`:
   - [java-app/src/main/java/com/example/snippets/java/TrackedMap3D.java:72](java-app/src/main/java/com/example/snippets/java/TrackedMap3D.java#L72) (Tag: `No Tag`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/ModelSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/ModelSnippets.java#L60-L78) (Tag: `maps_android_3d_model_add_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/ModelSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/ModelSnippets.java#L57-L76) (Tag: `maps_android_3d_model_add_java`)
 - `addPolygon`:
   - [java-app/src/main/java/com/example/snippets/java/TrackedMap3D.java:66](java-app/src/main/java/com/example/snippets/java/TrackedMap3D.java#L66) (Tag: `No Tag`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java#L100-L124) (Tag: `maps_android_3d_polygon_extruded_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java#L140-L174) (Tag: `maps_android_3d_polygon_hole_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java#L60-L84) (Tag: `maps_android_3d_polygon_add_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java#L137-L172) (Tag: `maps_android_3d_polygon_hole_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java#L56-L81) (Tag: `maps_android_3d_polygon_add_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java#L97-L122) (Tag: `maps_android_3d_polygon_extruded_java`)
 - `addPolyline`:
   - [java-app/src/main/java/com/example/snippets/java/TrackedMap3D.java:60](java-app/src/main/java/com/example/snippets/java/TrackedMap3D.java#L60) (Tag: `No Tag`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java#L59-L80) (Tag: `maps_android_3d_polyline_add_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java#L96-L121) (Tag: `maps_android_3d_polyline_options_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java#L55-L77) (Tag: `maps_android_3d_polyline_add_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java#L92-L118) (Tag: `maps_android_3d_polyline_options_java`)
 - `addPopover`:
   - [java-app/src/main/java/com/example/snippets/java/TrackedMap3D.java:78](java-app/src/main/java/com/example/snippets/java/TrackedMap3D.java#L78) (Tag: `No Tag`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/PopoverSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PopoverSnippets.java#L58-L82) (Tag: `maps_android_3d_popover_add_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/PopoverSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PopoverSnippets.java#L94-L118) (Tag: `maps_android_3d_popover_options_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/PopoverSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PopoverSnippets.java#L54-L77) (Tag: `maps_android_3d_popover_add_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/PopoverSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PopoverSnippets.java#L87-L111) (Tag: `maps_android_3d_popover_options_java`)
 - `flyCameraAround`:
-  - [java-app/src/main/java/com/example/snippets/java/TrackedMap3D.java:86](java-app/src/main/java/com/example/snippets/java/TrackedMap3D.java#L86) (Tag: `No Tag`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/CameraControlSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/CameraControlSnippets.java#L106-L115) (Tag: `maps_android_3d_camera_stop_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/CameraControlSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/CameraControlSnippets.java#L75-L94) (Tag: `maps_android_3d_camera_fly_around_java`)
+  - [java-app/src/main/java/com/example/snippets/java/TrackedMap3D.java:96](java-app/src/main/java/com/example/snippets/java/TrackedMap3D.java#L96) (Tag: `No Tag`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/CameraControlSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/CameraControlSnippets.java#L69-L88) (Tag: `maps_android_3d_camera_fly_around_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/CameraControlSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/CameraControlSnippets.java#L97-L106) (Tag: `maps_android_3d_camera_stop_java`)
 - `flyCameraTo`:
-  - [java-app/src/main/java/com/example/snippets/java/TrackedMap3D.java:91](java-app/src/main/java/com/example/snippets/java/TrackedMap3D.java#L91) (Tag: `No Tag`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/CameraControlSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/CameraControlSnippets.java#L45-L64) (Tag: `maps_android_3d_camera_fly_to_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L125-L147) (Tag: `maps_android_3d_marker_click_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L159-L189) (Tag: `maps_android_3d_marker_custom_icon_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L201-L220) (Tag: `maps_android_3d_marker_glyph_color_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L232-L251) (Tag: `maps_android_3d_marker_glyph_text_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L263-L285) (Tag: `maps_android_3d_marker_glyph_circle_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L64-L81) (Tag: `maps_android_3d_marker_add_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L93-L113) (Tag: `maps_android_3d_marker_options_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/ModelSnippets.java:83](java-app/src/main/java/com/example/snippets/java/snippets/ModelSnippets.java#L83) (Tag: `No Tag`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/PlaceSnippets.java:74](java-app/src/main/java/com/example/snippets/java/snippets/PlaceSnippets.java#L74) (Tag: `No Tag`)
+  - [java-app/src/main/java/com/example/snippets/java/TrackedMap3D.java:109](java-app/src/main/java/com/example/snippets/java/TrackedMap3D.java#L109) (Tag: `No Tag`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/CameraControlSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/CameraControlSnippets.java#L43-L60) (Tag: `maps_android_3d_camera_fly_to_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L114-L137) (Tag: `maps_android_3d_marker_click_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L147-L179) (Tag: `maps_android_3d_marker_custom_icon_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L188-L206) (Tag: `maps_android_3d_marker_glyph_color_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L213-L231) (Tag: `maps_android_3d_marker_glyph_text_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L240-L261) (Tag: `maps_android_3d_marker_glyph_circle_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L56-L74) (Tag: `maps_android_3d_marker_add_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L84-L105) (Tag: `maps_android_3d_marker_options_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/ModelSnippets.java:81](java-app/src/main/java/com/example/snippets/java/snippets/ModelSnippets.java#L81) (Tag: `No Tag`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/PlaceSnippets.java:80](java-app/src/main/java/com/example/snippets/java/snippets/PlaceSnippets.java#L80) (Tag: `No Tag`)
   - [java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java:128](java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java#L128) (Tag: `No Tag`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java:178](java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java#L178) (Tag: `No Tag`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java:88](java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java#L88) (Tag: `No Tag`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java:125](java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java#L125) (Tag: `No Tag`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java:84](java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java#L84) (Tag: `No Tag`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/PopoverSnippets.java:123](java-app/src/main/java/com/example/snippets/java/snippets/PopoverSnippets.java#L123) (Tag: `No Tag`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java:182](java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java#L182) (Tag: `No Tag`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java:87](java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java#L87) (Tag: `No Tag`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java:123](java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java#L123) (Tag: `No Tag`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java:82](java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java#L82) (Tag: `No Tag`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/PopoverSnippets.java:116](java-app/src/main/java/com/example/snippets/java/snippets/PopoverSnippets.java#L116) (Tag: `No Tag`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/UiControlSnippets.java:213](java-app/src/main/java/com/example/snippets/java/snippets/UiControlSnippets.java#L213) (Tag: `No Tag`)
 - `getCamera`:
-  - [java-app/src/main/java/com/example/snippets/java/MapActivity.java:53](java-app/src/main/java/com/example/snippets/java/MapActivity.java#L53) (Tag: `No Tag`)
-  - [java-app/src/main/java/com/example/snippets/java/TrackedMap3D.java:89](java-app/src/main/java/com/example/snippets/java/TrackedMap3D.java#L89) (Tag: `No Tag`)
+  - [java-app/src/main/java/com/example/snippets/java/MapActivity.java:62](java-app/src/main/java/com/example/snippets/java/MapActivity.java#L62) (Tag: `No Tag`)
+  - [java-app/src/main/java/com/example/snippets/java/TrackedMap3D.java:101](java-app/src/main/java/com/example/snippets/java/TrackedMap3D.java#L101) (Tag: `No Tag`)
 - `getCameraRestriction`:
-  - [java-app/src/main/java/com/example/snippets/java/TrackedMap3D.java:95](java-app/src/main/java/com/example/snippets/java/TrackedMap3D.java#L95) (Tag: `No Tag`)
-- `getMapMode`: ❌ No coverage
+  - [java-app/src/main/java/com/example/snippets/java/TrackedMap3D.java:125](java-app/src/main/java/com/example/snippets/java/TrackedMap3D.java#L125) (Tag: `No Tag`)
+- `getMapColorScheme`:
+  - [java-app/src/main/java/com/example/snippets/java/TrackedMap3D.java:141](java-app/src/main/java/com/example/snippets/java/TrackedMap3D.java#L141) (Tag: `No Tag`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MapInitSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MapInitSnippets.java#L121-L150) (Tag: `maps_android_3d_init_color_scheme_java`)
+- `getMapMode`:
+  - [java-app/src/main/java/com/example/snippets/java/TrackedMap3D.java:133](java-app/src/main/java/com/example/snippets/java/TrackedMap3D.java#L133) (Tag: `No Tag`)
+- `getUiControlSettings`:
+  - [java-app/src/main/java/com/example/snippets/java/TrackedMap3D.java:149](java-app/src/main/java/com/example/snippets/java/TrackedMap3D.java#L149) (Tag: `No Tag`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/UiControlSnippets.java:155](java-app/src/main/java/com/example/snippets/java/snippets/UiControlSnippets.java#L155) (Tag: `No Tag`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/UiControlSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/UiControlSnippets.java#L124-L143) (Tag: `maps_android_3d_ui_controls_orientation_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/UiControlSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/UiControlSnippets.java#L173-L186) (Tag: `maps_android_3d_ui_controls_hide_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/UiControlSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/UiControlSnippets.java#L199-L207) (Tag: `maps_android_3d_ui_controls_map_mode_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/UiControlSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/UiControlSnippets.java#L65-L82) (Tag: `maps_android_3d_ui_controls_placement_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/UiControlSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/UiControlSnippets.java#L96-L113) (Tag: `maps_android_3d_ui_controls_swap_edges_java`)
 - `setCamera`:
-  - [java-app/src/main/java/com/example/snippets/java/TrackedMap3D.java:83](java-app/src/main/java/com/example/snippets/java/TrackedMap3D.java#L83) (Tag: `No Tag`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/CameraControlSnippets.java:182](java-app/src/main/java/com/example/snippets/java/snippets/CameraControlSnippets.java#L182) (Tag: `No Tag`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/CameraControlSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/CameraControlSnippets.java#L75-L94) (Tag: `maps_android_3d_camera_fly_around_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/MapInitSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MapInitSnippets.java#L45-L64) (Tag: `maps_android_3d_init_basic_java`)
+  - [java-app/src/main/java/com/example/snippets/java/TrackedMap3D.java:84](java-app/src/main/java/com/example/snippets/java/TrackedMap3D.java#L84) (Tag: `No Tag`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/CameraControlSnippets.java:176](java-app/src/main/java/com/example/snippets/java/snippets/CameraControlSnippets.java#L176) (Tag: `No Tag`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/CameraControlSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/CameraControlSnippets.java#L69-L88) (Tag: `maps_android_3d_camera_fly_around_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MapInitSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MapInitSnippets.java#L48-L71) (Tag: `maps_android_3d_init_basic_java`)
 - `setCameraAnimationEndListener`: ❌ No coverage
 - `setCameraChangedListener`:
-  - [java-app/src/main/java/com/example/snippets/java/TrackedMap3D.java:84](java-app/src/main/java/com/example/snippets/java/TrackedMap3D.java#L84) (Tag: `No Tag`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/CameraControlSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/CameraControlSnippets.java#L128-L147) (Tag: `maps_android_3d_camera_events_java`)
+  - [java-app/src/main/java/com/example/snippets/java/TrackedMap3D.java:88](java-app/src/main/java/com/example/snippets/java/TrackedMap3D.java#L88) (Tag: `No Tag`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/CameraControlSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/CameraControlSnippets.java#L116-L145) (Tag: `maps_android_3d_camera_events_java`)
 - `setCameraRestriction`:
-  - [java-app/src/main/java/com/example/snippets/java/TrackedMap3D.java:94](java-app/src/main/java/com/example/snippets/java/TrackedMap3D.java#L94) (Tag: `No Tag`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/CameraControlSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/CameraControlSnippets.java#L184-L194) (Tag: `maps_android_3d_camera_restriction_java`)
+  - [java-app/src/main/java/com/example/snippets/java/TrackedMap3D.java:121](java-app/src/main/java/com/example/snippets/java/TrackedMap3D.java#L121) (Tag: `No Tag`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/CameraControlSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/CameraControlSnippets.java#L178-L185) (Tag: `maps_android_3d_camera_restriction_java`)
+- `setLocale`:
+  - [java-app/src/main/java/com/example/snippets/java/TrackedMap3D.java:129](java-app/src/main/java/com/example/snippets/java/TrackedMap3D.java#L129) (Tag: `No Tag`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MapLocalizationSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MapLocalizationSnippets.java#L43-L48) (Tag: `maps_android_3d_localization_chinese_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MapLocalizationSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MapLocalizationSnippets.java#L57-L62) (Tag: `maps_android_3d_localization_french_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MapLocalizationSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MapLocalizationSnippets.java#L71-L76) (Tag: `maps_android_3d_localization_japanese_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MapLocalizationSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MapLocalizationSnippets.java#L85-L91) (Tag: `maps_android_3d_localization_default_java`)
 - `setMap3DClickListener`:
-  - [java-app/src/main/java/com/example/snippets/java/TrackedMap3D.java:85](java-app/src/main/java/com/example/snippets/java/TrackedMap3D.java#L85) (Tag: `No Tag`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/PlaceSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PlaceSnippets.java#L56-L68) (Tag: `maps_android_3d_place_click_java`)
-- `setMapMode`: ❌ No coverage
-- `setOnMapReadyListener`:
   - [java-app/src/main/java/com/example/snippets/java/TrackedMap3D.java:92](java-app/src/main/java/com/example/snippets/java/TrackedMap3D.java#L92) (Tag: `No Tag`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/MapInitSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MapInitSnippets.java#L73-L97) (Tag: `maps_android_3d_init_listeners_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/PlaceSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PlaceSnippets.java#L53-L74) (Tag: `maps_android_3d_place_click_java`)
+- `setMapColorScheme`:
+  - [java-app/src/main/java/com/example/snippets/java/TrackedMap3D.java:145](java-app/src/main/java/com/example/snippets/java/TrackedMap3D.java#L145) (Tag: `No Tag`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MapInitSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MapInitSnippets.java#L121-L150) (Tag: `maps_android_3d_init_color_scheme_java`)
+- `setMapMode`:
+  - [java-app/src/main/java/com/example/snippets/java/TrackedMap3D.java:137](java-app/src/main/java/com/example/snippets/java/TrackedMap3D.java#L137) (Tag: `No Tag`)
+- `setOnMapReadyListener`:
+  - [java-app/src/main/java/com/example/snippets/java/TrackedMap3D.java:113](java-app/src/main/java/com/example/snippets/java/TrackedMap3D.java#L113) (Tag: `No Tag`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MapInitSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MapInitSnippets.java#L80-L111) (Tag: `maps_android_3d_init_listeners_java`)
 - `setOnMapSteadyListener`:
-  - [java-app/src/main/java/com/example/snippets/java/TrackedMap3D.java:93](java-app/src/main/java/com/example/snippets/java/TrackedMap3D.java#L93) (Tag: `No Tag`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/CameraControlSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/CameraControlSnippets.java#L159-L163) (Tag: `maps_android_3d_camera_steady_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/CameraControlSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/CameraControlSnippets.java#L75-L94) (Tag: `maps_android_3d_camera_fly_around_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/MapInitSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MapInitSnippets.java#L73-L97) (Tag: `maps_android_3d_init_listeners_java`)
+  - [java-app/src/main/java/com/example/snippets/java/TrackedMap3D.java:117](java-app/src/main/java/com/example/snippets/java/TrackedMap3D.java#L117) (Tag: `No Tag`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/CameraControlSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/CameraControlSnippets.java#L155-L159) (Tag: `maps_android_3d_camera_steady_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/CameraControlSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/CameraControlSnippets.java#L69-L88) (Tag: `maps_android_3d_camera_fly_around_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MapInitSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MapInitSnippets.java#L80-L111) (Tag: `maps_android_3d_init_listeners_java`)
 - `stopCameraAnimation`:
-  - [java-app/src/main/java/com/example/snippets/java/TrackedMap3D.java:90](java-app/src/main/java/com/example/snippets/java/TrackedMap3D.java#L90) (Tag: `No Tag`)
+  - [java-app/src/main/java/com/example/snippets/java/TrackedMap3D.java:105](java-app/src/main/java/com/example/snippets/java/TrackedMap3D.java#L105) (Tag: `No Tag`)
 
 ### `Hole`
 - `getVertices`: ❌ No coverage
@@ -1157,25 +1228,25 @@ The following non-getter/setter APIs currently have `0` occurrences within this 
 
 ### `LatLngAltitude`
 - `getAltitude`:
-  - [java-app/src/main/java/com/example/snippets/java/MapActivity.java:64](java-app/src/main/java/com/example/snippets/java/MapActivity.java#L64) (Tag: `No Tag`)
+  - [java-app/src/main/java/com/example/snippets/java/MapActivity.java:77](java-app/src/main/java/com/example/snippets/java/MapActivity.java#L77) (Tag: `No Tag`)
 - `getLatitude`:
-  - [java-app/src/main/java/com/example/snippets/java/MapActivity.java:64](java-app/src/main/java/com/example/snippets/java/MapActivity.java#L64) (Tag: `No Tag`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L125-L147) (Tag: `maps_android_3d_marker_click_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L159-L189) (Tag: `maps_android_3d_marker_custom_icon_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L201-L220) (Tag: `maps_android_3d_marker_glyph_color_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L232-L251) (Tag: `maps_android_3d_marker_glyph_text_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L263-L285) (Tag: `maps_android_3d_marker_glyph_circle_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L64-L81) (Tag: `maps_android_3d_marker_add_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L93-L113) (Tag: `maps_android_3d_marker_options_java`)
+  - [java-app/src/main/java/com/example/snippets/java/MapActivity.java:75](java-app/src/main/java/com/example/snippets/java/MapActivity.java#L75) (Tag: `No Tag`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L114-L137) (Tag: `maps_android_3d_marker_click_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L147-L179) (Tag: `maps_android_3d_marker_custom_icon_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L188-L206) (Tag: `maps_android_3d_marker_glyph_color_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L213-L231) (Tag: `maps_android_3d_marker_glyph_text_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L240-L261) (Tag: `maps_android_3d_marker_glyph_circle_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L56-L74) (Tag: `maps_android_3d_marker_add_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L84-L105) (Tag: `maps_android_3d_marker_options_java`)
 - `getLongitude`:
-  - [java-app/src/main/java/com/example/snippets/java/MapActivity.java:64](java-app/src/main/java/com/example/snippets/java/MapActivity.java#L64) (Tag: `No Tag`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L125-L147) (Tag: `maps_android_3d_marker_click_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L159-L189) (Tag: `maps_android_3d_marker_custom_icon_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L201-L220) (Tag: `maps_android_3d_marker_glyph_color_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L232-L251) (Tag: `maps_android_3d_marker_glyph_text_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L263-L285) (Tag: `maps_android_3d_marker_glyph_circle_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L64-L81) (Tag: `maps_android_3d_marker_add_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L93-L113) (Tag: `maps_android_3d_marker_options_java`)
+  - [java-app/src/main/java/com/example/snippets/java/MapActivity.java:76](java-app/src/main/java/com/example/snippets/java/MapActivity.java#L76) (Tag: `No Tag`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L114-L137) (Tag: `maps_android_3d_marker_click_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L147-L179) (Tag: `maps_android_3d_marker_custom_icon_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L188-L206) (Tag: `maps_android_3d_marker_glyph_color_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L213-L231) (Tag: `maps_android_3d_marker_glyph_text_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L240-L261) (Tag: `maps_android_3d_marker_glyph_circle_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L56-L74) (Tag: `maps_android_3d_marker_add_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L84-L105) (Tag: `maps_android_3d_marker_options_java`)
 - `getPosition`: ❌ No coverage
 - `setAltitude`: ❌ No coverage
 - `setLatitude`: ❌ No coverage
@@ -1236,8 +1307,8 @@ The following non-getter/setter APIs currently have `0` occurrences within this 
 
 ### `Map3DView`
 - `getMap3DViewAsync`:
-  - [java-app/src/main/java/com/example/snippets/java/MapActivity.java:115](java-app/src/main/java/com/example/snippets/java/MapActivity.java#L115) (Tag: `No Tag`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/MapInitSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MapInitSnippets.java#L45-L64) (Tag: `maps_android_3d_init_basic_java`)
+  - [java-app/src/main/java/com/example/snippets/java/MapActivity.java:133](java-app/src/main/java/com/example/snippets/java/MapActivity.java#L133) (Tag: `No Tag`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MapInitSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MapInitSnippets.java#L48-L71) (Tag: `maps_android_3d_init_basic_java`)
 - `getOverlayView`: ❌ No coverage
 - `getParams`: ❌ No coverage
 - `overlayView`: ❌ No coverage
@@ -1257,10 +1328,10 @@ The following non-getter/setter APIs currently have `0` occurrences within this 
 - `isExtruded`: ❌ No coverage
 - `onMarkerClick`: ❌ No coverage
 - `remove`:
-  - [java-app/src/main/java/com/example/snippets/java/SnippetRegistry.java:38](java-app/src/main/java/com/example/snippets/java/SnippetRegistry.java#L38) (Tag: `No Tag`)
+  - [java-app/src/main/java/com/example/snippets/java/SnippetRegistry.java:55](java-app/src/main/java/com/example/snippets/java/SnippetRegistry.java#L55) (Tag: `No Tag`)
 - `setAltitudeMode`: ❌ No coverage
 - `setClickListener`:
-  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L125-L147) (Tag: `maps_android_3d_marker_click_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L114-L137) (Tag: `maps_android_3d_marker_click_java`)
 - `setCollisionBehavior`: ❌ No coverage
 - `setDrawsWhenOccluded`: ❌ No coverage
 - `setExtruded`: ❌ No coverage
@@ -1276,43 +1347,43 @@ The following non-getter/setter APIs currently have `0` occurrences within this 
 - `getId`: ❌ No coverage
 - `getLabel`: ❌ No coverage
 - `getPosition`:
-  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L125-L147) (Tag: `maps_android_3d_marker_click_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L159-L189) (Tag: `maps_android_3d_marker_custom_icon_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L201-L220) (Tag: `maps_android_3d_marker_glyph_color_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L232-L251) (Tag: `maps_android_3d_marker_glyph_text_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L263-L285) (Tag: `maps_android_3d_marker_glyph_circle_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L64-L81) (Tag: `maps_android_3d_marker_add_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L93-L113) (Tag: `maps_android_3d_marker_options_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L114-L137) (Tag: `maps_android_3d_marker_click_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L147-L179) (Tag: `maps_android_3d_marker_custom_icon_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L188-L206) (Tag: `maps_android_3d_marker_glyph_color_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L213-L231) (Tag: `maps_android_3d_marker_glyph_text_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L240-L261) (Tag: `maps_android_3d_marker_glyph_circle_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L56-L74) (Tag: `maps_android_3d_marker_add_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L84-L105) (Tag: `maps_android_3d_marker_options_java`)
 - `getZIndex`: ❌ No coverage
 - `isDrawnWhenOccluded`: ❌ No coverage
 - `isExtruded`: ❌ No coverage
 - `isSizePreserved`: ❌ No coverage
 - `setAltitudeMode`:
-  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L93-L113) (Tag: `maps_android_3d_marker_options_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L84-L105) (Tag: `maps_android_3d_marker_options_java`)
 - `setCollisionBehavior`:
-  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L93-L113) (Tag: `maps_android_3d_marker_options_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L84-L105) (Tag: `maps_android_3d_marker_options_java`)
 - `setDrawnWhenOccluded`:
-  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L93-L113) (Tag: `maps_android_3d_marker_options_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L84-L105) (Tag: `maps_android_3d_marker_options_java`)
 - `setExtruded`:
-  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L93-L113) (Tag: `maps_android_3d_marker_options_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L84-L105) (Tag: `maps_android_3d_marker_options_java`)
 - `setId`: ❌ No coverage
 - `setLabel`:
-  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L159-L189) (Tag: `maps_android_3d_marker_custom_icon_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L201-L220) (Tag: `maps_android_3d_marker_glyph_color_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L232-L251) (Tag: `maps_android_3d_marker_glyph_text_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L263-L285) (Tag: `maps_android_3d_marker_glyph_circle_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L64-L81) (Tag: `maps_android_3d_marker_add_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L93-L113) (Tag: `maps_android_3d_marker_options_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/PopoverSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PopoverSnippets.java#L94-L118) (Tag: `maps_android_3d_popover_options_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L147-L179) (Tag: `maps_android_3d_marker_custom_icon_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L188-L206) (Tag: `maps_android_3d_marker_glyph_color_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L213-L231) (Tag: `maps_android_3d_marker_glyph_text_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L240-L261) (Tag: `maps_android_3d_marker_glyph_circle_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L56-L74) (Tag: `maps_android_3d_marker_add_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L84-L105) (Tag: `maps_android_3d_marker_options_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/PopoverSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PopoverSnippets.java#L87-L111) (Tag: `maps_android_3d_popover_options_java`)
 - `setPosition`:
-  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L125-L147) (Tag: `maps_android_3d_marker_click_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L159-L189) (Tag: `maps_android_3d_marker_custom_icon_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L201-L220) (Tag: `maps_android_3d_marker_glyph_color_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L232-L251) (Tag: `maps_android_3d_marker_glyph_text_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L263-L285) (Tag: `maps_android_3d_marker_glyph_circle_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L64-L81) (Tag: `maps_android_3d_marker_add_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L93-L113) (Tag: `maps_android_3d_marker_options_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/PopoverSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PopoverSnippets.java#L94-L118) (Tag: `maps_android_3d_popover_options_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L114-L137) (Tag: `maps_android_3d_marker_click_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L147-L179) (Tag: `maps_android_3d_marker_custom_icon_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L188-L206) (Tag: `maps_android_3d_marker_glyph_color_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L213-L231) (Tag: `maps_android_3d_marker_glyph_text_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L240-L261) (Tag: `maps_android_3d_marker_glyph_circle_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L56-L74) (Tag: `maps_android_3d_marker_add_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L84-L105) (Tag: `maps_android_3d_marker_options_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/PopoverSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PopoverSnippets.java#L87-L111) (Tag: `maps_android_3d_popover_options_java`)
 - `setSizePreserved`: ❌ No coverage
 - `setZIndex`: ❌ No coverage
 
@@ -1337,10 +1408,10 @@ The following non-getter/setter APIs currently have `0` occurrences within this 
 - `getUrl`: ❌ No coverage
 - `onModelClick`: ❌ No coverage
 - `remove`:
-  - [java-app/src/main/java/com/example/snippets/java/SnippetRegistry.java:41](java-app/src/main/java/com/example/snippets/java/SnippetRegistry.java#L41) (Tag: `No Tag`)
+  - [java-app/src/main/java/com/example/snippets/java/SnippetRegistry.java:58](java-app/src/main/java/com/example/snippets/java/SnippetRegistry.java#L58) (Tag: `No Tag`)
 - `setAltitudeMode`: ❌ No coverage
 - `setClickListener`:
-  - [java-app/src/main/java/com/example/snippets/java/snippets/ModelSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/ModelSnippets.java#L60-L78) (Tag: `maps_android_3d_model_add_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/ModelSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/ModelSnippets.java#L57-L76) (Tag: `maps_android_3d_model_add_java`)
 - `setOrientation`: ❌ No coverage
 - `setPosition`: ❌ No coverage
 - `setScale`: ❌ No coverage
@@ -1354,16 +1425,16 @@ The following non-getter/setter APIs currently have `0` occurrences within this 
 - `getScale`: ❌ No coverage
 - `getUrl`: ❌ No coverage
 - `setAltitudeMode`:
-  - [java-app/src/main/java/com/example/snippets/java/snippets/ModelSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/ModelSnippets.java#L60-L78) (Tag: `maps_android_3d_model_add_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/ModelSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/ModelSnippets.java#L57-L76) (Tag: `maps_android_3d_model_add_java`)
 - `setId`: ❌ No coverage
 - `setOrientation`:
-  - [java-app/src/main/java/com/example/snippets/java/snippets/ModelSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/ModelSnippets.java#L60-L78) (Tag: `maps_android_3d_model_add_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/ModelSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/ModelSnippets.java#L57-L76) (Tag: `maps_android_3d_model_add_java`)
 - `setPosition`:
-  - [java-app/src/main/java/com/example/snippets/java/snippets/ModelSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/ModelSnippets.java#L60-L78) (Tag: `maps_android_3d_model_add_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/ModelSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/ModelSnippets.java#L57-L76) (Tag: `maps_android_3d_model_add_java`)
 - `setScale`:
-  - [java-app/src/main/java/com/example/snippets/java/snippets/ModelSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/ModelSnippets.java#L60-L78) (Tag: `maps_android_3d_model_add_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/ModelSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/ModelSnippets.java#L57-L76) (Tag: `maps_android_3d_model_add_java`)
 - `setUrl`:
-  - [java-app/src/main/java/com/example/snippets/java/snippets/ModelSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/ModelSnippets.java#L60-L78) (Tag: `maps_android_3d_model_add_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/ModelSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/ModelSnippets.java#L57-L76) (Tag: `maps_android_3d_model_add_java`)
 - `writeToParcel`: ❌ No coverage
 
 ### `Orientation`
@@ -1377,10 +1448,10 @@ The following non-getter/setter APIs currently have `0` occurrences within this 
 
 ### `PinConfiguration`
 - `builder`:
-  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L159-L189) (Tag: `maps_android_3d_marker_custom_icon_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L201-L220) (Tag: `maps_android_3d_marker_glyph_color_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L232-L251) (Tag: `maps_android_3d_marker_glyph_text_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L263-L285) (Tag: `maps_android_3d_marker_glyph_circle_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L147-L179) (Tag: `maps_android_3d_marker_custom_icon_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L188-L206) (Tag: `maps_android_3d_marker_glyph_color_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L213-L231) (Tag: `maps_android_3d_marker_glyph_text_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L240-L261) (Tag: `maps_android_3d_marker_glyph_circle_java`)
 - `equals`: ❌ No coverage
 - `getBackgroundColor`: ❌ No coverage
 - `getBorderColor`: ❌ No coverage
@@ -1395,21 +1466,21 @@ The following non-getter/setter APIs currently have `0` occurrences within this 
 
 ### `PinConfiguration.Builder`
 - `build`:
-  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L159-L189) (Tag: `maps_android_3d_marker_custom_icon_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L201-L220) (Tag: `maps_android_3d_marker_glyph_color_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L232-L251) (Tag: `maps_android_3d_marker_glyph_text_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L263-L285) (Tag: `maps_android_3d_marker_glyph_circle_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L147-L179) (Tag: `maps_android_3d_marker_custom_icon_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L188-L206) (Tag: `maps_android_3d_marker_glyph_color_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L213-L231) (Tag: `maps_android_3d_marker_glyph_text_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L240-L261) (Tag: `maps_android_3d_marker_glyph_circle_java`)
 - `setBackgroundColor`:
-  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L159-L189) (Tag: `maps_android_3d_marker_custom_icon_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L147-L179) (Tag: `maps_android_3d_marker_custom_icon_java`)
 - `setBorderColor`:
-  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L159-L189) (Tag: `maps_android_3d_marker_custom_icon_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L147-L179) (Tag: `maps_android_3d_marker_custom_icon_java`)
 - `setGlyph`:
-  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L159-L189) (Tag: `maps_android_3d_marker_custom_icon_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L201-L220) (Tag: `maps_android_3d_marker_glyph_color_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L232-L251) (Tag: `maps_android_3d_marker_glyph_text_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L263-L285) (Tag: `maps_android_3d_marker_glyph_circle_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L147-L179) (Tag: `maps_android_3d_marker_custom_icon_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L188-L206) (Tag: `maps_android_3d_marker_glyph_color_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L213-L231) (Tag: `maps_android_3d_marker_glyph_text_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L240-L261) (Tag: `maps_android_3d_marker_glyph_circle_java`)
 - `setScale`:
-  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L159-L189) (Tag: `maps_android_3d_marker_custom_icon_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/MarkerSnippets.java#L147-L179) (Tag: `maps_android_3d_marker_custom_icon_java`)
 
 ### `Polygon`
 - `getAltitudeMode`: ❌ No coverage
@@ -1427,12 +1498,12 @@ The following non-getter/setter APIs currently have `0` occurrences within this 
 - `getZIndex`: ❌ No coverage
 - `onPolygonClick`: ❌ No coverage
 - `remove`:
-  - [java-app/src/main/java/com/example/snippets/java/SnippetRegistry.java:40](java-app/src/main/java/com/example/snippets/java/SnippetRegistry.java#L40) (Tag: `No Tag`)
+  - [java-app/src/main/java/com/example/snippets/java/SnippetRegistry.java:57](java-app/src/main/java/com/example/snippets/java/SnippetRegistry.java#L57) (Tag: `No Tag`)
 - `setAltitudeMode`: ❌ No coverage
 - `setClickListener`:
-  - [java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java#L100-L124) (Tag: `maps_android_3d_polygon_extruded_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java#L140-L174) (Tag: `maps_android_3d_polygon_hole_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java#L60-L84) (Tag: `maps_android_3d_polygon_add_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java#L137-L172) (Tag: `maps_android_3d_polygon_hole_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java#L56-L81) (Tag: `maps_android_3d_polygon_add_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java#L97-L122) (Tag: `maps_android_3d_polygon_extruded_java`)
 - `setDrawsOccludedSegments`: ❌ No coverage
 - `setExtruded`: ❌ No coverage
 - `setFillColor`: ❌ No coverage
@@ -1458,29 +1529,29 @@ The following non-getter/setter APIs currently have `0` occurrences within this 
 - `getStrokeWidth`: ❌ No coverage
 - `getZIndex`: ❌ No coverage
 - `setAltitudeMode`:
-  - [java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java#L100-L124) (Tag: `maps_android_3d_polygon_extruded_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java#L140-L174) (Tag: `maps_android_3d_polygon_hole_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java#L60-L84) (Tag: `maps_android_3d_polygon_add_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java#L137-L172) (Tag: `maps_android_3d_polygon_hole_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java#L56-L81) (Tag: `maps_android_3d_polygon_add_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java#L97-L122) (Tag: `maps_android_3d_polygon_extruded_java`)
 - `setDrawsOccludedSegments`: ❌ No coverage
 - `setExtruded`:
-  - [java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java#L100-L124) (Tag: `maps_android_3d_polygon_extruded_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java#L97-L122) (Tag: `maps_android_3d_polygon_extruded_java`)
 - `setFillColor`:
-  - [java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java#L100-L124) (Tag: `maps_android_3d_polygon_extruded_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java#L140-L174) (Tag: `maps_android_3d_polygon_hole_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java#L60-L84) (Tag: `maps_android_3d_polygon_add_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java#L137-L172) (Tag: `maps_android_3d_polygon_hole_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java#L56-L81) (Tag: `maps_android_3d_polygon_add_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java#L97-L122) (Tag: `maps_android_3d_polygon_extruded_java`)
 - `setGeodesic`:
-  - [java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java#L100-L124) (Tag: `maps_android_3d_polygon_extruded_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java#L97-L122) (Tag: `maps_android_3d_polygon_extruded_java`)
 - `setId`: ❌ No coverage
 - `setInnerPaths`:
-  - [java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java#L140-L174) (Tag: `maps_android_3d_polygon_hole_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java#L137-L172) (Tag: `maps_android_3d_polygon_hole_java`)
 - `setPath`:
-  - [java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java#L100-L124) (Tag: `maps_android_3d_polygon_extruded_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java#L140-L174) (Tag: `maps_android_3d_polygon_hole_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java#L60-L84) (Tag: `maps_android_3d_polygon_add_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java#L137-L172) (Tag: `maps_android_3d_polygon_hole_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java#L56-L81) (Tag: `maps_android_3d_polygon_add_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java#L97-L122) (Tag: `maps_android_3d_polygon_extruded_java`)
 - `setStrokeColor`:
-  - [java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java#L60-L84) (Tag: `maps_android_3d_polygon_add_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java#L56-L81) (Tag: `maps_android_3d_polygon_add_java`)
 - `setStrokeWidth`:
-  - [java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java#L60-L84) (Tag: `maps_android_3d_polygon_add_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolygonSnippets.java#L56-L81) (Tag: `maps_android_3d_polygon_add_java`)
 - `setZIndex`: ❌ No coverage
 - `writeToParcel`: ❌ No coverage
 
@@ -1498,11 +1569,11 @@ The following non-getter/setter APIs currently have `0` occurrences within this 
 - `getZIndex`: ❌ No coverage
 - `onPolylineClick`: ❌ No coverage
 - `remove`:
-  - [java-app/src/main/java/com/example/snippets/java/SnippetRegistry.java:39](java-app/src/main/java/com/example/snippets/java/SnippetRegistry.java#L39) (Tag: `No Tag`)
+  - [java-app/src/main/java/com/example/snippets/java/SnippetRegistry.java:56](java-app/src/main/java/com/example/snippets/java/SnippetRegistry.java#L56) (Tag: `No Tag`)
 - `setAltitudeMode`: ❌ No coverage
 - `setClickListener`:
-  - [java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java#L59-L80) (Tag: `maps_android_3d_polyline_add_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java#L96-L121) (Tag: `maps_android_3d_polyline_options_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java#L55-L77) (Tag: `maps_android_3d_polyline_add_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java#L92-L118) (Tag: `maps_android_3d_polyline_options_java`)
 - `setCoordinates`: ❌ No coverage
 - `setDrawsOccludedSegments`: ❌ No coverage
 - `setGeodesic`: ❌ No coverage
@@ -1526,28 +1597,28 @@ The following non-getter/setter APIs currently have `0` occurrences within this 
 - `getStrokeWidth`: ❌ No coverage
 - `getZIndex`: ❌ No coverage
 - `setAltitudeMode`:
-  - [java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java#L59-L80) (Tag: `maps_android_3d_polyline_add_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java#L96-L121) (Tag: `maps_android_3d_polyline_options_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java#L55-L77) (Tag: `maps_android_3d_polyline_add_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java#L92-L118) (Tag: `maps_android_3d_polyline_options_java`)
 - `setDrawsOccludedSegments`:
-  - [java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java#L96-L121) (Tag: `maps_android_3d_polyline_options_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java#L92-L118) (Tag: `maps_android_3d_polyline_options_java`)
 - `setExtruded`:
-  - [java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java#L96-L121) (Tag: `maps_android_3d_polyline_options_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java#L92-L118) (Tag: `maps_android_3d_polyline_options_java`)
 - `setGeodesic`:
-  - [java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java#L96-L121) (Tag: `maps_android_3d_polyline_options_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java#L92-L118) (Tag: `maps_android_3d_polyline_options_java`)
 - `setId`: ❌ No coverage
 - `setOuterColor`:
-  - [java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java#L96-L121) (Tag: `maps_android_3d_polyline_options_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java#L92-L118) (Tag: `maps_android_3d_polyline_options_java`)
 - `setOuterWidth`:
-  - [java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java#L96-L121) (Tag: `maps_android_3d_polyline_options_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java#L92-L118) (Tag: `maps_android_3d_polyline_options_java`)
 - `setPath`:
-  - [java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java#L59-L80) (Tag: `maps_android_3d_polyline_add_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java#L96-L121) (Tag: `maps_android_3d_polyline_options_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java#L55-L77) (Tag: `maps_android_3d_polyline_add_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java#L92-L118) (Tag: `maps_android_3d_polyline_options_java`)
 - `setStrokeColor`:
-  - [java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java#L59-L80) (Tag: `maps_android_3d_polyline_add_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java#L96-L121) (Tag: `maps_android_3d_polyline_options_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java#L55-L77) (Tag: `maps_android_3d_polyline_add_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java#L92-L118) (Tag: `maps_android_3d_polyline_options_java`)
 - `setStrokeWidth`:
-  - [java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java#L59-L80) (Tag: `maps_android_3d_polyline_add_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java#L96-L121) (Tag: `maps_android_3d_polyline_options_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java#L55-L77) (Tag: `maps_android_3d_polyline_add_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PolylineSnippets.java#L92-L118) (Tag: `maps_android_3d_polyline_options_java`)
 - `setZIndex`: ❌ No coverage
 - `writeToParcel`: ❌ No coverage
 
@@ -1573,11 +1644,11 @@ The following non-getter/setter APIs currently have `0` occurrences within this 
 - `isVisible`: ❌ No coverage
 - `positionAnchor`: ❌ No coverage
 - `remove`:
-  - [java-app/src/main/java/com/example/snippets/java/SnippetRegistry.java:42](java-app/src/main/java/com/example/snippets/java/SnippetRegistry.java#L42) (Tag: `No Tag`)
+  - [java-app/src/main/java/com/example/snippets/java/SnippetRegistry.java:59](java-app/src/main/java/com/example/snippets/java/SnippetRegistry.java#L59) (Tag: `No Tag`)
 - `removeFn`: ❌ No coverage
 - `show`:
-  - [java-app/src/main/java/com/example/snippets/java/snippets/PopoverSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PopoverSnippets.java#L58-L82) (Tag: `maps_android_3d_popover_add_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/PopoverSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PopoverSnippets.java#L94-L118) (Tag: `maps_android_3d_popover_options_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/PopoverSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PopoverSnippets.java#L54-L77) (Tag: `maps_android_3d_popover_add_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/PopoverSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PopoverSnippets.java#L87-L111) (Tag: `maps_android_3d_popover_options_java`)
 - `toggle`: ❌ No coverage
 
 ### `PopoverOptions`
@@ -1589,19 +1660,19 @@ The following non-getter/setter APIs currently have `0` occurrences within this 
 - `getPopoverStyle`: ❌ No coverage
 - `getPositionAnchor`: ❌ No coverage
 - `setAltitudeMode`:
-  - [java-app/src/main/java/com/example/snippets/java/snippets/PopoverSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PopoverSnippets.java#L58-L82) (Tag: `maps_android_3d_popover_add_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/PopoverSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PopoverSnippets.java#L54-L77) (Tag: `maps_android_3d_popover_add_java`)
 - `setAnchorOffset`: ❌ No coverage
 - `setAutoCloseEnabled`:
-  - [java-app/src/main/java/com/example/snippets/java/snippets/PopoverSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PopoverSnippets.java#L94-L118) (Tag: `maps_android_3d_popover_options_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/PopoverSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PopoverSnippets.java#L87-L111) (Tag: `maps_android_3d_popover_options_java`)
 - `setAutoPanEnabled`:
-  - [java-app/src/main/java/com/example/snippets/java/snippets/PopoverSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PopoverSnippets.java#L94-L118) (Tag: `maps_android_3d_popover_options_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/PopoverSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PopoverSnippets.java#L87-L111) (Tag: `maps_android_3d_popover_options_java`)
 - `setContent`:
-  - [java-app/src/main/java/com/example/snippets/java/snippets/PopoverSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PopoverSnippets.java#L58-L82) (Tag: `maps_android_3d_popover_add_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/PopoverSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PopoverSnippets.java#L94-L118) (Tag: `maps_android_3d_popover_options_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/PopoverSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PopoverSnippets.java#L54-L77) (Tag: `maps_android_3d_popover_add_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/PopoverSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PopoverSnippets.java#L87-L111) (Tag: `maps_android_3d_popover_options_java`)
 - `setPopoverStyle`: ❌ No coverage
 - `setPositionAnchor`:
-  - [java-app/src/main/java/com/example/snippets/java/snippets/PopoverSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PopoverSnippets.java#L58-L82) (Tag: `maps_android_3d_popover_add_java`)
-  - [java-app/src/main/java/com/example/snippets/java/snippets/PopoverSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PopoverSnippets.java#L94-L118) (Tag: `maps_android_3d_popover_options_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/PopoverSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PopoverSnippets.java#L54-L77) (Tag: `maps_android_3d_popover_add_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/PopoverSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/PopoverSnippets.java#L87-L111) (Tag: `maps_android_3d_popover_options_java`)
 
 ### `PopoverShadow`
 - `getColor`: ❌ No coverage
@@ -1622,6 +1693,26 @@ The following non-getter/setter APIs currently have `0` occurrences within this 
 - `setBorderRadius`: ❌ No coverage
 - `setPadding`: ❌ No coverage
 - `setShadow`: ❌ No coverage
+
+### `UiControlSettings`
+- `isMapModeControlEnabled`:
+  - [java-app/src/main/java/com/example/snippets/java/snippets/UiControlSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/UiControlSnippets.java#L199-L207) (Tag: `maps_android_3d_ui_controls_map_mode_java`)
+- `setMapModeControlEnabled`:
+  - [java-app/src/main/java/com/example/snippets/java/SnippetRegistry.java:70](java-app/src/main/java/com/example/snippets/java/SnippetRegistry.java#L70) (Tag: `No Tag`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/UiControlSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/UiControlSnippets.java#L173-L186) (Tag: `maps_android_3d_ui_controls_hide_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/UiControlSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/UiControlSnippets.java#L199-L207) (Tag: `maps_android_3d_ui_controls_map_mode_java`)
+- `setUiControlsPlacement`:
+  - [java-app/src/main/java/com/example/snippets/java/SnippetRegistry.java:62](java-app/src/main/java/com/example/snippets/java/SnippetRegistry.java#L62) (Tag: `No Tag`)
+  - [java-app/src/main/java/com/example/snippets/java/SnippetRegistry.java:64](java-app/src/main/java/com/example/snippets/java/SnippetRegistry.java#L64) (Tag: `No Tag`)
+  - [java-app/src/main/java/com/example/snippets/java/SnippetRegistry.java:66](java-app/src/main/java/com/example/snippets/java/SnippetRegistry.java#L66) (Tag: `No Tag`)
+  - [java-app/src/main/java/com/example/snippets/java/SnippetRegistry.java:68](java-app/src/main/java/com/example/snippets/java/SnippetRegistry.java#L68) (Tag: `No Tag`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/UiControlSnippets.java:157](java-app/src/main/java/com/example/snippets/java/snippets/UiControlSnippets.java#L157) (Tag: `No Tag`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/UiControlSnippets.java:161](java-app/src/main/java/com/example/snippets/java/snippets/UiControlSnippets.java#L161) (Tag: `No Tag`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/UiControlSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/UiControlSnippets.java#L124-L143) (Tag: `maps_android_3d_ui_controls_orientation_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/UiControlSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/UiControlSnippets.java#L173-L186) (Tag: `maps_android_3d_ui_controls_hide_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/UiControlSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/UiControlSnippets.java#L199-L207) (Tag: `maps_android_3d_ui_controls_map_mode_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/UiControlSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/UiControlSnippets.java#L65-L82) (Tag: `maps_android_3d_ui_controls_placement_java`)
+  - [java-app/src/main/java/com/example/snippets/java/snippets/UiControlSnippets.java](java-app/src/main/java/com/example/snippets/java/snippets/UiControlSnippets.java#L96-L113) (Tag: `maps_android_3d_ui_controls_swap_edges_java`)
 
 ### `Validators.for`
 - `Anchorable`: ❌ No coverage
