@@ -40,6 +40,7 @@ configure<com.diffplug.gradle.spotless.SpotlessExtension> {
 android {
     namespace = "com.example.maps3dcomposedemo"
     compileSdk = libs.versions.compileSdk.get().toInt()
+    compileSdkMinor = libs.versions.compileSdkMinor.get().toInt()
 
     defaultConfig {
         applicationId = "com.example.maps3dcomposedemo"

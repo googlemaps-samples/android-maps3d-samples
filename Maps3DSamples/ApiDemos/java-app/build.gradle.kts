@@ -27,6 +27,7 @@ android {
     }
     namespace = "com.example.maps3djava"
     compileSdk = libs.versions.compileSdk.get().toInt()
+    compileSdkMinor = libs.versions.compileSdkMinor.get().toInt()
 
     defaultConfig {
         applicationId = "com.example.maps3djava"

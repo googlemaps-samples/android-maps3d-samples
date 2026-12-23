@@ -27,6 +27,7 @@ android {
     }
     namespace = "com.example.maps3dcommon"
     compileSdk = libs.versions.compileSdk.get().toInt()
+    compileSdkMinor = libs.versions.compileSdkMinor.get().toInt()
 
     testOptions {
         unitTests.isReturnDefaultValues = true

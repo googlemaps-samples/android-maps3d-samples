@@ -39,6 +39,7 @@ configure<com.diffplug.gradle.spotless.SpotlessExtension> {
 android {
     namespace = "com.google.maps.android.compose3d"
     compileSdk = libs.versions.compileSdk.get().toInt()
+    compileSdkMinor = libs.versions.compileSdkMinor.get().toInt()
 
     defaultConfig {
         minSdk = libs.versions.minSdk.get().toInt()
