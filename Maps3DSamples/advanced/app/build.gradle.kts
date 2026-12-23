@@ -33,6 +33,7 @@ android {
     }
     namespace = "com.example.advancedmaps3dsamples"
     compileSdk = libs.versions.compileSdk.get().toInt()
+    compileSdkMinor = libs.versions.compileSdkMinor.get().toInt()
 
     defaultConfig {
         applicationId = "com.example.advancedmaps3dsamples"

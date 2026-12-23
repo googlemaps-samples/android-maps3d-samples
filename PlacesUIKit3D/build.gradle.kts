@@ -63,6 +63,7 @@ android {
     // `compileSdk` specifies the Android API level the app is compiled against.
     // Using a recent version allows us to use the latest Android features.
     compileSdk = libs.versions.compileSdk.get().toInt()
+    compileSdkMinor = libs.versions.compileSdkMinor.get().toInt()
 
     testOptions {
         unitTests.isReturnDefaultValues = true
